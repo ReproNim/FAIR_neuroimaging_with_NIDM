@@ -1,0 +1,31 @@
+PREFIX fs:   <https://surfer.nmr.mgh.harvard.edu/>
+PREFIX ndar: <https://ndar.nih.gov/api/datadictionary/v2/dataelement/>
+PREFIX nidm: <http://purl.org/nidash/nidm#>
+PREFIX prov: <http://www.w3.org/ns/prov#>
+
+SELECT DISTINCT ?ID ?Age ?SexCode ?brainvol ?stats
+WHERE {
+    VALUES ?ageConcept { <http://uri.interlex.org/ilx_0100400> <http://uri.interlex.org/base/ilx_0100400> }
+    VALUES ?sexConcept { <http://uri.interlex.org/ilx_0101292> <http://uri.interlex.org/base/ilx_0101292> }
+
+    ?volume fs:structure "BrainSeg" ;
+        nidm:measureOf <http://uri.interlex.org/base/ilx_0112559> ;
+        nidm:datumType <http://uri.interlex.org/base/ilx_0738276> .
+    ?stats a nidm:FSStatsCollection ;
+        ?volume ?brainvol ;
+        prov:wasGeneratedBy ?activity .
+    ?activity fs:cmdline ?command ;
+        prov:used ?t1 ;
+        prov:qualifiedAssociation/prov:agent ?participant .
+    # Select the BrainSeg value from aseg.stats, where FreeSurfer records it in mm³.
+    FILTER(REGEX(STR(?command), "(^| )stats/aseg[.]stats( |$)"))
+    ?t1 prov:wasGeneratedBy/prov:qualifiedAssociation/prov:agent ?participant .
+    ?participant ndar:src_subject_id ?ID .
+
+    ?ageMeasure nidm:isAbout ?ageConcept .
+    ?sexMeasure nidm:isAbout ?sexConcept .
+    ?demographics ?ageMeasure ?Age ;
+        ?sexMeasure ?SexCode ;
+        prov:wasGeneratedBy/prov:qualifiedAssociation/prov:agent ?participant .
+}
+ORDER BY ?ID

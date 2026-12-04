@@ -1,0 +1,3590 @@
+@prefix bids: <http://bids.neuroimaging.io/> .
+@prefix crypto: <http://id.loc.gov/vocabulary/preservation/cryptographicHashFunctions#> .
+@prefix dcat: <http://www.w3.org/ns/dcat#> .
+@prefix dct: <http://purl.org/dc/terms/> .
+@prefix dctypes: <http://purl.org/dc/dcmitype/> .
+@prefix dicom: <http://neurolex.org/wiki/Category/DICOM_term/> .
+@prefix edam: <https://bioportal.bioontology.org/ontologies/EDAM> .
+@prefix ndar: <https://ndar.nih.gov/api/datadictionary/v2/dataelement/> .
+@prefix nfo: <http://www.semanticdesktop.org/ontologies/2007/03/22/nfo#> .
+@prefix nidm: <http://purl.org/nidash/nidm#> .
+@prefix niiri: <http://iri.nidash.org/> .
+@prefix obo: <http://purl.obolibrary.org/obo/> .
+@prefix onli: <http://neurolog.unice.fr/ontoneurolog/v3.0/instrument.owl#> .
+@prefix prov: <http://www.w3.org/ns/prov#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix sio: <http://semanticscience.org/ontology/sio.owl#> .
+@prefix term_ilx_0100400: <http://uri.interlex.org/ilx_0100400> .
+@prefix term_ilx_0101292: <http://uri.interlex.org/base/ilx_0101292> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+niiri:age_oajdjd a nidm:PersonalDataElement,
+        prov:Entity ;
+    rdfs:label "age" ;
+    dct:description "" ;
+    nidm:isAbout term_ilx_0100400: ;
+    nidm:sourceVariable "age" .
+
+niiri:b8494a7f-ef77-11f1-b8d9-00d49e6f40c7 a prov:Entity ;
+    rdfs:label "NIDM RDF document" ;
+    dct:format "turtle" ;
+    nidm:outputFormat "turtle" ;
+    nfo:filename "bids_nidm.ttl" ;
+    prov:wasGeneratedBy niiri:b8494a7c-ef77-11f1-9ac0-00d49e6f40c7 .
+
+niiri:sex_35brlll a nidm:PersonalDataElement,
+        prov:Entity ;
+    rdfs:label "sex" ;
+    dct:description "" ;
+    nidm:isAbout term_ilx_0101292: ;
+    nidm:sourceVariable "sex" .
+
+niiri:ac8c5e28-ef77-11f1-adbf-00d49e6f40c7 a bids:Dataset,
+        prov:Collection,
+        prov:Entity ;
+    bids:BIDSVersion "1.2.0" ;
+    obo:IAO_0000324 "" ;
+    obo:IAO_0000623 "Association Vinçotte Nuclear (AVN research convention)",
+        "FRS-FNRS (Brussels, Belgium)",
+        "Fond Erasme (Brussels, Belgium)" ;
+    dct:license "CC0" ;
+    dcat:author "De Tiège, Xavier",
+        "Goldman, Serge",
+        "Lolli, Valentina",
+        "Rovai, Antonin",
+        "Trotta, Nicola" ;
+    dcat:creator "" ;
+    prov:hadMember niiri:b22051d1-ef77-11f1-b6a6-00d49e6f40c7,
+        niiri:b22051d3-ef77-11f1-b6cb-00d49e6f40c7,
+        niiri:b22051d6-ef77-11f1-b634-00d49e6f40c7,
+        niiri:b22051d8-ef77-11f1-81ae-00d49e6f40c7,
+        niiri:b22051db-ef77-11f1-a9ee-00d49e6f40c7,
+        niiri:b22051dd-ef77-11f1-a57b-00d49e6f40c7,
+        niiri:b22051e0-ef77-11f1-adb6-00d49e6f40c7,
+        niiri:b22051e2-ef77-11f1-a082-00d49e6f40c7,
+        niiri:b22051e5-ef77-11f1-bc5b-00d49e6f40c7,
+        niiri:b22051e7-ef77-11f1-8352-00d49e6f40c7,
+        niiri:b22051ea-ef77-11f1-8967-00d49e6f40c7,
+        niiri:b22051ec-ef77-11f1-a462-00d49e6f40c7,
+        niiri:b222b909-ef77-11f1-8c5e-00d49e6f40c7,
+        niiri:b222b90b-ef77-11f1-8123-00d49e6f40c7,
+        niiri:b222b90e-ef77-11f1-84d4-00d49e6f40c7,
+        niiri:b222b910-ef77-11f1-a155-00d49e6f40c7,
+        niiri:b222b913-ef77-11f1-b972-00d49e6f40c7,
+        niiri:b222b915-ef77-11f1-8075-00d49e6f40c7,
+        niiri:b222b918-ef77-11f1-ae93-00d49e6f40c7,
+        niiri:b222b91a-ef77-11f1-843d-00d49e6f40c7,
+        niiri:b222b91d-ef77-11f1-a735-00d49e6f40c7,
+        niiri:b222b91f-ef77-11f1-aff5-00d49e6f40c7,
+        niiri:b222b922-ef77-11f1-8492-00d49e6f40c7,
+        niiri:b222b924-ef77-11f1-b752-00d49e6f40c7,
+        niiri:b222b927-ef77-11f1-b3df-00d49e6f40c7,
+        niiri:b222b929-ef77-11f1-add1-00d49e6f40c7,
+        niiri:b222b92c-ef77-11f1-aa60-00d49e6f40c7,
+        niiri:b22530a8-ef77-11f1-a3b9-00d49e6f40c7,
+        niiri:b22530ab-ef77-11f1-a5f0-00d49e6f40c7,
+        niiri:b22530ad-ef77-11f1-9e7f-00d49e6f40c7,
+        niiri:b22530b0-ef77-11f1-b143-00d49e6f40c7,
+        niiri:b22530b2-ef77-11f1-94aa-00d49e6f40c7,
+        niiri:b22530b5-ef77-11f1-95c1-00d49e6f40c7,
+        niiri:b22530b7-ef77-11f1-ba0f-00d49e6f40c7,
+        niiri:b22530ba-ef77-11f1-9432-00d49e6f40c7,
+        niiri:b22530bc-ef77-11f1-8c77-00d49e6f40c7,
+        niiri:b22530bf-ef77-11f1-97f1-00d49e6f40c7,
+        niiri:b22530c1-ef77-11f1-9174-00d49e6f40c7,
+        niiri:b22530c4-ef77-11f1-998d-00d49e6f40c7,
+        niiri:b22530c6-ef77-11f1-82b0-00d49e6f40c7,
+        niiri:b22530c9-ef77-11f1-9a38-00d49e6f40c7,
+        niiri:b22530cb-ef77-11f1-9576-00d49e6f40c7,
+        niiri:b22530ce-ef77-11f1-bf87-00d49e6f40c7,
+        niiri:b22530d0-ef77-11f1-991c-00d49e6f40c7,
+        niiri:b22530d3-ef77-11f1-b5a7-00d49e6f40c7,
+        niiri:b22530d5-ef77-11f1-bc85-00d49e6f40c7,
+        niiri:b22530d8-ef77-11f1-b43a-00d49e6f40c7,
+        niiri:b22530da-ef77-11f1-b5d6-00d49e6f40c7,
+        niiri:b22530dd-ef77-11f1-8f7f-00d49e6f40c7,
+        niiri:b22530df-ef77-11f1-a9c2-00d49e6f40c7,
+        niiri:b227977a-ef77-11f1-a7f1-00d49e6f40c7,
+        niiri:b227977c-ef77-11f1-9f3c-00d49e6f40c7,
+        niiri:b227977f-ef77-11f1-b217-00d49e6f40c7,
+        niiri:b2279781-ef77-11f1-b5ce-00d49e6f40c7,
+        niiri:b22811a7-ef77-11f1-9d55-00d49e6f40c7,
+        niiri:b22811a9-ef77-11f1-9ca5-00d49e6f40c7,
+        niiri:b22811ac-ef77-11f1-ab75-00d49e6f40c7,
+        niiri:b22811ae-ef77-11f1-8e1c-00d49e6f40c7,
+        niiri:b22811b1-ef77-11f1-813b-00d49e6f40c7,
+        niiri:b22811b3-ef77-11f1-b9b3-00d49e6f40c7,
+        niiri:b22811b6-ef77-11f1-87b6-00d49e6f40c7,
+        niiri:b22811b8-ef77-11f1-b593-00d49e6f40c7,
+        niiri:b22811bb-ef77-11f1-8cd5-00d49e6f40c7,
+        niiri:b22811bd-ef77-11f1-a03c-00d49e6f40c7,
+        niiri:b22811c0-ef77-11f1-86aa-00d49e6f40c7,
+        niiri:b22811c2-ef77-11f1-869d-00d49e6f40c7,
+        niiri:b22811c5-ef77-11f1-bbb9-00d49e6f40c7,
+        niiri:b22811c7-ef77-11f1-a535-00d49e6f40c7,
+        niiri:b22811ca-ef77-11f1-ad92-00d49e6f40c7,
+        niiri:b22811cc-ef77-11f1-9ac0-00d49e6f40c7,
+        niiri:b22811cf-ef77-11f1-a597-00d49e6f40c7,
+        niiri:b229fe63-ef77-11f1-813b-00d49e6f40c7,
+        niiri:b22a4c64-ef77-11f1-a00d-00d49e6f40c7,
+        niiri:b22a4c66-ef77-11f1-ab76-00d49e6f40c7,
+        niiri:b22a76ce-ef77-11f1-beaa-00d49e6f40c7,
+        niiri:b22a76d0-ef77-11f1-8250-00d49e6f40c7,
+        niiri:b22aaee6-ef77-11f1-be9f-00d49e6f40c7,
+        niiri:b22ad95b-ef77-11f1-83a4-00d49e6f40c7,
+        niiri:b22ad95e-ef77-11f1-98d5-00d49e6f40c7,
+        niiri:b22ad960-ef77-11f1-bafb-00d49e6f40c7,
+        niiri:b22ad963-ef77-11f1-aba7-00d49e6f40c7,
+        niiri:b22ad965-ef77-11f1-abdc-00d49e6f40c7,
+        niiri:b22ad968-ef77-11f1-af7b-00d49e6f40c7,
+        niiri:b22ad96a-ef77-11f1-9c1d-00d49e6f40c7,
+        niiri:b22ad96d-ef77-11f1-b499-00d49e6f40c7,
+        niiri:b22ad96f-ef77-11f1-9987-00d49e6f40c7,
+        niiri:b22ad972-ef77-11f1-9d23-00d49e6f40c7,
+        niiri:b22ad974-ef77-11f1-932c-00d49e6f40c7,
+        niiri:b22ad977-ef77-11f1-9bdb-00d49e6f40c7,
+        niiri:b22ad979-ef77-11f1-91c6-00d49e6f40c7,
+        niiri:b22ad97c-ef77-11f1-9b12-00d49e6f40c7,
+        niiri:b22ad97e-ef77-11f1-883a-00d49e6f40c7,
+        niiri:b22ad981-ef77-11f1-b795-00d49e6f40c7,
+        niiri:b22c66b0-ef77-11f1-a82e-00d49e6f40c7,
+        niiri:b22ca01e-ef77-11f1-93cd-00d49e6f40c7,
+        niiri:b22ca020-ef77-11f1-941d-00d49e6f40c7,
+        niiri:b22ccab0-ef77-11f1-af1d-00d49e6f40c7,
+        niiri:b22ccab2-ef77-11f1-bbd5-00d49e6f40c7,
+        niiri:b22ccab5-ef77-11f1-accb-00d49e6f40c7,
+        niiri:b22ccab7-ef77-11f1-868d-00d49e6f40c7,
+        niiri:b3a9ffa7-ef77-11f1-bae7-00d49e6f40c7,
+        niiri:b406e3f3-ef77-11f1-a98a-00d49e6f40c7,
+        niiri:b410496c-ef77-11f1-a8ea-00d49e6f40c7,
+        niiri:b419105f-ef77-11f1-accd-00d49e6f40c7,
+        niiri:b4250ecd-ef77-11f1-867d-00d49e6f40c7,
+        niiri:b432c13a-ef77-11f1-b5f4-00d49e6f40c7,
+        niiri:b4488c3d-ef77-11f1-b13c-00d49e6f40c7,
+        niiri:b4561f7c-ef77-11f1-bab1-00d49e6f40c7,
+        niiri:b4627348-ef77-11f1-92e2-00d49e6f40c7,
+        niiri:b4707ccc-ef77-11f1-b83f-00d49e6f40c7,
+        niiri:b47f0fa9-ef77-11f1-b81d-00d49e6f40c7,
+        niiri:b49526fc-ef77-11f1-9c91-00d49e6f40c7,
+        niiri:b4a3a3e4-ef77-11f1-bcd4-00d49e6f40c7,
+        niiri:b4b6eb3e-ef77-11f1-947a-00d49e6f40c7,
+        niiri:b4c33f33-ef77-11f1-835d-00d49e6f40c7,
+        niiri:b4cd2479-ef77-11f1-ba2e-00d49e6f40c7,
+        niiri:b4d95da4-ef77-11f1-a251-00d49e6f40c7,
+        niiri:b4e4b600-ef77-11f1-9352-00d49e6f40c7,
+        niiri:b4f50c03-ef77-11f1-a535-00d49e6f40c7,
+        niiri:b504f209-ef77-11f1-a9be-00d49e6f40c7,
+        niiri:b513b343-ef77-11f1-9216-00d49e6f40c7,
+        niiri:b538a332-ef77-11f1-b92e-00d49e6f40c7,
+        niiri:b54f0fda-ef77-11f1-a798-00d49e6f40c7,
+        niiri:b55fec18-ef77-11f1-bf68-00d49e6f40c7,
+        niiri:b56e545a-ef77-11f1-ab80-00d49e6f40c7,
+        niiri:b58b8888-ef77-11f1-834d-00d49e6f40c7,
+        niiri:b59c3dcc-ef77-11f1-87a4-00d49e6f40c7,
+        niiri:b5aeff10-ef77-11f1-9de6-00d49e6f40c7,
+        niiri:b5bce2ed-ef77-11f1-b3c1-00d49e6f40c7,
+        niiri:b5cab71c-ef77-11f1-99b8-00d49e6f40c7,
+        niiri:b5d9b548-ef77-11f1-b757-00d49e6f40c7,
+        niiri:b5e97c0d-ef77-11f1-b9f4-00d49e6f40c7,
+        niiri:b5f84d09-ef77-11f1-9ca8-00d49e6f40c7,
+        niiri:b60609ac-ef77-11f1-9716-00d49e6f40c7,
+        niiri:b616ea6c-ef77-11f1-bf8e-00d49e6f40c7,
+        niiri:b62456db-ef77-11f1-8692-00d49e6f40c7,
+        niiri:b664f517-ef77-11f1-b4f4-00d49e6f40c7,
+        niiri:b707a0c1-ef77-11f1-bd35-00d49e6f40c7,
+        niiri:b7460d59-ef77-11f1-b479-00d49e6f40c7,
+        niiri:b7515b5c-ef77-11f1-bd7d-00d49e6f40c7,
+        niiri:b75d6460-ef77-11f1-bf91-00d49e6f40c7,
+        niiri:b767dcc4-ef77-11f1-8978-00d49e6f40c7,
+        niiri:b78be344-ef77-11f1-8b6a-00d49e6f40c7,
+        niiri:b7977af6-ef77-11f1-8935-00d49e6f40c7,
+        niiri:b7a4588a-ef77-11f1-8204-00d49e6f40c7,
+        niiri:b7aeec47-ef77-11f1-bd0e-00d49e6f40c7,
+        niiri:b7b95619-ef77-11f1-8c84-00d49e6f40c7,
+        niiri:b7c4dcd8-ef77-11f1-b624-00d49e6f40c7,
+        niiri:b7e4a4cb-ef77-11f1-84c6-00d49e6f40c7,
+        niiri:b8126741-ef77-11f1-8557-00d49e6f40c7 ;
+    edam:data_1188 "doi:10.18112/openneuro.ds004604.v2.0.0" .
+
+niiri:b22051cf-ef77-11f1-9924-00d49e6f40c7 a nidm:Session,
+        prov:Activity ;
+    dct:isPartOf niiri:ac8c5e27-ef77-11f1-8455-00d49e6f40c7 .
+
+niiri:b22051d1-ef77-11f1-b6a6-00d49e6f40c7 a onli:assessment-instrument,
+        nidm:AcquisitionObject,
+        prov:Entity ;
+    niiri:age_oajdjd "29"^^xsd:string ;
+    niiri:sex_35brlll "M"^^xsd:string ;
+    nfo:filename "bids::participants.tsv" ;
+    prov:wasGeneratedBy niiri:b22051d0-ef77-11f1-8639-00d49e6f40c7 ;
+    prov:wasInfluencedBy niiri:b22051d3-ef77-11f1-b6cb-00d49e6f40c7 .
+
+niiri:b22051d4-ef77-11f1-a5af-00d49e6f40c7 a nidm:Session,
+        prov:Activity ;
+    dct:isPartOf niiri:ac8c5e27-ef77-11f1-8455-00d49e6f40c7 .
+
+niiri:b22051d6-ef77-11f1-b634-00d49e6f40c7 a onli:assessment-instrument,
+        nidm:AcquisitionObject,
+        prov:Entity ;
+    niiri:age_oajdjd "30"^^xsd:string ;
+    niiri:sex_35brlll "M"^^xsd:string ;
+    nfo:filename "bids::participants.tsv" ;
+    prov:wasGeneratedBy niiri:b22051d5-ef77-11f1-bb7c-00d49e6f40c7 ;
+    prov:wasInfluencedBy niiri:b22051d8-ef77-11f1-81ae-00d49e6f40c7 .
+
+niiri:b22051d9-ef77-11f1-9131-00d49e6f40c7 a nidm:Session,
+        prov:Activity ;
+    dct:isPartOf niiri:ac8c5e27-ef77-11f1-8455-00d49e6f40c7 .
+
+niiri:b22051db-ef77-11f1-a9ee-00d49e6f40c7 a onli:assessment-instrument,
+        nidm:AcquisitionObject,
+        prov:Entity ;
+    niiri:age_oajdjd "29"^^xsd:string ;
+    niiri:sex_35brlll "M"^^xsd:string ;
+    nfo:filename "bids::participants.tsv" ;
+    prov:wasGeneratedBy niiri:b22051da-ef77-11f1-b632-00d49e6f40c7 ;
+    prov:wasInfluencedBy niiri:b22051dd-ef77-11f1-a57b-00d49e6f40c7 .
+
+niiri:b22051de-ef77-11f1-ae61-00d49e6f40c7 a nidm:Session,
+        prov:Activity ;
+    dct:isPartOf niiri:ac8c5e27-ef77-11f1-8455-00d49e6f40c7 .
+
+niiri:b22051e0-ef77-11f1-adb6-00d49e6f40c7 a onli:assessment-instrument,
+        nidm:AcquisitionObject,
+        prov:Entity ;
+    niiri:age_oajdjd "39"^^xsd:string ;
+    niiri:sex_35brlll "M"^^xsd:string ;
+    nfo:filename "bids::participants.tsv" ;
+    prov:wasGeneratedBy niiri:b22051df-ef77-11f1-b2ff-00d49e6f40c7 ;
+    prov:wasInfluencedBy niiri:b22051e2-ef77-11f1-a082-00d49e6f40c7 .
+
+niiri:b22051e3-ef77-11f1-b671-00d49e6f40c7 a nidm:Session,
+        prov:Activity ;
+    dct:isPartOf niiri:ac8c5e27-ef77-11f1-8455-00d49e6f40c7 .
+
+niiri:b22051e5-ef77-11f1-bc5b-00d49e6f40c7 a onli:assessment-instrument,
+        nidm:AcquisitionObject,
+        prov:Entity ;
+    niiri:age_oajdjd "28"^^xsd:string ;
+    niiri:sex_35brlll "F"^^xsd:string ;
+    nfo:filename "bids::participants.tsv" ;
+    prov:wasGeneratedBy niiri:b22051e4-ef77-11f1-a26d-00d49e6f40c7 ;
+    prov:wasInfluencedBy niiri:b22051e7-ef77-11f1-8352-00d49e6f40c7 .
+
+niiri:b22051e8-ef77-11f1-914d-00d49e6f40c7 a nidm:Session,
+        prov:Activity ;
+    dct:isPartOf niiri:ac8c5e27-ef77-11f1-8455-00d49e6f40c7 .
+
+niiri:b22051ea-ef77-11f1-8967-00d49e6f40c7 a onli:assessment-instrument,
+        nidm:AcquisitionObject,
+        prov:Entity ;
+    niiri:age_oajdjd "49"^^xsd:string ;
+    niiri:sex_35brlll "M"^^xsd:string ;
+    nfo:filename "bids::participants.tsv" ;
+    prov:wasGeneratedBy niiri:b22051e9-ef77-11f1-9dde-00d49e6f40c7 ;
+    prov:wasInfluencedBy niiri:b22051ec-ef77-11f1-a462-00d49e6f40c7 .
+
+niiri:b222b907-ef77-11f1-a0bb-00d49e6f40c7 a nidm:Session,
+        prov:Activity ;
+    dct:isPartOf niiri:ac8c5e27-ef77-11f1-8455-00d49e6f40c7 .
+
+niiri:b222b909-ef77-11f1-8c5e-00d49e6f40c7 a onli:assessment-instrument,
+        nidm:AcquisitionObject,
+        prov:Entity ;
+    niiri:age_oajdjd "25"^^xsd:string ;
+    niiri:sex_35brlll "F"^^xsd:string ;
+    nfo:filename "bids::participants.tsv" ;
+    prov:wasGeneratedBy niiri:b222b908-ef77-11f1-bac4-00d49e6f40c7 ;
+    prov:wasInfluencedBy niiri:b222b90b-ef77-11f1-8123-00d49e6f40c7 .
+
+niiri:b222b90c-ef77-11f1-9013-00d49e6f40c7 a nidm:Session,
+        prov:Activity ;
+    dct:isPartOf niiri:ac8c5e27-ef77-11f1-8455-00d49e6f40c7 .
+
+niiri:b222b90e-ef77-11f1-84d4-00d49e6f40c7 a onli:assessment-instrument,
+        nidm:AcquisitionObject,
+        prov:Entity ;
+    niiri:age_oajdjd "34"^^xsd:string ;
+    niiri:sex_35brlll "M"^^xsd:string ;
+    nfo:filename "bids::participants.tsv" ;
+    prov:wasGeneratedBy niiri:b222b90d-ef77-11f1-b891-00d49e6f40c7 ;
+    prov:wasInfluencedBy niiri:b222b910-ef77-11f1-a155-00d49e6f40c7 .
+
+niiri:b222b911-ef77-11f1-b818-00d49e6f40c7 a nidm:Session,
+        prov:Activity ;
+    dct:isPartOf niiri:ac8c5e27-ef77-11f1-8455-00d49e6f40c7 .
+
+niiri:b222b913-ef77-11f1-b972-00d49e6f40c7 a onli:assessment-instrument,
+        nidm:AcquisitionObject,
+        prov:Entity ;
+    niiri:age_oajdjd "37"^^xsd:string ;
+    niiri:sex_35brlll "M"^^xsd:string ;
+    nfo:filename "bids::participants.tsv" ;
+    prov:wasGeneratedBy niiri:b222b912-ef77-11f1-940d-00d49e6f40c7 ;
+    prov:wasInfluencedBy niiri:b222b915-ef77-11f1-8075-00d49e6f40c7 .
+
+niiri:b222b916-ef77-11f1-a07b-00d49e6f40c7 a nidm:Session,
+        prov:Activity ;
+    dct:isPartOf niiri:ac8c5e27-ef77-11f1-8455-00d49e6f40c7 .
+
+niiri:b222b918-ef77-11f1-ae93-00d49e6f40c7 a onli:assessment-instrument,
+        nidm:AcquisitionObject,
+        prov:Entity ;
+    niiri:age_oajdjd "26"^^xsd:string ;
+    niiri:sex_35brlll "F"^^xsd:string ;
+    nfo:filename "bids::participants.tsv" ;
+    prov:wasGeneratedBy niiri:b222b917-ef77-11f1-815a-00d49e6f40c7 ;
+    prov:wasInfluencedBy niiri:b222b91a-ef77-11f1-843d-00d49e6f40c7 .
+
+niiri:b222b91b-ef77-11f1-9e66-00d49e6f40c7 a nidm:Session,
+        prov:Activity ;
+    dct:isPartOf niiri:ac8c5e27-ef77-11f1-8455-00d49e6f40c7 .
+
+niiri:b222b91d-ef77-11f1-a735-00d49e6f40c7 a onli:assessment-instrument,
+        nidm:AcquisitionObject,
+        prov:Entity ;
+    niiri:age_oajdjd "25"^^xsd:string ;
+    niiri:sex_35brlll "F"^^xsd:string ;
+    nfo:filename "bids::participants.tsv" ;
+    prov:wasGeneratedBy niiri:b222b91c-ef77-11f1-a300-00d49e6f40c7 ;
+    prov:wasInfluencedBy niiri:b222b91f-ef77-11f1-aff5-00d49e6f40c7 .
+
+niiri:b222b920-ef77-11f1-8762-00d49e6f40c7 a nidm:Session,
+        prov:Activity ;
+    dct:isPartOf niiri:ac8c5e27-ef77-11f1-8455-00d49e6f40c7 .
+
+niiri:b222b922-ef77-11f1-8492-00d49e6f40c7 a onli:assessment-instrument,
+        nidm:AcquisitionObject,
+        prov:Entity ;
+    niiri:age_oajdjd "24"^^xsd:string ;
+    niiri:sex_35brlll "F"^^xsd:string ;
+    nfo:filename "bids::participants.tsv" ;
+    prov:wasGeneratedBy niiri:b222b921-ef77-11f1-aaa9-00d49e6f40c7 ;
+    prov:wasInfluencedBy niiri:b222b924-ef77-11f1-b752-00d49e6f40c7 .
+
+niiri:b222b925-ef77-11f1-b82c-00d49e6f40c7 a nidm:Session,
+        prov:Activity ;
+    dct:isPartOf niiri:ac8c5e27-ef77-11f1-8455-00d49e6f40c7 .
+
+niiri:b222b927-ef77-11f1-b3df-00d49e6f40c7 a onli:assessment-instrument,
+        nidm:AcquisitionObject,
+        prov:Entity ;
+    niiri:age_oajdjd "32"^^xsd:string ;
+    niiri:sex_35brlll "F"^^xsd:string ;
+    nfo:filename "bids::participants.tsv" ;
+    prov:wasGeneratedBy niiri:b222b926-ef77-11f1-8e70-00d49e6f40c7 ;
+    prov:wasInfluencedBy niiri:b222b929-ef77-11f1-add1-00d49e6f40c7 .
+
+niiri:b222b92a-ef77-11f1-bd91-00d49e6f40c7 a nidm:Session,
+        prov:Activity ;
+    dct:isPartOf niiri:ac8c5e27-ef77-11f1-8455-00d49e6f40c7 .
+
+niiri:b222b92c-ef77-11f1-aa60-00d49e6f40c7 a onli:assessment-instrument,
+        nidm:AcquisitionObject,
+        prov:Entity ;
+    niiri:age_oajdjd "31"^^xsd:string ;
+    niiri:sex_35brlll "M"^^xsd:string ;
+    nfo:filename "bids::participants.tsv" ;
+    prov:wasGeneratedBy niiri:b222b92b-ef77-11f1-adc5-00d49e6f40c7 ;
+    prov:wasInfluencedBy niiri:b22530a8-ef77-11f1-a3b9-00d49e6f40c7 .
+
+niiri:b22530a9-ef77-11f1-98fe-00d49e6f40c7 a nidm:Session,
+        prov:Activity ;
+    dct:isPartOf niiri:ac8c5e27-ef77-11f1-8455-00d49e6f40c7 .
+
+niiri:b22530ab-ef77-11f1-a5f0-00d49e6f40c7 a onli:assessment-instrument,
+        nidm:AcquisitionObject,
+        prov:Entity ;
+    niiri:age_oajdjd "27"^^xsd:string ;
+    niiri:sex_35brlll "F"^^xsd:string ;
+    nfo:filename "bids::participants.tsv" ;
+    prov:wasGeneratedBy niiri:b22530aa-ef77-11f1-b586-00d49e6f40c7 ;
+    prov:wasInfluencedBy niiri:b22530ad-ef77-11f1-9e7f-00d49e6f40c7 .
+
+niiri:b22530ae-ef77-11f1-b91e-00d49e6f40c7 a nidm:Session,
+        prov:Activity ;
+    dct:isPartOf niiri:ac8c5e27-ef77-11f1-8455-00d49e6f40c7 .
+
+niiri:b22530b0-ef77-11f1-b143-00d49e6f40c7 a onli:assessment-instrument,
+        nidm:AcquisitionObject,
+        prov:Entity ;
+    niiri:age_oajdjd "31"^^xsd:string ;
+    niiri:sex_35brlll "M"^^xsd:string ;
+    nfo:filename "bids::participants.tsv" ;
+    prov:wasGeneratedBy niiri:b22530af-ef77-11f1-b81c-00d49e6f40c7 ;
+    prov:wasInfluencedBy niiri:b22530b2-ef77-11f1-94aa-00d49e6f40c7 .
+
+niiri:b22530b3-ef77-11f1-9a5c-00d49e6f40c7 a nidm:Session,
+        prov:Activity ;
+    dct:isPartOf niiri:ac8c5e27-ef77-11f1-8455-00d49e6f40c7 .
+
+niiri:b22530b5-ef77-11f1-95c1-00d49e6f40c7 a onli:assessment-instrument,
+        nidm:AcquisitionObject,
+        prov:Entity ;
+    niiri:age_oajdjd "29"^^xsd:string ;
+    niiri:sex_35brlll "M"^^xsd:string ;
+    nfo:filename "bids::participants.tsv" ;
+    prov:wasGeneratedBy niiri:b22530b4-ef77-11f1-b5c2-00d49e6f40c7 ;
+    prov:wasInfluencedBy niiri:b22530b7-ef77-11f1-ba0f-00d49e6f40c7 .
+
+niiri:b22530b8-ef77-11f1-b27e-00d49e6f40c7 a nidm:Session,
+        prov:Activity ;
+    dct:isPartOf niiri:ac8c5e27-ef77-11f1-8455-00d49e6f40c7 .
+
+niiri:b22530ba-ef77-11f1-9432-00d49e6f40c7 a onli:assessment-instrument,
+        nidm:AcquisitionObject,
+        prov:Entity ;
+    niiri:age_oajdjd "28"^^xsd:string ;
+    niiri:sex_35brlll "M"^^xsd:string ;
+    nfo:filename "bids::participants.tsv" ;
+    prov:wasGeneratedBy niiri:b22530b9-ef77-11f1-b695-00d49e6f40c7 ;
+    prov:wasInfluencedBy niiri:b22530bc-ef77-11f1-8c77-00d49e6f40c7 .
+
+niiri:b22530bd-ef77-11f1-95ba-00d49e6f40c7 a nidm:Session,
+        prov:Activity ;
+    dct:isPartOf niiri:ac8c5e27-ef77-11f1-8455-00d49e6f40c7 .
+
+niiri:b22530bf-ef77-11f1-97f1-00d49e6f40c7 a onli:assessment-instrument,
+        nidm:AcquisitionObject,
+        prov:Entity ;
+    niiri:age_oajdjd "29"^^xsd:string ;
+    niiri:sex_35brlll "M"^^xsd:string ;
+    nfo:filename "bids::participants.tsv" ;
+    prov:wasGeneratedBy niiri:b22530be-ef77-11f1-92d2-00d49e6f40c7 ;
+    prov:wasInfluencedBy niiri:b22530c1-ef77-11f1-9174-00d49e6f40c7 .
+
+niiri:b22530c2-ef77-11f1-8ad6-00d49e6f40c7 a nidm:Session,
+        prov:Activity ;
+    dct:isPartOf niiri:ac8c5e27-ef77-11f1-8455-00d49e6f40c7 .
+
+niiri:b22530c4-ef77-11f1-998d-00d49e6f40c7 a onli:assessment-instrument,
+        nidm:AcquisitionObject,
+        prov:Entity ;
+    niiri:age_oajdjd "30"^^xsd:string ;
+    niiri:sex_35brlll "F"^^xsd:string ;
+    nfo:filename "bids::participants.tsv" ;
+    prov:wasGeneratedBy niiri:b22530c3-ef77-11f1-8679-00d49e6f40c7 ;
+    prov:wasInfluencedBy niiri:b22530c6-ef77-11f1-82b0-00d49e6f40c7 .
+
+niiri:b22530c7-ef77-11f1-8d12-00d49e6f40c7 a nidm:Session,
+        prov:Activity ;
+    dct:isPartOf niiri:ac8c5e27-ef77-11f1-8455-00d49e6f40c7 .
+
+niiri:b22530c9-ef77-11f1-9a38-00d49e6f40c7 a onli:assessment-instrument,
+        nidm:AcquisitionObject,
+        prov:Entity ;
+    niiri:age_oajdjd "33"^^xsd:string ;
+    niiri:sex_35brlll "M"^^xsd:string ;
+    nfo:filename "bids::participants.tsv" ;
+    prov:wasGeneratedBy niiri:b22530c8-ef77-11f1-ac19-00d49e6f40c7 ;
+    prov:wasInfluencedBy niiri:b22530cb-ef77-11f1-9576-00d49e6f40c7 .
+
+niiri:b22530cc-ef77-11f1-8e3a-00d49e6f40c7 a nidm:Session,
+        prov:Activity ;
+    dct:isPartOf niiri:ac8c5e27-ef77-11f1-8455-00d49e6f40c7 .
+
+niiri:b22530ce-ef77-11f1-bf87-00d49e6f40c7 a onli:assessment-instrument,
+        nidm:AcquisitionObject,
+        prov:Entity ;
+    niiri:age_oajdjd "59"^^xsd:string ;
+    niiri:sex_35brlll "M"^^xsd:string ;
+    nfo:filename "bids::participants.tsv" ;
+    prov:wasGeneratedBy niiri:b22530cd-ef77-11f1-8ac5-00d49e6f40c7 ;
+    prov:wasInfluencedBy niiri:b22530d0-ef77-11f1-991c-00d49e6f40c7 .
+
+niiri:b22530d1-ef77-11f1-9024-00d49e6f40c7 a nidm:Session,
+        prov:Activity ;
+    dct:isPartOf niiri:ac8c5e27-ef77-11f1-8455-00d49e6f40c7 .
+
+niiri:b22530d3-ef77-11f1-b5a7-00d49e6f40c7 a onli:assessment-instrument,
+        nidm:AcquisitionObject,
+        prov:Entity ;
+    niiri:age_oajdjd "29"^^xsd:string ;
+    niiri:sex_35brlll "F"^^xsd:string ;
+    nfo:filename "bids::participants.tsv" ;
+    prov:wasGeneratedBy niiri:b22530d2-ef77-11f1-af45-00d49e6f40c7 ;
+    prov:wasInfluencedBy niiri:b22530d5-ef77-11f1-bc85-00d49e6f40c7 .
+
+niiri:b22530d6-ef77-11f1-91f2-00d49e6f40c7 a nidm:Session,
+        prov:Activity ;
+    dct:isPartOf niiri:ac8c5e27-ef77-11f1-8455-00d49e6f40c7 .
+
+niiri:b22530d8-ef77-11f1-b43a-00d49e6f40c7 a onli:assessment-instrument,
+        nidm:AcquisitionObject,
+        prov:Entity ;
+    niiri:age_oajdjd "24"^^xsd:string ;
+    niiri:sex_35brlll "F"^^xsd:string ;
+    nfo:filename "bids::participants.tsv" ;
+    prov:wasGeneratedBy niiri:b22530d7-ef77-11f1-82f1-00d49e6f40c7 ;
+    prov:wasInfluencedBy niiri:b22530da-ef77-11f1-b5d6-00d49e6f40c7 .
+
+niiri:b22530db-ef77-11f1-a5b6-00d49e6f40c7 a nidm:Session,
+        prov:Activity ;
+    dct:isPartOf niiri:ac8c5e27-ef77-11f1-8455-00d49e6f40c7 .
+
+niiri:b22530dd-ef77-11f1-8f7f-00d49e6f40c7 a onli:assessment-instrument,
+        nidm:AcquisitionObject,
+        prov:Entity ;
+    niiri:age_oajdjd "21"^^xsd:string ;
+    niiri:sex_35brlll "F"^^xsd:string ;
+    nfo:filename "bids::participants.tsv" ;
+    prov:wasGeneratedBy niiri:b22530dc-ef77-11f1-8252-00d49e6f40c7 ;
+    prov:wasInfluencedBy niiri:b22530df-ef77-11f1-a9c2-00d49e6f40c7 .
+
+niiri:b22530e0-ef77-11f1-9210-00d49e6f40c7 a nidm:Session,
+        prov:Activity ;
+    dct:isPartOf niiri:ac8c5e27-ef77-11f1-8455-00d49e6f40c7 .
+
+niiri:b227977a-ef77-11f1-a7f1-00d49e6f40c7 a onli:assessment-instrument,
+        nidm:AcquisitionObject,
+        prov:Entity ;
+    niiri:age_oajdjd "26"^^xsd:string ;
+    niiri:sex_35brlll "F"^^xsd:string ;
+    nfo:filename "bids::participants.tsv" ;
+    prov:wasGeneratedBy niiri:b22530e1-ef77-11f1-a88b-00d49e6f40c7 ;
+    prov:wasInfluencedBy niiri:b227977c-ef77-11f1-9f3c-00d49e6f40c7 .
+
+niiri:b227977d-ef77-11f1-aa40-00d49e6f40c7 a nidm:Session,
+        prov:Activity ;
+    dct:isPartOf niiri:ac8c5e27-ef77-11f1-8455-00d49e6f40c7 .
+
+niiri:b227977f-ef77-11f1-b217-00d49e6f40c7 a onli:assessment-instrument,
+        nidm:AcquisitionObject,
+        prov:Entity ;
+    niiri:age_oajdjd "33"^^xsd:string ;
+    niiri:sex_35brlll "M"^^xsd:string ;
+    nfo:filename "bids::participants.tsv" ;
+    prov:wasGeneratedBy niiri:b227977e-ef77-11f1-8640-00d49e6f40c7 ;
+    prov:wasInfluencedBy niiri:b2279781-ef77-11f1-b5ce-00d49e6f40c7 .
+
+niiri:b2279782-ef77-11f1-ad03-00d49e6f40c7 a nidm:Session,
+        prov:Activity ;
+    dct:isPartOf niiri:ac8c5e27-ef77-11f1-8455-00d49e6f40c7 .
+
+niiri:b22811a7-ef77-11f1-9d55-00d49e6f40c7 a onli:assessment-instrument,
+        nidm:AcquisitionObject,
+        prov:Entity ;
+    niiri:age_oajdjd "24"^^xsd:string ;
+    niiri:sex_35brlll "M"^^xsd:string ;
+    nfo:filename "bids::participants.tsv" ;
+    prov:wasGeneratedBy niiri:b2279783-ef77-11f1-b26c-00d49e6f40c7 ;
+    prov:wasInfluencedBy niiri:b22811a9-ef77-11f1-9ca5-00d49e6f40c7 .
+
+niiri:b22811aa-ef77-11f1-a1f5-00d49e6f40c7 a nidm:Session,
+        prov:Activity ;
+    dct:isPartOf niiri:ac8c5e27-ef77-11f1-8455-00d49e6f40c7 .
+
+niiri:b22811ac-ef77-11f1-ab75-00d49e6f40c7 a onli:assessment-instrument,
+        nidm:AcquisitionObject,
+        prov:Entity ;
+    niiri:age_oajdjd "23"^^xsd:string ;
+    niiri:sex_35brlll "F"^^xsd:string ;
+    nfo:filename "bids::participants.tsv" ;
+    prov:wasGeneratedBy niiri:b22811ab-ef77-11f1-b988-00d49e6f40c7 ;
+    prov:wasInfluencedBy niiri:b22811ae-ef77-11f1-8e1c-00d49e6f40c7 .
+
+niiri:b22811af-ef77-11f1-b87c-00d49e6f40c7 a nidm:Session,
+        prov:Activity ;
+    dct:isPartOf niiri:ac8c5e27-ef77-11f1-8455-00d49e6f40c7 .
+
+niiri:b22811b1-ef77-11f1-813b-00d49e6f40c7 a onli:assessment-instrument,
+        nidm:AcquisitionObject,
+        prov:Entity ;
+    niiri:age_oajdjd "30"^^xsd:string ;
+    niiri:sex_35brlll "M"^^xsd:string ;
+    nfo:filename "bids::participants.tsv" ;
+    prov:wasGeneratedBy niiri:b22811b0-ef77-11f1-9090-00d49e6f40c7 ;
+    prov:wasInfluencedBy niiri:b22811b3-ef77-11f1-b9b3-00d49e6f40c7 .
+
+niiri:b22811b4-ef77-11f1-b336-00d49e6f40c7 a nidm:Session,
+        prov:Activity ;
+    dct:isPartOf niiri:ac8c5e27-ef77-11f1-8455-00d49e6f40c7 .
+
+niiri:b22811b6-ef77-11f1-87b6-00d49e6f40c7 a onli:assessment-instrument,
+        nidm:AcquisitionObject,
+        prov:Entity ;
+    niiri:age_oajdjd "23"^^xsd:string ;
+    niiri:sex_35brlll "M"^^xsd:string ;
+    nfo:filename "bids::participants.tsv" ;
+    prov:wasGeneratedBy niiri:b22811b5-ef77-11f1-b909-00d49e6f40c7 ;
+    prov:wasInfluencedBy niiri:b22811b8-ef77-11f1-b593-00d49e6f40c7 .
+
+niiri:b22811b9-ef77-11f1-849c-00d49e6f40c7 a nidm:Session,
+        prov:Activity ;
+    dct:isPartOf niiri:ac8c5e27-ef77-11f1-8455-00d49e6f40c7 .
+
+niiri:b22811bb-ef77-11f1-8cd5-00d49e6f40c7 a onli:assessment-instrument,
+        nidm:AcquisitionObject,
+        prov:Entity ;
+    niiri:age_oajdjd "25"^^xsd:string ;
+    niiri:sex_35brlll "M"^^xsd:string ;
+    nfo:filename "bids::participants.tsv" ;
+    prov:wasGeneratedBy niiri:b22811ba-ef77-11f1-a948-00d49e6f40c7 ;
+    prov:wasInfluencedBy niiri:b22811bd-ef77-11f1-a03c-00d49e6f40c7 .
+
+niiri:b22811be-ef77-11f1-9095-00d49e6f40c7 a nidm:Session,
+        prov:Activity ;
+    dct:isPartOf niiri:ac8c5e27-ef77-11f1-8455-00d49e6f40c7 .
+
+niiri:b22811c0-ef77-11f1-86aa-00d49e6f40c7 a onli:assessment-instrument,
+        nidm:AcquisitionObject,
+        prov:Entity ;
+    niiri:age_oajdjd "34"^^xsd:string ;
+    niiri:sex_35brlll "F"^^xsd:string ;
+    nfo:filename "bids::participants.tsv" ;
+    prov:wasGeneratedBy niiri:b22811bf-ef77-11f1-b81e-00d49e6f40c7 ;
+    prov:wasInfluencedBy niiri:b22811c2-ef77-11f1-869d-00d49e6f40c7 .
+
+niiri:b22811c3-ef77-11f1-9027-00d49e6f40c7 a nidm:Session,
+        prov:Activity ;
+    dct:isPartOf niiri:ac8c5e27-ef77-11f1-8455-00d49e6f40c7 .
+
+niiri:b22811c5-ef77-11f1-bbb9-00d49e6f40c7 a onli:assessment-instrument,
+        nidm:AcquisitionObject,
+        prov:Entity ;
+    niiri:age_oajdjd "48"^^xsd:string ;
+    niiri:sex_35brlll "F"^^xsd:string ;
+    nfo:filename "bids::participants.tsv" ;
+    prov:wasGeneratedBy niiri:b22811c4-ef77-11f1-a8a3-00d49e6f40c7 ;
+    prov:wasInfluencedBy niiri:b22811c7-ef77-11f1-a535-00d49e6f40c7 .
+
+niiri:b22811c8-ef77-11f1-a5e9-00d49e6f40c7 a nidm:Session,
+        prov:Activity ;
+    dct:isPartOf niiri:ac8c5e27-ef77-11f1-8455-00d49e6f40c7 .
+
+niiri:b22811ca-ef77-11f1-ad92-00d49e6f40c7 a onli:assessment-instrument,
+        nidm:AcquisitionObject,
+        prov:Entity ;
+    niiri:age_oajdjd "23"^^xsd:string ;
+    niiri:sex_35brlll "F"^^xsd:string ;
+    nfo:filename "bids::participants.tsv" ;
+    prov:wasGeneratedBy niiri:b22811c9-ef77-11f1-bab8-00d49e6f40c7 ;
+    prov:wasInfluencedBy niiri:b22811cc-ef77-11f1-9ac0-00d49e6f40c7 .
+
+niiri:b22811cd-ef77-11f1-9226-00d49e6f40c7 a nidm:Session,
+        prov:Activity ;
+    dct:isPartOf niiri:ac8c5e27-ef77-11f1-8455-00d49e6f40c7 .
+
+niiri:b22811cf-ef77-11f1-a597-00d49e6f40c7 a onli:assessment-instrument,
+        nidm:AcquisitionObject,
+        prov:Entity ;
+    niiri:age_oajdjd "48"^^xsd:string ;
+    niiri:sex_35brlll "M"^^xsd:string ;
+    nfo:filename "bids::participants.tsv" ;
+    prov:wasGeneratedBy niiri:b22811ce-ef77-11f1-b2f4-00d49e6f40c7 ;
+    prov:wasInfluencedBy niiri:b229fe63-ef77-11f1-813b-00d49e6f40c7 .
+
+niiri:b229fe64-ef77-11f1-b9af-00d49e6f40c7 a nidm:Session,
+        prov:Activity ;
+    dct:isPartOf niiri:ac8c5e27-ef77-11f1-8455-00d49e6f40c7 .
+
+niiri:b22a4c64-ef77-11f1-a00d-00d49e6f40c7 a onli:assessment-instrument,
+        nidm:AcquisitionObject,
+        prov:Entity ;
+    niiri:age_oajdjd "50"^^xsd:string ;
+    niiri:sex_35brlll "M"^^xsd:string ;
+    nfo:filename "bids::participants.tsv" ;
+    prov:wasGeneratedBy niiri:b229fe65-ef77-11f1-96c0-00d49e6f40c7 ;
+    prov:wasInfluencedBy niiri:b22a4c66-ef77-11f1-ab76-00d49e6f40c7 .
+
+niiri:b22a4c67-ef77-11f1-a93c-00d49e6f40c7 a nidm:Session,
+        prov:Activity ;
+    dct:isPartOf niiri:ac8c5e27-ef77-11f1-8455-00d49e6f40c7 .
+
+niiri:b22a76ce-ef77-11f1-beaa-00d49e6f40c7 a onli:assessment-instrument,
+        nidm:AcquisitionObject,
+        prov:Entity ;
+    niiri:age_oajdjd "53"^^xsd:string ;
+    niiri:sex_35brlll "F"^^xsd:string ;
+    nfo:filename "bids::participants.tsv" ;
+    prov:wasGeneratedBy niiri:b22a76cd-ef77-11f1-bcd2-00d49e6f40c7 ;
+    prov:wasInfluencedBy niiri:b22a76d0-ef77-11f1-8250-00d49e6f40c7 .
+
+niiri:b22aaee4-ef77-11f1-95d1-00d49e6f40c7 a nidm:Session,
+        prov:Activity ;
+    dct:isPartOf niiri:ac8c5e27-ef77-11f1-8455-00d49e6f40c7 .
+
+niiri:b22aaee6-ef77-11f1-be9f-00d49e6f40c7 a onli:assessment-instrument,
+        nidm:AcquisitionObject,
+        prov:Entity ;
+    niiri:age_oajdjd "31"^^xsd:string ;
+    niiri:sex_35brlll "M"^^xsd:string ;
+    nfo:filename "bids::participants.tsv" ;
+    prov:wasGeneratedBy niiri:b22aaee5-ef77-11f1-9756-00d49e6f40c7 ;
+    prov:wasInfluencedBy niiri:b22ad95b-ef77-11f1-83a4-00d49e6f40c7 .
+
+niiri:b22ad95c-ef77-11f1-a2e4-00d49e6f40c7 a nidm:Session,
+        prov:Activity ;
+    dct:isPartOf niiri:ac8c5e27-ef77-11f1-8455-00d49e6f40c7 .
+
+niiri:b22ad95e-ef77-11f1-98d5-00d49e6f40c7 a onli:assessment-instrument,
+        nidm:AcquisitionObject,
+        prov:Entity ;
+    niiri:age_oajdjd "29"^^xsd:string ;
+    niiri:sex_35brlll "F"^^xsd:string ;
+    nfo:filename "bids::participants.tsv" ;
+    prov:wasGeneratedBy niiri:b22ad95d-ef77-11f1-9d0b-00d49e6f40c7 ;
+    prov:wasInfluencedBy niiri:b22ad960-ef77-11f1-bafb-00d49e6f40c7 .
+
+niiri:b22ad961-ef77-11f1-815d-00d49e6f40c7 a nidm:Session,
+        prov:Activity ;
+    dct:isPartOf niiri:ac8c5e27-ef77-11f1-8455-00d49e6f40c7 .
+
+niiri:b22ad963-ef77-11f1-aba7-00d49e6f40c7 a onli:assessment-instrument,
+        nidm:AcquisitionObject,
+        prov:Entity ;
+    niiri:age_oajdjd "49"^^xsd:string ;
+    niiri:sex_35brlll "F"^^xsd:string ;
+    nfo:filename "bids::participants.tsv" ;
+    prov:wasGeneratedBy niiri:b22ad962-ef77-11f1-9e3a-00d49e6f40c7 ;
+    prov:wasInfluencedBy niiri:b22ad965-ef77-11f1-abdc-00d49e6f40c7 .
+
+niiri:b22ad966-ef77-11f1-addd-00d49e6f40c7 a nidm:Session,
+        prov:Activity ;
+    dct:isPartOf niiri:ac8c5e27-ef77-11f1-8455-00d49e6f40c7 .
+
+niiri:b22ad968-ef77-11f1-af7b-00d49e6f40c7 a onli:assessment-instrument,
+        nidm:AcquisitionObject,
+        prov:Entity ;
+    niiri:age_oajdjd "47"^^xsd:string ;
+    niiri:sex_35brlll "M"^^xsd:string ;
+    nfo:filename "bids::participants.tsv" ;
+    prov:wasGeneratedBy niiri:b22ad967-ef77-11f1-858a-00d49e6f40c7 ;
+    prov:wasInfluencedBy niiri:b22ad96a-ef77-11f1-9c1d-00d49e6f40c7 .
+
+niiri:b22ad96b-ef77-11f1-b8e3-00d49e6f40c7 a nidm:Session,
+        prov:Activity ;
+    dct:isPartOf niiri:ac8c5e27-ef77-11f1-8455-00d49e6f40c7 .
+
+niiri:b22ad96d-ef77-11f1-b499-00d49e6f40c7 a onli:assessment-instrument,
+        nidm:AcquisitionObject,
+        prov:Entity ;
+    niiri:age_oajdjd "36"^^xsd:string ;
+    niiri:sex_35brlll "M"^^xsd:string ;
+    nfo:filename "bids::participants.tsv" ;
+    prov:wasGeneratedBy niiri:b22ad96c-ef77-11f1-8629-00d49e6f40c7 ;
+    prov:wasInfluencedBy niiri:b22ad96f-ef77-11f1-9987-00d49e6f40c7 .
+
+niiri:b22ad970-ef77-11f1-b2e1-00d49e6f40c7 a nidm:Session,
+        prov:Activity ;
+    dct:isPartOf niiri:ac8c5e27-ef77-11f1-8455-00d49e6f40c7 .
+
+niiri:b22ad972-ef77-11f1-9d23-00d49e6f40c7 a onli:assessment-instrument,
+        nidm:AcquisitionObject,
+        prov:Entity ;
+    niiri:age_oajdjd "67"^^xsd:string ;
+    niiri:sex_35brlll "F"^^xsd:string ;
+    nfo:filename "bids::participants.tsv" ;
+    prov:wasGeneratedBy niiri:b22ad971-ef77-11f1-b2b9-00d49e6f40c7 ;
+    prov:wasInfluencedBy niiri:b22ad974-ef77-11f1-932c-00d49e6f40c7 .
+
+niiri:b22ad975-ef77-11f1-82fa-00d49e6f40c7 a nidm:Session,
+        prov:Activity ;
+    dct:isPartOf niiri:ac8c5e27-ef77-11f1-8455-00d49e6f40c7 .
+
+niiri:b22ad977-ef77-11f1-9bdb-00d49e6f40c7 a onli:assessment-instrument,
+        nidm:AcquisitionObject,
+        prov:Entity ;
+    niiri:age_oajdjd "29"^^xsd:string ;
+    niiri:sex_35brlll "F"^^xsd:string ;
+    nfo:filename "bids::participants.tsv" ;
+    prov:wasGeneratedBy niiri:b22ad976-ef77-11f1-ad4a-00d49e6f40c7 ;
+    prov:wasInfluencedBy niiri:b22ad979-ef77-11f1-91c6-00d49e6f40c7 .
+
+niiri:b22ad97a-ef77-11f1-9ea4-00d49e6f40c7 a nidm:Session,
+        prov:Activity ;
+    dct:isPartOf niiri:ac8c5e27-ef77-11f1-8455-00d49e6f40c7 .
+
+niiri:b22ad97c-ef77-11f1-9b12-00d49e6f40c7 a onli:assessment-instrument,
+        nidm:AcquisitionObject,
+        prov:Entity ;
+    niiri:age_oajdjd "51"^^xsd:string ;
+    niiri:sex_35brlll "M"^^xsd:string ;
+    nfo:filename "bids::participants.tsv" ;
+    prov:wasGeneratedBy niiri:b22ad97b-ef77-11f1-9731-00d49e6f40c7 ;
+    prov:wasInfluencedBy niiri:b22ad97e-ef77-11f1-883a-00d49e6f40c7 .
+
+niiri:b22ad97f-ef77-11f1-a0d7-00d49e6f40c7 a nidm:Session,
+        prov:Activity ;
+    dct:isPartOf niiri:ac8c5e27-ef77-11f1-8455-00d49e6f40c7 .
+
+niiri:b22ad981-ef77-11f1-b795-00d49e6f40c7 a onli:assessment-instrument,
+        nidm:AcquisitionObject,
+        prov:Entity ;
+    niiri:age_oajdjd "33"^^xsd:string ;
+    niiri:sex_35brlll "F"^^xsd:string ;
+    nfo:filename "bids::participants.tsv" ;
+    prov:wasGeneratedBy niiri:b22ad980-ef77-11f1-9e38-00d49e6f40c7 ;
+    prov:wasInfluencedBy niiri:b22c66b0-ef77-11f1-a82e-00d49e6f40c7 .
+
+niiri:b22c66b1-ef77-11f1-b714-00d49e6f40c7 a nidm:Session,
+        prov:Activity ;
+    dct:isPartOf niiri:ac8c5e27-ef77-11f1-8455-00d49e6f40c7 .
+
+niiri:b22ca01e-ef77-11f1-93cd-00d49e6f40c7 a onli:assessment-instrument,
+        nidm:AcquisitionObject,
+        prov:Entity ;
+    niiri:age_oajdjd "30"^^xsd:string ;
+    niiri:sex_35brlll "M"^^xsd:string ;
+    nfo:filename "bids::participants.tsv" ;
+    prov:wasGeneratedBy niiri:b22c66b2-ef77-11f1-bb7b-00d49e6f40c7 ;
+    prov:wasInfluencedBy niiri:b22ca020-ef77-11f1-941d-00d49e6f40c7 .
+
+niiri:b22ca021-ef77-11f1-91b9-00d49e6f40c7 a nidm:Session,
+        prov:Activity ;
+    dct:isPartOf niiri:ac8c5e27-ef77-11f1-8455-00d49e6f40c7 .
+
+niiri:b22ccab0-ef77-11f1-af1d-00d49e6f40c7 a onli:assessment-instrument,
+        nidm:AcquisitionObject,
+        prov:Entity ;
+    niiri:age_oajdjd "23"^^xsd:string ;
+    niiri:sex_35brlll "F"^^xsd:string ;
+    nfo:filename "bids::participants.tsv" ;
+    prov:wasGeneratedBy niiri:b22ca022-ef77-11f1-9dee-00d49e6f40c7 ;
+    prov:wasInfluencedBy niiri:b22ccab2-ef77-11f1-bbd5-00d49e6f40c7 .
+
+niiri:b22ccab3-ef77-11f1-a872-00d49e6f40c7 a nidm:Session,
+        prov:Activity ;
+    dct:isPartOf niiri:ac8c5e27-ef77-11f1-8455-00d49e6f40c7 .
+
+niiri:b22ccab5-ef77-11f1-accb-00d49e6f40c7 a onli:assessment-instrument,
+        nidm:AcquisitionObject,
+        prov:Entity ;
+    niiri:age_oajdjd "38"^^xsd:string ;
+    niiri:sex_35brlll "M"^^xsd:string ;
+    nfo:filename "bids::participants.tsv" ;
+    prov:wasGeneratedBy niiri:b22ccab4-ef77-11f1-b2cd-00d49e6f40c7 ;
+    prov:wasInfluencedBy niiri:b22ccab7-ef77-11f1-868d-00d49e6f40c7 .
+
+niiri:b3a8ac0d-ef77-11f1-a849-00d49e6f40c7 a nidm:Session,
+        prov:Activity ;
+    dct:isPartOf niiri:ac8c5e27-ef77-11f1-8455-00d49e6f40c7 .
+
+niiri:b3a9d8aa-ef77-11f1-a81c-00d49e6f40c7 a nidm:Acquisition,
+        prov:Activity ;
+    dct:isPartOf niiri:b3a8ac0d-ef77-11f1-a849-00d49e6f40c7 ;
+    prov:qualifiedAssociation [ a prov:Association ;
+            prov:agent niiri:b22051d2-ef77-11f1-9a90-00d49e6f40c7 ;
+            prov:hadRole sio:Subject ] .
+
+niiri:b3a9ffa7-ef77-11f1-bae7-00d49e6f40c7 a nidm:AcquisitionObject,
+        prov:Entity ;
+    bids:EchoTime 3.048e-03 ;
+    bids:FlipAngle 12 ;
+    crypto:sha512 "134e88dcff18978d59e0cf0095ca0c761a8404ebb90389a641c8ee1eeee5da4511dc758d7616f16e92237ff3416b16b41b182f1ac135ded26a9c75d252f3e764" ;
+    dicom:DeviceSerialNumber "000000030130MR01" ;
+    dicom:ImageType "ORIGINAL,PRIMARY,OTHER" ;
+    dicom:InversionTime 4.5e-01 ;
+    dicom:MRAcquisitionType "3D" ;
+    dicom:MagneticFieldStrength 3 ;
+    dicom:Manufacturer "GE" ;
+    dicom:PatientPosition "HFS" ;
+    dicom:PixelBandwidth 2.44141e+02 ;
+    dicom:ProtocolName "Ax_3D_T1_BRAVO_ISO_1mm" ;
+    dicom:RepetitionTime 8.192e-03 ;
+    dicom:ScanOptions "FAST_GEMS_EDR_GEMS_FILTERED_GEMS" ;
+    dicom:ScanningSequence "GR" ;
+    dicom:SequenceVariant "SS_SK" ;
+    dicom:SoftwareVersions "26_LX_MR_Software_release:MP24.0_R03_1712.b" ;
+    nidm:hadAcquisitionModality nidm:MagneticResonanceImaging ;
+    nidm:hadImageContrastType nidm:T1Weighted ;
+    nidm:hadImageUsageType nidm:Anatomical ;
+    nfo:filename "bids::sub-001/anat/sub-001_T1w.nii.gz" ;
+    prov:wasGeneratedBy niiri:b3a9d8aa-ef77-11f1-a81c-00d49e6f40c7 .
+
+niiri:b4053634-ef77-11f1-a52f-00d49e6f40c7 a nidm:Session,
+        prov:Activity ;
+    dct:isPartOf niiri:ac8c5e27-ef77-11f1-8455-00d49e6f40c7 .
+
+niiri:b406bd05-ef77-11f1-8a3e-00d49e6f40c7 a nidm:Acquisition,
+        prov:Activity ;
+    dct:isPartOf niiri:b4053634-ef77-11f1-a52f-00d49e6f40c7 ;
+    prov:qualifiedAssociation [ a prov:Association ;
+            prov:agent niiri:b22051d7-ef77-11f1-8e5e-00d49e6f40c7 ;
+            prov:hadRole sio:Subject ] .
+
+niiri:b406e3f3-ef77-11f1-a98a-00d49e6f40c7 a nidm:AcquisitionObject,
+        prov:Entity ;
+    bids:EchoTime 3.112e-03 ;
+    bids:FlipAngle 12 ;
+    crypto:sha512 "3a4a06b1cdd27d412e9a66031df1e4d91819d79e98888c4489cde01fb9c4146d13afd4c1a7d48060207e8112f712702f36c408df5f0ef598b54f878c72e44fb6" ;
+    dicom:DeviceSerialNumber "000000030130MR01" ;
+    dicom:ImageType "ORIGINAL,PRIMARY,OTHER" ;
+    dicom:InversionTime 4.5e-01 ;
+    dicom:MRAcquisitionType "3D" ;
+    dicom:MagneticFieldStrength 3 ;
+    dicom:Manufacturer "GE" ;
+    dicom:PatientPosition "HFS" ;
+    dicom:PixelBandwidth 2.44141e+02 ;
+    dicom:ProtocolName "Ax_3D_T1_BRAVO_ISO_1mm" ;
+    dicom:RepetitionTime 8.372e-03 ;
+    dicom:ScanOptions "FAST_GEMS_EDR_GEMS_FILTERED_GEMS" ;
+    dicom:ScanningSequence "GR" ;
+    dicom:SequenceVariant "SS_SK" ;
+    dicom:SoftwareVersions "26_LX_MR_Software_release:MP24.0_R03_1712.b" ;
+    nidm:hadAcquisitionModality nidm:MagneticResonanceImaging ;
+    nidm:hadImageContrastType nidm:T1Weighted ;
+    nidm:hadImageUsageType nidm:Anatomical ;
+    nfo:filename "bids::sub-002/anat/sub-002_T1w.nii.gz" ;
+    prov:wasGeneratedBy niiri:b406bd05-ef77-11f1-8a3e-00d49e6f40c7 .
+
+niiri:b40f10d1-ef77-11f1-aa0e-00d49e6f40c7 a nidm:Session,
+        prov:Activity ;
+    dct:isPartOf niiri:ac8c5e27-ef77-11f1-8455-00d49e6f40c7 .
+
+niiri:b4102248-ef77-11f1-9708-00d49e6f40c7 a nidm:Acquisition,
+        prov:Activity ;
+    dct:isPartOf niiri:b40f10d1-ef77-11f1-aa0e-00d49e6f40c7 ;
+    prov:qualifiedAssociation [ a prov:Association ;
+            prov:agent niiri:b22051dc-ef77-11f1-8e25-00d49e6f40c7 ;
+            prov:hadRole sio:Subject ] .
+
+niiri:b410496c-ef77-11f1-a8ea-00d49e6f40c7 a nidm:AcquisitionObject,
+        prov:Entity ;
+    bids:EchoTime 3.092e-03 ;
+    bids:FlipAngle 12 ;
+    crypto:sha512 "f722f086c02414e683bf5194779317819290ade2e6ab5f0e1a82a4f68ec3d0ffb04fc9e872aab8e94a0e3ba0a5651d833adf02d360788b8a1ea59294548ea910" ;
+    dicom:DeviceSerialNumber "000000030130MR01" ;
+    dicom:ImageType "ORIGINAL,PRIMARY,OTHER" ;
+    dicom:InversionTime 4.5e-01 ;
+    dicom:MRAcquisitionType "3D" ;
+    dicom:MagneticFieldStrength 3 ;
+    dicom:Manufacturer "GE" ;
+    dicom:PatientPosition "HFS" ;
+    dicom:PixelBandwidth 2.44141e+02 ;
+    dicom:ProtocolName "Ax_3D_T1_BRAVO_ISO_1mm" ;
+    dicom:RepetitionTime 8.372e-03 ;
+    dicom:ScanOptions "FAST_GEMS_EDR_GEMS_FILTERED_GEMS" ;
+    dicom:ScanningSequence "GR" ;
+    dicom:SequenceVariant "SS_SK" ;
+    dicom:SoftwareVersions "26_LX_MR_Software_release:MP24.0_R03_1712.b" ;
+    nidm:hadAcquisitionModality nidm:MagneticResonanceImaging ;
+    nidm:hadImageContrastType nidm:T1Weighted ;
+    nidm:hadImageUsageType nidm:Anatomical ;
+    nfo:filename "bids::sub-003/anat/sub-003_T1w.nii.gz" ;
+    prov:wasGeneratedBy niiri:b4102248-ef77-11f1-9708-00d49e6f40c7 .
+
+niiri:b417ff1b-ef77-11f1-9ded-00d49e6f40c7 a nidm:Session,
+        prov:Activity ;
+    dct:isPartOf niiri:ac8c5e27-ef77-11f1-8455-00d49e6f40c7 .
+
+niiri:b419105e-ef77-11f1-a02f-00d49e6f40c7 a nidm:Acquisition,
+        prov:Activity ;
+    dct:isPartOf niiri:b417ff1b-ef77-11f1-9ded-00d49e6f40c7 ;
+    prov:qualifiedAssociation [ a prov:Association ;
+            prov:agent niiri:b22051e1-ef77-11f1-87bd-00d49e6f40c7 ;
+            prov:hadRole sio:Subject ] .
+
+niiri:b419105f-ef77-11f1-accd-00d49e6f40c7 a nidm:AcquisitionObject,
+        prov:Entity ;
+    bids:EchoTime 3.08e-03 ;
+    bids:FlipAngle 12 ;
+    crypto:sha512 "2044d4ace07a27da5d713dd1db0a9434aa2fdbb7030f07fea331fb2e60867f13de3badeeb4cd945e0842aac2c2fe0b5c05fc6a94d5bf42c2d893f2f0413f6b2d" ;
+    dicom:DeviceSerialNumber "000000030130MR01" ;
+    dicom:ImageType "ORIGINAL,PRIMARY,OTHER" ;
+    dicom:InversionTime 4.5e-01 ;
+    dicom:MRAcquisitionType "3D" ;
+    dicom:MagneticFieldStrength 3 ;
+    dicom:Manufacturer "GE" ;
+    dicom:PatientPosition "HFS" ;
+    dicom:PixelBandwidth 2.44141e+02 ;
+    dicom:ProtocolName "Ax_3D_T1_BRAVO_ISO_1mm" ;
+    dicom:RepetitionTime 8.404e-03 ;
+    dicom:ScanOptions "FAST_GEMS_EDR_GEMS_FILTERED_GEMS" ;
+    dicom:ScanningSequence "GR" ;
+    dicom:SequenceVariant "SS_SK" ;
+    dicom:SoftwareVersions "26_LX_MR_Software_release:MP24.0_R03_1712.b" ;
+    nidm:hadAcquisitionModality nidm:MagneticResonanceImaging ;
+    nidm:hadImageContrastType nidm:T1Weighted ;
+    nidm:hadImageUsageType nidm:Anatomical ;
+    nfo:filename "bids::sub-004/anat/sub-004_T1w.nii.gz" ;
+    prov:wasGeneratedBy niiri:b419105e-ef77-11f1-a02f-00d49e6f40c7 .
+
+niiri:b422b6f6-ef77-11f1-8764-00d49e6f40c7 a nidm:Session,
+        prov:Activity ;
+    dct:isPartOf niiri:ac8c5e27-ef77-11f1-8455-00d49e6f40c7 .
+
+niiri:b4250ecc-ef77-11f1-938b-00d49e6f40c7 a nidm:Acquisition,
+        prov:Activity ;
+    dct:isPartOf niiri:b422b6f6-ef77-11f1-8764-00d49e6f40c7 ;
+    prov:qualifiedAssociation [ a prov:Association ;
+            prov:agent niiri:b22051e6-ef77-11f1-9950-00d49e6f40c7 ;
+            prov:hadRole sio:Subject ] .
+
+niiri:b4250ecd-ef77-11f1-867d-00d49e6f40c7 a nidm:AcquisitionObject,
+        prov:Entity ;
+    bids:EchoTime 3.108e-03 ;
+    bids:FlipAngle 12 ;
+    crypto:sha512 "5eb3825948cb320a4365ea19e17b42a50e02169d4149b1a1bd2478abd2bc78c4a27ce7962454de0aaf86ca80dd9c95f69ca84745a0cfa9efdc9bf9690b809823" ;
+    dicom:DeviceSerialNumber "000000030130MR01" ;
+    dicom:ImageType "ORIGINAL,PRIMARY,OTHER" ;
+    dicom:InversionTime 4.5e-01 ;
+    dicom:MRAcquisitionType "3D" ;
+    dicom:MagneticFieldStrength 3 ;
+    dicom:Manufacturer "GE" ;
+    dicom:PatientPosition "HFS" ;
+    dicom:PixelBandwidth 2.44141e+02 ;
+    dicom:ProtocolName "Ax_3D_T1_BRAVO_ISO_1mm" ;
+    dicom:RepetitionTime 8.256e-03 ;
+    dicom:ScanOptions "FAST_GEMS_EDR_GEMS_FILTERED_GEMS" ;
+    dicom:ScanningSequence "GR" ;
+    dicom:SequenceVariant "SS_SK" ;
+    dicom:SoftwareVersions "26_LX_MR_Software_release:MP24.0_R03_1712.b" ;
+    nidm:hadAcquisitionModality nidm:MagneticResonanceImaging ;
+    nidm:hadImageContrastType nidm:T1Weighted ;
+    nidm:hadImageUsageType nidm:Anatomical ;
+    nfo:filename "bids::sub-005/anat/sub-005_T1w.nii.gz" ;
+    prov:wasGeneratedBy niiri:b4250ecc-ef77-11f1-938b-00d49e6f40c7 .
+
+niiri:b430ab53-ef77-11f1-a3b2-00d49e6f40c7 a nidm:Session,
+        prov:Activity ;
+    dct:isPartOf niiri:ac8c5e27-ef77-11f1-8455-00d49e6f40c7 .
+
+niiri:b432c139-ef77-11f1-b56b-00d49e6f40c7 a nidm:Acquisition,
+        prov:Activity ;
+    dct:isPartOf niiri:b430ab53-ef77-11f1-a3b2-00d49e6f40c7 ;
+    prov:qualifiedAssociation [ a prov:Association ;
+            prov:agent niiri:b22051eb-ef77-11f1-bca3-00d49e6f40c7 ;
+            prov:hadRole sio:Subject ] .
+
+niiri:b432c13a-ef77-11f1-b5f4-00d49e6f40c7 a nidm:AcquisitionObject,
+        prov:Entity ;
+    bids:EchoTime 3.108e-03 ;
+    bids:FlipAngle 12 ;
+    crypto:sha512 "519f6f0813ac9e5ca716910aa9541a6863b283dddbb370cbcd1ff52e119e0f71f87dbc13c032df67e719e2cd510d8fe62865521233022f13fdbc623095b20647" ;
+    dicom:DeviceSerialNumber "000000030130MR01" ;
+    dicom:ImageType "ORIGINAL,PRIMARY,OTHER" ;
+    dicom:InversionTime 4.5e-01 ;
+    dicom:MRAcquisitionType "3D" ;
+    dicom:MagneticFieldStrength 3 ;
+    dicom:Manufacturer "GE" ;
+    dicom:PatientPosition "HFS" ;
+    dicom:PixelBandwidth 2.44141e+02 ;
+    dicom:ProtocolName "Ax_3D_T1_BRAVO_ISO_1mm" ;
+    dicom:RepetitionTime 8.244e-03 ;
+    dicom:ScanOptions "FAST_GEMS_EDR_GEMS_FILTERED_GEMS" ;
+    dicom:ScanningSequence "GR" ;
+    dicom:SequenceVariant "SS_SK" ;
+    dicom:SoftwareVersions "26_LX_MR_Software_release:MP24.0_R03_1712.b" ;
+    nidm:hadAcquisitionModality nidm:MagneticResonanceImaging ;
+    nidm:hadImageContrastType nidm:T1Weighted ;
+    nidm:hadImageUsageType nidm:Anatomical ;
+    nfo:filename "bids::sub-006/anat/sub-006_T1w.nii.gz" ;
+    prov:wasGeneratedBy niiri:b432c139-ef77-11f1-b56b-00d49e6f40c7 .
+
+niiri:b445714f-ef77-11f1-b7e0-00d49e6f40c7 a nidm:Session,
+        prov:Activity ;
+    dct:isPartOf niiri:ac8c5e27-ef77-11f1-8455-00d49e6f40c7 .
+
+niiri:b448654c-ef77-11f1-a31f-00d49e6f40c7 a nidm:Acquisition,
+        prov:Activity ;
+    dct:isPartOf niiri:b445714f-ef77-11f1-b7e0-00d49e6f40c7 ;
+    prov:qualifiedAssociation [ a prov:Association ;
+            prov:agent niiri:b222b90a-ef77-11f1-bd4f-00d49e6f40c7 ;
+            prov:hadRole sio:Subject ] .
+
+niiri:b4488c3d-ef77-11f1-b13c-00d49e6f40c7 a nidm:AcquisitionObject,
+        prov:Entity ;
+    bids:EchoTime 3.104e-03 ;
+    bids:FlipAngle 12 ;
+    crypto:sha512 "7c10410c22134f6781c0a75ca99664413ecd387c6fcdfd3412d57adb39c5a461128338ba15850fee6dde9b25245b02918c98001ba6e6cfb15ee5b22fa6741c9f" ;
+    dicom:DeviceSerialNumber "000000030130MR01" ;
+    dicom:ImageType "ORIGINAL,PRIMARY,OTHER" ;
+    dicom:InversionTime 4.5e-01 ;
+    dicom:MRAcquisitionType "3D" ;
+    dicom:MagneticFieldStrength 3 ;
+    dicom:Manufacturer "GE" ;
+    dicom:PatientPosition "HFS" ;
+    dicom:PixelBandwidth 2.44141e+02 ;
+    dicom:ProtocolName "Ax_3D_T1_BRAVO_ISO_1mm" ;
+    dicom:RepetitionTime 8.3e-03 ;
+    dicom:ScanOptions "FAST_GEMS_EDR_GEMS_FILTERED_GEMS" ;
+    dicom:ScanningSequence "GR" ;
+    dicom:SequenceVariant "SS_SK" ;
+    dicom:SoftwareVersions "26_LX_MR_Software_release:MP24.0_R03_1712.b" ;
+    nidm:hadAcquisitionModality nidm:MagneticResonanceImaging ;
+    nidm:hadImageContrastType nidm:T1Weighted ;
+    nidm:hadImageUsageType nidm:Anatomical ;
+    nfo:filename "bids::sub-007/anat/sub-007_T1w.nii.gz" ;
+    prov:wasGeneratedBy niiri:b448654c-ef77-11f1-a31f-00d49e6f40c7 .
+
+niiri:b4540eaa-ef77-11f1-be1d-00d49e6f40c7 a nidm:Session,
+        prov:Activity ;
+    dct:isPartOf niiri:ac8c5e27-ef77-11f1-8455-00d49e6f40c7 .
+
+niiri:b4561f7b-ef77-11f1-ba8c-00d49e6f40c7 a nidm:Acquisition,
+        prov:Activity ;
+    dct:isPartOf niiri:b4540eaa-ef77-11f1-be1d-00d49e6f40c7 ;
+    prov:qualifiedAssociation [ a prov:Association ;
+            prov:agent niiri:b222b90f-ef77-11f1-a303-00d49e6f40c7 ;
+            prov:hadRole sio:Subject ] .
+
+niiri:b4561f7c-ef77-11f1-bab1-00d49e6f40c7 a nidm:AcquisitionObject,
+        prov:Entity ;
+    bids:EchoTime 3.108e-03 ;
+    bids:FlipAngle 12 ;
+    crypto:sha512 "f96ccce248e32665911a79b961e7dde388d3282ef6ec8186a772dad35e2a6c8db3a17eb84de938d49acbecedf7d8fb50c6c5309e5447251dd423f71de4f7d7d5" ;
+    dicom:DeviceSerialNumber "000000030130MR01" ;
+    dicom:ImageType "ORIGINAL,PRIMARY,OTHER" ;
+    dicom:InversionTime 4.5e-01 ;
+    dicom:MRAcquisitionType "3D" ;
+    dicom:MagneticFieldStrength 3 ;
+    dicom:Manufacturer "GE" ;
+    dicom:PatientPosition "HFS" ;
+    dicom:PixelBandwidth 2.44141e+02 ;
+    dicom:ProtocolName "Ax_3D_T1_BRAVO_ISO_1mm" ;
+    dicom:RepetitionTime 8.248e-03 ;
+    dicom:ScanOptions "FAST_GEMS_EDR_GEMS_FILTERED_GEMS" ;
+    dicom:ScanningSequence "GR" ;
+    dicom:SequenceVariant "SS_SK" ;
+    dicom:SoftwareVersions "26_LX_MR_Software_release:MP24.0_R03_1712.b" ;
+    nidm:hadAcquisitionModality nidm:MagneticResonanceImaging ;
+    nidm:hadImageContrastType nidm:T1Weighted ;
+    nidm:hadImageUsageType nidm:Anatomical ;
+    nfo:filename "bids::sub-008/anat/sub-008_T1w.nii.gz" ;
+    prov:wasGeneratedBy niiri:b4561f7b-ef77-11f1-ba8c-00d49e6f40c7 .
+
+niiri:b460c559-ef77-11f1-9c80-00d49e6f40c7 a nidm:Session,
+        prov:Activity ;
+    dct:isPartOf niiri:ac8c5e27-ef77-11f1-8455-00d49e6f40c7 .
+
+niiri:b4624c26-ef77-11f1-bb95-00d49e6f40c7 a nidm:Acquisition,
+        prov:Activity ;
+    dct:isPartOf niiri:b460c559-ef77-11f1-9c80-00d49e6f40c7 ;
+    prov:qualifiedAssociation [ a prov:Association ;
+            prov:agent niiri:b222b914-ef77-11f1-9dc3-00d49e6f40c7 ;
+            prov:hadRole sio:Subject ] .
+
+niiri:b4627348-ef77-11f1-92e2-00d49e6f40c7 a nidm:AcquisitionObject,
+        prov:Entity ;
+    bids:EchoTime 3.108e-03 ;
+    bids:FlipAngle 12 ;
+    crypto:sha512 "5718865ea9cad300564dbdf12baf1cc4868102485849985ee9ed6ca299690b304fc920a40418989f7bb76f6c2a34ef810b603945b7087c5195822ebf2f1929f5" ;
+    dicom:DeviceSerialNumber "000000030130MR01" ;
+    dicom:ImageType "ORIGINAL,PRIMARY,OTHER" ;
+    dicom:InversionTime 4.5e-01 ;
+    dicom:MRAcquisitionType "3D" ;
+    dicom:MagneticFieldStrength 3 ;
+    dicom:Manufacturer "GE" ;
+    dicom:PatientPosition "HFS" ;
+    dicom:PixelBandwidth 2.44141e+02 ;
+    dicom:ProtocolName "Ax_3D_T1_BRAVO_ISO_1mm" ;
+    dicom:RepetitionTime 8.268e-03 ;
+    dicom:ScanOptions "FAST_GEMS_EDR_GEMS_FILTERED_GEMS" ;
+    dicom:ScanningSequence "GR" ;
+    dicom:SequenceVariant "SS_SK" ;
+    dicom:SoftwareVersions "26_LX_MR_Software_release:MP24.0_R03_1712.b" ;
+    nidm:hadAcquisitionModality nidm:MagneticResonanceImaging ;
+    nidm:hadImageContrastType nidm:T1Weighted ;
+    nidm:hadImageUsageType nidm:Anatomical ;
+    nfo:filename "bids::sub-009/anat/sub-009_T1w.nii.gz" ;
+    prov:wasGeneratedBy niiri:b4624c26-ef77-11f1-bb95-00d49e6f40c7 .
+
+niiri:b46e3ec5-ef77-11f1-a8c7-00d49e6f40c7 a nidm:Session,
+        prov:Activity ;
+    dct:isPartOf niiri:ac8c5e27-ef77-11f1-8455-00d49e6f40c7 .
+
+niiri:b47055c9-ef77-11f1-85fd-00d49e6f40c7 a nidm:Acquisition,
+        prov:Activity ;
+    dct:isPartOf niiri:b46e3ec5-ef77-11f1-a8c7-00d49e6f40c7 ;
+    prov:qualifiedAssociation [ a prov:Association ;
+            prov:agent niiri:b222b919-ef77-11f1-9f47-00d49e6f40c7 ;
+            prov:hadRole sio:Subject ] .
+
+niiri:b4707ccc-ef77-11f1-b83f-00d49e6f40c7 a nidm:AcquisitionObject,
+        prov:Entity ;
+    bids:EchoTime 3.088e-03 ;
+    bids:FlipAngle 12 ;
+    crypto:sha512 "d68cc2c66be80b9e359235bfd63d07098dc5dbe9e9e78d3e9f37435c16de22198b71f1a5841cd03548c3677a9581267b0ebb02918a253a0039b25860c113b223" ;
+    dicom:DeviceSerialNumber "000000030130MR01" ;
+    dicom:ImageType "ORIGINAL,PRIMARY,OTHER" ;
+    dicom:InversionTime 4.5e-01 ;
+    dicom:MRAcquisitionType "3D" ;
+    dicom:MagneticFieldStrength 3 ;
+    dicom:Manufacturer "GE" ;
+    dicom:PatientPosition "HFS" ;
+    dicom:PixelBandwidth 2.44141e+02 ;
+    dicom:ProtocolName "Ax_3D_T1_BRAVO_ISO_1mm" ;
+    dicom:RepetitionTime 8.376e-03 ;
+    dicom:ScanOptions "FAST_GEMS_EDR_GEMS_FILTERED_GEMS" ;
+    dicom:ScanningSequence "GR" ;
+    dicom:SequenceVariant "SS_SK" ;
+    dicom:SoftwareVersions "26_LX_MR_Software_release:MP24.0_R03_1712.b" ;
+    nidm:hadAcquisitionModality nidm:MagneticResonanceImaging ;
+    nidm:hadImageContrastType nidm:T1Weighted ;
+    nidm:hadImageUsageType nidm:Anatomical ;
+    nfo:filename "bids::sub-010/anat/sub-010_T1w.nii.gz" ;
+    prov:wasGeneratedBy niiri:b47055c9-ef77-11f1-85fd-00d49e6f40c7 .
+
+niiri:b479a15b-ef77-11f1-8304-00d49e6f40c7 a nidm:Session,
+        prov:Activity ;
+    dct:isPartOf niiri:ac8c5e27-ef77-11f1-8455-00d49e6f40c7 .
+
+niiri:b47f0fa8-ef77-11f1-8494-00d49e6f40c7 a nidm:Acquisition,
+        prov:Activity ;
+    dct:isPartOf niiri:b479a15b-ef77-11f1-8304-00d49e6f40c7 ;
+    prov:qualifiedAssociation [ a prov:Association ;
+            prov:agent niiri:b222b91e-ef77-11f1-90e4-00d49e6f40c7 ;
+            prov:hadRole sio:Subject ] .
+
+niiri:b47f0fa9-ef77-11f1-b81d-00d49e6f40c7 a nidm:AcquisitionObject,
+        prov:Entity ;
+    bids:EchoTime 3.108e-03 ;
+    bids:FlipAngle 12 ;
+    crypto:sha512 "7759b025f602ab0ab81c1f3cdaa86fdcff44c849555719b46e64a5c95c16912d505ec7bc87d12a7c4366be42b27e56c4273f67ac336a172c6abb5fdfdc7f38d9" ;
+    dicom:DeviceSerialNumber "000000030130MR01" ;
+    dicom:ImageType "ORIGINAL,PRIMARY,OTHER" ;
+    dicom:InversionTime 4.5e-01 ;
+    dicom:MRAcquisitionType "3D" ;
+    dicom:MagneticFieldStrength 3 ;
+    dicom:Manufacturer "GE" ;
+    dicom:PatientPosition "HFS" ;
+    dicom:PixelBandwidth 2.44141e+02 ;
+    dicom:ProtocolName "Ax_3D_T1_BRAVO_ISO_1mm" ;
+    dicom:RepetitionTime 8.24e-03 ;
+    dicom:ScanOptions "FAST_GEMS_EDR_GEMS_FILTERED_GEMS" ;
+    dicom:ScanningSequence "GR" ;
+    dicom:SequenceVariant "SS_SK" ;
+    dicom:SoftwareVersions "26_LX_MR_Software_release:MP24.0_R03_1712.b" ;
+    nidm:hadAcquisitionModality nidm:MagneticResonanceImaging ;
+    nidm:hadImageContrastType nidm:T1Weighted ;
+    nidm:hadImageUsageType nidm:Anatomical ;
+    nfo:filename "bids::sub-011/anat/sub-011_T1w.nii.gz" ;
+    prov:wasGeneratedBy niiri:b47f0fa8-ef77-11f1-8494-00d49e6f40c7 .
+
+niiri:b4932771-ef77-11f1-99c9-00d49e6f40c7 a nidm:Session,
+        prov:Activity ;
+    dct:isPartOf niiri:ac8c5e27-ef77-11f1-8455-00d49e6f40c7 .
+
+niiri:b494ffd7-ef77-11f1-9ae4-00d49e6f40c7 a nidm:Acquisition,
+        prov:Activity ;
+    dct:isPartOf niiri:b4932771-ef77-11f1-99c9-00d49e6f40c7 ;
+    prov:qualifiedAssociation [ a prov:Association ;
+            prov:agent niiri:b222b923-ef77-11f1-96f6-00d49e6f40c7 ;
+            prov:hadRole sio:Subject ] .
+
+niiri:b49526fc-ef77-11f1-9c91-00d49e6f40c7 a nidm:AcquisitionObject,
+        prov:Entity ;
+    bids:EchoTime 3.108e-03 ;
+    bids:FlipAngle 12 ;
+    crypto:sha512 "31d267e5d79412f2cddefae5ab42a20f92266f7139f853d9b01ad2c2f8c2c09bfdafba92b0aa6434e4c86dd5737db9d0ccfbc5392bb6adabdbb9c5fe6fbcc2e4" ;
+    dicom:DeviceSerialNumber "000000030130MR01" ;
+    dicom:ImageType "ORIGINAL,PRIMARY,OTHER" ;
+    dicom:InversionTime 4.5e-01 ;
+    dicom:MRAcquisitionType "3D" ;
+    dicom:MagneticFieldStrength 3 ;
+    dicom:Manufacturer "GE" ;
+    dicom:PatientPosition "HFS" ;
+    dicom:PixelBandwidth 2.44141e+02 ;
+    dicom:ProtocolName "Ax_3D_T1_BRAVO_ISO_1mm" ;
+    dicom:RepetitionTime 8.232e-03 ;
+    dicom:ScanOptions "FAST_GEMS_EDR_GEMS_FILTERED_GEMS" ;
+    dicom:ScanningSequence "GR" ;
+    dicom:SequenceVariant "SS_SK" ;
+    dicom:SoftwareVersions "26_LX_MR_Software_release:MP24.0_R03_1712.b" ;
+    nidm:hadAcquisitionModality nidm:MagneticResonanceImaging ;
+    nidm:hadImageContrastType nidm:T1Weighted ;
+    nidm:hadImageUsageType nidm:Anatomical ;
+    nfo:filename "bids::sub-012/anat/sub-012_T1w.nii.gz" ;
+    prov:wasGeneratedBy niiri:b494ffd7-ef77-11f1-9ae4-00d49e6f40c7 .
+
+niiri:b4a05452-ef77-11f1-9dcc-00d49e6f40c7 a nidm:Session,
+        prov:Activity ;
+    dct:isPartOf niiri:ac8c5e27-ef77-11f1-8455-00d49e6f40c7 .
+
+niiri:b4a3a3e3-ef77-11f1-ab66-00d49e6f40c7 a nidm:Acquisition,
+        prov:Activity ;
+    dct:isPartOf niiri:b4a05452-ef77-11f1-9dcc-00d49e6f40c7 ;
+    prov:qualifiedAssociation [ a prov:Association ;
+            prov:agent niiri:b222b928-ef77-11f1-a974-00d49e6f40c7 ;
+            prov:hadRole sio:Subject ] .
+
+niiri:b4a3a3e4-ef77-11f1-bcd4-00d49e6f40c7 a nidm:AcquisitionObject,
+        prov:Entity ;
+    bids:EchoTime 3.108e-03 ;
+    bids:FlipAngle 12 ;
+    crypto:sha512 "f06fded105b55d3fd87e8a5bc4d043f01d0903ba844c47c61dd91be9ffe839203a46f3441196c526494647255a5a0d0a664a022788f36189d98f0377b7a8567a" ;
+    dicom:DeviceSerialNumber "000000030130MR01" ;
+    dicom:ImageType "ORIGINAL,PRIMARY,OTHER" ;
+    dicom:InversionTime 4.5e-01 ;
+    dicom:MRAcquisitionType "3D" ;
+    dicom:MagneticFieldStrength 3 ;
+    dicom:Manufacturer "GE" ;
+    dicom:PatientPosition "HFS" ;
+    dicom:PixelBandwidth 2.44141e+02 ;
+    dicom:ProtocolName "Ax_3D_T1_BRAVO_ISO_1mm" ;
+    dicom:RepetitionTime 8.188e-03 ;
+    dicom:ScanOptions "FAST_GEMS_EDR_GEMS_FILTERED_GEMS" ;
+    dicom:ScanningSequence "GR" ;
+    dicom:SequenceVariant "SS_SK" ;
+    dicom:SoftwareVersions "26_LX_MR_Software_release:MP24.0_R03_1712.b" ;
+    nidm:hadAcquisitionModality nidm:MagneticResonanceImaging ;
+    nidm:hadImageContrastType nidm:T1Weighted ;
+    nidm:hadImageUsageType nidm:Anatomical ;
+    nfo:filename "bids::sub-013/anat/sub-013_T1w.nii.gz" ;
+    prov:wasGeneratedBy niiri:b4a3a3e3-ef77-11f1-ab66-00d49e6f40c7 .
+
+niiri:b4b551df-ef77-11f1-9a03-00d49e6f40c7 a nidm:Session,
+        prov:Activity ;
+    dct:isPartOf niiri:ac8c5e27-ef77-11f1-8455-00d49e6f40c7 .
+
+niiri:b4b6c1f2-ef77-11f1-b727-00d49e6f40c7 a nidm:Acquisition,
+        prov:Activity ;
+    dct:isPartOf niiri:b4b551df-ef77-11f1-9a03-00d49e6f40c7 ;
+    prov:qualifiedAssociation [ a prov:Association ;
+            prov:agent niiri:b222b92d-ef77-11f1-93d6-00d49e6f40c7 ;
+            prov:hadRole sio:Subject ] .
+
+niiri:b4b6eb3e-ef77-11f1-947a-00d49e6f40c7 a nidm:AcquisitionObject,
+        prov:Entity ;
+    bids:EchoTime 3.112e-03 ;
+    bids:FlipAngle 12 ;
+    crypto:sha512 "d7945082942a5cf2d57389caa6fb80dc43ee153f9b59dd78060493c213cfad2ddeff392e94ebc1f832f46ce0049bd16751312ce1761c0c2a72f971136749cb01" ;
+    dicom:DeviceSerialNumber "000000030130MR01" ;
+    dicom:ImageType "ORIGINAL,PRIMARY,OTHER" ;
+    dicom:InversionTime 4.5e-01 ;
+    dicom:MRAcquisitionType "3D" ;
+    dicom:MagneticFieldStrength 3 ;
+    dicom:Manufacturer "GE" ;
+    dicom:PatientPosition "HFS" ;
+    dicom:PixelBandwidth 2.44141e+02 ;
+    dicom:ProtocolName "Ax_3D_T1_BRAVO_ISO_1mm" ;
+    dicom:RepetitionTime 8.344e-03 ;
+    dicom:ScanOptions "FAST_GEMS_EDR_GEMS_FILTERED_GEMS" ;
+    dicom:ScanningSequence "GR" ;
+    dicom:SequenceVariant "SS_SK" ;
+    dicom:SoftwareVersions "26_LX_MR_Software_release:MP24.0_R03_1712.b" ;
+    nidm:hadAcquisitionModality nidm:MagneticResonanceImaging ;
+    nidm:hadImageContrastType nidm:T1Weighted ;
+    nidm:hadImageUsageType nidm:Anatomical ;
+    nfo:filename "bids::sub-014/anat/sub-014_T1w.nii.gz" ;
+    prov:wasGeneratedBy niiri:b4b6c1f2-ef77-11f1-b727-00d49e6f40c7 .
+
+niiri:b4c1917b-ef77-11f1-a4bd-00d49e6f40c7 a nidm:Session,
+        prov:Activity ;
+    dct:isPartOf niiri:ac8c5e27-ef77-11f1-8455-00d49e6f40c7 .
+
+niiri:b4c3180d-ef77-11f1-921b-00d49e6f40c7 a nidm:Acquisition,
+        prov:Activity ;
+    dct:isPartOf niiri:b4c1917b-ef77-11f1-a4bd-00d49e6f40c7 ;
+    prov:qualifiedAssociation [ a prov:Association ;
+            prov:agent niiri:b22530ac-ef77-11f1-aea3-00d49e6f40c7 ;
+            prov:hadRole sio:Subject ] .
+
+niiri:b4c33f33-ef77-11f1-835d-00d49e6f40c7 a nidm:AcquisitionObject,
+        prov:Entity ;
+    bids:EchoTime 3.108e-03 ;
+    bids:FlipAngle 12 ;
+    crypto:sha512 "f67c2cac2e94b2a953588adaf2ea0950aea698cff116395119fd748b3e18da87822ea0a2d5c4eee7bcfaee039172dc85b026a7132c9673ea85e857cf218ee99a" ;
+    dicom:DeviceSerialNumber "000000030130MR01" ;
+    dicom:ImageType "ORIGINAL,PRIMARY,OTHER" ;
+    dicom:InversionTime 4.5e-01 ;
+    dicom:MRAcquisitionType "3D" ;
+    dicom:MagneticFieldStrength 3 ;
+    dicom:Manufacturer "GE" ;
+    dicom:PatientPosition "HFS" ;
+    dicom:PixelBandwidth 2.44141e+02 ;
+    dicom:ProtocolName "Ax_3D_T1_BRAVO_ISO_1mm" ;
+    dicom:RepetitionTime 8.18e-03 ;
+    dicom:ScanOptions "FAST_GEMS_EDR_GEMS_FILTERED_GEMS" ;
+    dicom:ScanningSequence "GR" ;
+    dicom:SequenceVariant "SS_SK" ;
+    dicom:SoftwareVersions "26_LX_MR_Software_release:MP24.0_R03_1712.b" ;
+    nidm:hadAcquisitionModality nidm:MagneticResonanceImaging ;
+    nidm:hadImageContrastType nidm:T1Weighted ;
+    nidm:hadImageUsageType nidm:Anatomical ;
+    nfo:filename "bids::sub-015/anat/sub-015_T1w.nii.gz" ;
+    prov:wasGeneratedBy niiri:b4c3180d-ef77-11f1-921b-00d49e6f40c7 .
+
+niiri:b4cbc4db-ef77-11f1-b2a5-00d49e6f40c7 a nidm:Session,
+        prov:Activity ;
+    dct:isPartOf niiri:ac8c5e27-ef77-11f1-8455-00d49e6f40c7 .
+
+niiri:b4cd2478-ef77-11f1-a996-00d49e6f40c7 a nidm:Acquisition,
+        prov:Activity ;
+    dct:isPartOf niiri:b4cbc4db-ef77-11f1-b2a5-00d49e6f40c7 ;
+    prov:qualifiedAssociation [ a prov:Association ;
+            prov:agent niiri:b22530b1-ef77-11f1-9d5e-00d49e6f40c7 ;
+            prov:hadRole sio:Subject ] .
+
+niiri:b4cd2479-ef77-11f1-ba2e-00d49e6f40c7 a nidm:AcquisitionObject,
+        prov:Entity ;
+    bids:EchoTime 3.092e-03 ;
+    bids:FlipAngle 12 ;
+    crypto:sha512 "6b62a3162ef40946bca604cd1c06bcf9afc70c5820a6855494c1b4c2e740f5b3314d184097622c6652e850df56c4f907960484e04e4c5b9718abfef77a9481d5" ;
+    dicom:DeviceSerialNumber "000000030130MR01" ;
+    dicom:ImageType "ORIGINAL,PRIMARY,OTHER" ;
+    dicom:InversionTime 4.5e-01 ;
+    dicom:MRAcquisitionType "3D" ;
+    dicom:MagneticFieldStrength 3 ;
+    dicom:Manufacturer "GE" ;
+    dicom:PatientPosition "HFS" ;
+    dicom:PixelBandwidth 2.44141e+02 ;
+    dicom:ProtocolName "Ax_3D_T1_BRAVO_ISO_1mm" ;
+    dicom:RepetitionTime 8.416e-03 ;
+    dicom:ScanOptions "FAST_GEMS_EDR_GEMS_FILTERED_GEMS_IR_GEMS" ;
+    dicom:ScanningSequence "GR" ;
+    dicom:SequenceVariant "SS_SK" ;
+    dicom:SoftwareVersions "27_LX_MR_Software_release:MP26.0_R01_1824.b" ;
+    nidm:hadAcquisitionModality nidm:MagneticResonanceImaging ;
+    nidm:hadImageContrastType nidm:T1Weighted ;
+    nidm:hadImageUsageType nidm:Anatomical ;
+    nfo:filename "bids::sub-016/anat/sub-016_T1w.nii.gz" ;
+    prov:wasGeneratedBy niiri:b4cd2478-ef77-11f1-a996-00d49e6f40c7 .
+
+niiri:b4d7c60f-ef77-11f1-9c0a-00d49e6f40c7 a nidm:Session,
+        prov:Activity ;
+    dct:isPartOf niiri:ac8c5e27-ef77-11f1-8455-00d49e6f40c7 .
+
+niiri:b4d936a2-ef77-11f1-982d-00d49e6f40c7 a nidm:Acquisition,
+        prov:Activity ;
+    dct:isPartOf niiri:b4d7c60f-ef77-11f1-9c0a-00d49e6f40c7 ;
+    prov:qualifiedAssociation [ a prov:Association ;
+            prov:agent niiri:b22530b6-ef77-11f1-acb6-00d49e6f40c7 ;
+            prov:hadRole sio:Subject ] .
+
+niiri:b4d95da4-ef77-11f1-a251-00d49e6f40c7 a nidm:AcquisitionObject,
+        prov:Entity ;
+    bids:EchoTime 3.112e-03 ;
+    bids:FlipAngle 12 ;
+    crypto:sha512 "7cb6753df6196757fdc960dd574e67389e7f3d58da3e12984742a20da3f2cdcad754cd15cb9f5dab37c1c4138def717cf5390562487ed5d1348d45f7616032ee" ;
+    dicom:DeviceSerialNumber "000000030130MR01" ;
+    dicom:ImageType "ORIGINAL,PRIMARY,OTHER" ;
+    dicom:InversionTime 4.5e-01 ;
+    dicom:MRAcquisitionType "3D" ;
+    dicom:MagneticFieldStrength 3 ;
+    dicom:Manufacturer "GE" ;
+    dicom:PatientPosition "HFS" ;
+    dicom:PixelBandwidth 2.44141e+02 ;
+    dicom:ProtocolName "Ax_3D_T1_BRAVO_ISO_1mm" ;
+    dicom:RepetitionTime 8.4e-03 ;
+    dicom:ScanOptions "FAST_GEMS_EDR_GEMS_FILTERED_GEMS_IR_GEMS" ;
+    dicom:ScanningSequence "GR" ;
+    dicom:SequenceVariant "SS_SK" ;
+    dicom:SoftwareVersions "27_LX_MR_Software_release:MP26.0_R01_1824.b" ;
+    nidm:hadAcquisitionModality nidm:MagneticResonanceImaging ;
+    nidm:hadImageContrastType nidm:T1Weighted ;
+    nidm:hadImageUsageType nidm:Anatomical ;
+    nfo:filename "bids::sub-017/anat/sub-017_T1w.nii.gz" ;
+    prov:wasGeneratedBy niiri:b4d936a2-ef77-11f1-982d-00d49e6f40c7 .
+
+niiri:b4e3619b-ef77-11f1-91fc-00d49e6f40c7 a nidm:Session,
+        prov:Activity ;
+    dct:isPartOf niiri:ac8c5e27-ef77-11f1-8455-00d49e6f40c7 .
+
+niiri:b4e4b5ff-ef77-11f1-ae93-00d49e6f40c7 a nidm:Acquisition,
+        prov:Activity ;
+    dct:isPartOf niiri:b4e3619b-ef77-11f1-91fc-00d49e6f40c7 ;
+    prov:qualifiedAssociation [ a prov:Association ;
+            prov:agent niiri:b22530bb-ef77-11f1-9709-00d49e6f40c7 ;
+            prov:hadRole sio:Subject ] .
+
+niiri:b4e4b600-ef77-11f1-9352-00d49e6f40c7 a nidm:AcquisitionObject,
+        prov:Entity ;
+    bids:EchoTime 3.116e-03 ;
+    bids:FlipAngle 12 ;
+    crypto:sha512 "e9abd2bf5ae66ed81c2be5ab2811598b0ab9f40c4cdb216246c184ba13c16d750886c80e0db9b782e6bda589dba9559979fe8e9d2f98883128238863a7254e2a" ;
+    dicom:DeviceSerialNumber "000000030130MR01" ;
+    dicom:ImageType "ORIGINAL,PRIMARY,OTHER" ;
+    dicom:InversionTime 4.5e-01 ;
+    dicom:MRAcquisitionType "3D" ;
+    dicom:MagneticFieldStrength 3 ;
+    dicom:Manufacturer "GE" ;
+    dicom:PatientPosition "HFS" ;
+    dicom:PixelBandwidth 2.44141e+02 ;
+    dicom:ProtocolName "Ax_3D_T1_BRAVO_ISO_1mm" ;
+    dicom:RepetitionTime 8.396e-03 ;
+    dicom:ScanOptions "FAST_GEMS_EDR_GEMS_FILTERED_GEMS_IR_GEMS" ;
+    dicom:ScanningSequence "GR" ;
+    dicom:SequenceVariant "SS_SK" ;
+    dicom:SoftwareVersions "27_LX_MR_Software_release:MP26.0_R01_1824.b" ;
+    nidm:hadAcquisitionModality nidm:MagneticResonanceImaging ;
+    nidm:hadImageContrastType nidm:T1Weighted ;
+    nidm:hadImageUsageType nidm:Anatomical ;
+    nfo:filename "bids::sub-018/anat/sub-018_T1w.nii.gz" ;
+    prov:wasGeneratedBy niiri:b4e4b5ff-ef77-11f1-ae93-00d49e6f40c7 .
+
+niiri:b4f208ce-ef77-11f1-8d58-00d49e6f40c7 a nidm:Session,
+        prov:Activity ;
+    dct:isPartOf niiri:ac8c5e27-ef77-11f1-8455-00d49e6f40c7 .
+
+niiri:b4f4e4db-ef77-11f1-a7f1-00d49e6f40c7 a nidm:Acquisition,
+        prov:Activity ;
+    dct:isPartOf niiri:b4f208ce-ef77-11f1-8d58-00d49e6f40c7 ;
+    prov:qualifiedAssociation [ a prov:Association ;
+            prov:agent niiri:b22530c0-ef77-11f1-8e8c-00d49e6f40c7 ;
+            prov:hadRole sio:Subject ] .
+
+niiri:b4f50c03-ef77-11f1-a535-00d49e6f40c7 a nidm:AcquisitionObject,
+        prov:Entity ;
+    bids:EchoTime 3.092e-03 ;
+    bids:FlipAngle 12 ;
+    crypto:sha512 "faf8e0d48d8f02a754f2b872aed286234bac17e57f0d5c29902ff9f112d3f17b4684a82979ac84460e9f63d8d7c34874b0a5d44162446574cba2a3340eed8941" ;
+    dicom:DeviceSerialNumber "000000030130MR01" ;
+    dicom:ImageType "ORIGINAL,PRIMARY,OTHER" ;
+    dicom:InversionTime 4.5e-01 ;
+    dicom:MRAcquisitionType "3D" ;
+    dicom:MagneticFieldStrength 3 ;
+    dicom:Manufacturer "GE" ;
+    dicom:PatientPosition "HFS" ;
+    dicom:PixelBandwidth 2.44141e+02 ;
+    dicom:ProtocolName "Ax_3D_T1_BRAVO_ISO_1mm" ;
+    dicom:RepetitionTime 8.42e-03 ;
+    dicom:ScanOptions "FAST_GEMS_EDR_GEMS_FILTERED_GEMS_IR_GEMS" ;
+    dicom:ScanningSequence "GR" ;
+    dicom:SequenceVariant "SS_SK" ;
+    dicom:SoftwareVersions "27_LX_MR_Software_release:MP26.0_R01_1824.b" ;
+    nidm:hadAcquisitionModality nidm:MagneticResonanceImaging ;
+    nidm:hadImageContrastType nidm:T1Weighted ;
+    nidm:hadImageUsageType nidm:Anatomical ;
+    nfo:filename "bids::sub-019/anat/sub-019_T1w.nii.gz" ;
+    prov:wasGeneratedBy niiri:b4f4e4db-ef77-11f1-a7f1-00d49e6f40c7 .
+
+niiri:b50385b6-ef77-11f1-b61a-00d49e6f40c7 a nidm:Session,
+        prov:Activity ;
+    dct:isPartOf niiri:ac8c5e27-ef77-11f1-8455-00d49e6f40c7 .
+
+niiri:b504f208-ef77-11f1-a4d5-00d49e6f40c7 a nidm:Acquisition,
+        prov:Activity ;
+    dct:isPartOf niiri:b50385b6-ef77-11f1-b61a-00d49e6f40c7 ;
+    prov:qualifiedAssociation [ a prov:Association ;
+            prov:agent niiri:b22530c5-ef77-11f1-8cef-00d49e6f40c7 ;
+            prov:hadRole sio:Subject ] .
+
+niiri:b504f209-ef77-11f1-a9be-00d49e6f40c7 a nidm:AcquisitionObject,
+        prov:Entity ;
+    bids:EchoTime 3.092e-03 ;
+    bids:FlipAngle 12 ;
+    crypto:sha512 "d8d1aed9e653eb21daccf49592366e31ca1dc1e6f5d00bd4120ae9193ca1e0d3589aa2956c76dc592b56d984ae3d433fbf345f67643833e26474d193960d087a" ;
+    dicom:DeviceSerialNumber "000000030130MR01" ;
+    dicom:ImageType "ORIGINAL,PRIMARY,OTHER" ;
+    dicom:InversionTime 4.5e-01 ;
+    dicom:MRAcquisitionType "3D" ;
+    dicom:MagneticFieldStrength 3 ;
+    dicom:Manufacturer "GE" ;
+    dicom:PatientPosition "HFS" ;
+    dicom:PixelBandwidth 2.44141e+02 ;
+    dicom:ProtocolName "Ax_3D_T1_BRAVO_ISO_1mm" ;
+    dicom:RepetitionTime 8.4e-03 ;
+    dicom:ScanOptions "FAST_GEMS_EDR_GEMS_FILTERED_GEMS_IR_GEMS" ;
+    dicom:ScanningSequence "GR" ;
+    dicom:SequenceVariant "SS_SK" ;
+    dicom:SoftwareVersions "27_LX_MR_Software_release:MP26.0_R01_1824.b" ;
+    nidm:hadAcquisitionModality nidm:MagneticResonanceImaging ;
+    nidm:hadImageContrastType nidm:T1Weighted ;
+    nidm:hadImageUsageType nidm:Anatomical ;
+    nfo:filename "bids::sub-020/anat/sub-020_T1w.nii.gz" ;
+    prov:wasGeneratedBy niiri:b504f208-ef77-11f1-a4d5-00d49e6f40c7 .
+
+niiri:b5121581-ef77-11f1-8c78-00d49e6f40c7 a nidm:Session,
+        prov:Activity ;
+    dct:isPartOf niiri:ac8c5e27-ef77-11f1-8455-00d49e6f40c7 .
+
+niiri:b5138c40-ef77-11f1-9ecf-00d49e6f40c7 a nidm:Acquisition,
+        prov:Activity ;
+    dct:isPartOf niiri:b5121581-ef77-11f1-8c78-00d49e6f40c7 ;
+    prov:qualifiedAssociation [ a prov:Association ;
+            prov:agent niiri:b22530ca-ef77-11f1-8059-00d49e6f40c7 ;
+            prov:hadRole sio:Subject ] .
+
+niiri:b513b343-ef77-11f1-9216-00d49e6f40c7 a nidm:AcquisitionObject,
+        prov:Entity ;
+    bids:EchoTime 3.108e-03 ;
+    bids:FlipAngle 12 ;
+    crypto:sha512 "cce544c3bd5a87795d206c8fb25ef46e8522766c43e5a3bc74a723c5d2b9406367ee522d66f375d59f5d98ff5fd5bafbd4e0a25701d16d6397f5b599eea8e4d4" ;
+    dicom:DeviceSerialNumber "000000030130MR01" ;
+    dicom:ImageType "ORIGINAL,PRIMARY,OTHER" ;
+    dicom:InversionTime 4.5e-01 ;
+    dicom:MRAcquisitionType "3D" ;
+    dicom:MagneticFieldStrength 3 ;
+    dicom:Manufacturer "GE" ;
+    dicom:PatientPosition "HFS" ;
+    dicom:PixelBandwidth 2.44141e+02 ;
+    dicom:ProtocolName "Ax_3D_T1_BRAVO_ISO_1mm" ;
+    dicom:RepetitionTime 8.396e-03 ;
+    dicom:ScanOptions "FAST_GEMS_EDR_GEMS_FILTERED_GEMS_IR_GEMS" ;
+    dicom:ScanningSequence "GR" ;
+    dicom:SequenceVariant "SS_SK" ;
+    dicom:SoftwareVersions "27_LX_MR_Software_release:MP26.0_R01_1824.b" ;
+    nidm:hadAcquisitionModality nidm:MagneticResonanceImaging ;
+    nidm:hadImageContrastType nidm:T1Weighted ;
+    nidm:hadImageUsageType nidm:Anatomical ;
+    nfo:filename "bids::sub-021/anat/sub-021_T1w.nii.gz" ;
+    prov:wasGeneratedBy niiri:b5138c40-ef77-11f1-9ecf-00d49e6f40c7 .
+
+niiri:b5363d43-ef77-11f1-8c92-00d49e6f40c7 a nidm:Session,
+        prov:Activity ;
+    dct:isPartOf niiri:ac8c5e27-ef77-11f1-8455-00d49e6f40c7 .
+
+niiri:b538798d-ef77-11f1-87d1-00d49e6f40c7 a nidm:Acquisition,
+        prov:Activity ;
+    dct:isPartOf niiri:b5363d43-ef77-11f1-8c92-00d49e6f40c7 ;
+    prov:qualifiedAssociation [ a prov:Association ;
+            prov:agent niiri:b22530cf-ef77-11f1-88d9-00d49e6f40c7 ;
+            prov:hadRole sio:Subject ] .
+
+niiri:b538a332-ef77-11f1-b92e-00d49e6f40c7 a nidm:AcquisitionObject,
+        prov:Entity ;
+    bids:EchoTime 3.1e-03 ;
+    bids:FlipAngle 12 ;
+    crypto:sha512 "f796932ed5c02f2e07f232abe06e1539a2a18d568cc0c872ad49f9cd3887bde93593757070b64ee73107b2ff4d0016ea258a3c725100621dfaf7ed43bd67173c" ;
+    dicom:DeviceSerialNumber "000000030130MR01" ;
+    dicom:ImageType "ORIGINAL,PRIMARY,OTHER" ;
+    dicom:InversionTime 4.5e-01 ;
+    dicom:MRAcquisitionType "3D" ;
+    dicom:MagneticFieldStrength 3 ;
+    dicom:Manufacturer "GE" ;
+    dicom:PatientPosition "HFS" ;
+    dicom:PixelBandwidth 2.44141e+02 ;
+    dicom:ProtocolName "Ax_3D_T1_BRAVO_ISO_1mm" ;
+    dicom:RepetitionTime 8.424e-03 ;
+    dicom:ScanOptions "FAST_GEMS_EDR_GEMS_FILTERED_GEMS_IR_GEMS" ;
+    dicom:ScanningSequence "GR" ;
+    dicom:SequenceVariant "SS_SK" ;
+    dicom:SoftwareVersions "27_LX_MR_Software_release:MP26.0_R01_1824.b" ;
+    nidm:hadAcquisitionModality nidm:MagneticResonanceImaging ;
+    nidm:hadImageContrastType nidm:T1Weighted ;
+    nidm:hadImageUsageType nidm:Anatomical ;
+    nfo:filename "bids::sub-022/anat/sub-022_T1w.nii.gz" ;
+    prov:wasGeneratedBy niiri:b538798d-ef77-11f1-87d1-00d49e6f40c7 .
+
+niiri:b54ca269-ef77-11f1-bce4-00d49e6f40c7 a nidm:Session,
+        prov:Activity ;
+    dct:isPartOf niiri:ac8c5e27-ef77-11f1-8455-00d49e6f40c7 .
+
+niiri:b54f0fd9-ef77-11f1-8979-00d49e6f40c7 a nidm:Acquisition,
+        prov:Activity ;
+    dct:isPartOf niiri:b54ca269-ef77-11f1-bce4-00d49e6f40c7 ;
+    prov:qualifiedAssociation [ a prov:Association ;
+            prov:agent niiri:b22530d4-ef77-11f1-9bf0-00d49e6f40c7 ;
+            prov:hadRole sio:Subject ] .
+
+niiri:b54f0fda-ef77-11f1-a798-00d49e6f40c7 a nidm:AcquisitionObject,
+        prov:Entity ;
+    bids:EchoTime 3.108e-03 ;
+    bids:FlipAngle 12 ;
+    crypto:sha512 "c2c67a60a3575a30d5707eba9bdd3f10582d8fca42eac879a71cfc109f0a0a3113777929fbf383c5681928d0b89b1f27675c7dae218f1b861b52f024f921734e" ;
+    dicom:DeviceSerialNumber "000000030130MR01" ;
+    dicom:ImageType "ORIGINAL,PRIMARY,OTHER" ;
+    dicom:InversionTime 4.5e-01 ;
+    dicom:MRAcquisitionType "3D" ;
+    dicom:MagneticFieldStrength 3 ;
+    dicom:Manufacturer "GE" ;
+    dicom:PatientPosition "HFS" ;
+    dicom:PixelBandwidth 2.44141e+02 ;
+    dicom:ProtocolName "Ax_3D_T1_BRAVO_ISO_1mm" ;
+    dicom:RepetitionTime 8.32e-03 ;
+    dicom:ScanOptions "FAST_GEMS_EDR_GEMS_FILTERED_GEMS_IR_GEMS" ;
+    dicom:ScanningSequence "GR" ;
+    dicom:SequenceVariant "SS_SK" ;
+    dicom:SoftwareVersions "27_LX_MR_Software_release:MP26.0_R01_1824.b" ;
+    nidm:hadAcquisitionModality nidm:MagneticResonanceImaging ;
+    nidm:hadImageContrastType nidm:T1Weighted ;
+    nidm:hadImageUsageType nidm:Anatomical ;
+    nfo:filename "bids::sub-023/anat/sub-023_T1w.nii.gz" ;
+    prov:wasGeneratedBy niiri:b54f0fd9-ef77-11f1-8979-00d49e6f40c7 .
+
+niiri:b55e6038-ef77-11f1-aff9-00d49e6f40c7 a nidm:Session,
+        prov:Activity ;
+    dct:isPartOf niiri:ac8c5e27-ef77-11f1-8455-00d49e6f40c7 .
+
+niiri:b55fec17-ef77-11f1-8d42-00d49e6f40c7 a nidm:Acquisition,
+        prov:Activity ;
+    dct:isPartOf niiri:b55e6038-ef77-11f1-aff9-00d49e6f40c7 ;
+    prov:qualifiedAssociation [ a prov:Association ;
+            prov:agent niiri:b22530d9-ef77-11f1-b8ce-00d49e6f40c7 ;
+            prov:hadRole sio:Subject ] .
+
+niiri:b55fec18-ef77-11f1-bf68-00d49e6f40c7 a nidm:AcquisitionObject,
+        prov:Entity ;
+    bids:EchoTime 3.104e-03 ;
+    bids:FlipAngle 12 ;
+    crypto:sha512 "7cdbd5148a892f7ce95e7da6be822850768df2a6fd504f982ab5b25a70e80bf34872f0714c020e3e5e17e38bc2c1e3b075498b8b96a6a787d2bd0f3d0ad47d29" ;
+    dicom:DeviceSerialNumber "000000030130MR01" ;
+    dicom:ImageType "ORIGINAL,PRIMARY,OTHER" ;
+    dicom:InversionTime 4.5e-01 ;
+    dicom:MRAcquisitionType "3D" ;
+    dicom:MagneticFieldStrength 3 ;
+    dicom:Manufacturer "GE" ;
+    dicom:PatientPosition "HFS" ;
+    dicom:PixelBandwidth 2.44141e+02 ;
+    dicom:ProtocolName "Ax_3D_T1_BRAVO_ISO_1mm" ;
+    dicom:RepetitionTime 8.328e-03 ;
+    dicom:ScanOptions "FAST_GEMS_EDR_GEMS_FILTERED_GEMS_IR_GEMS" ;
+    dicom:ScanningSequence "GR" ;
+    dicom:SequenceVariant "SS_SK" ;
+    dicom:SoftwareVersions "27_LX_MR_Software_release:MP26.0_R01_1824.b" ;
+    nidm:hadAcquisitionModality nidm:MagneticResonanceImaging ;
+    nidm:hadImageContrastType nidm:T1Weighted ;
+    nidm:hadImageUsageType nidm:Anatomical ;
+    nfo:filename "bids::sub-024/anat/sub-024_T1w.nii.gz" ;
+    prov:wasGeneratedBy niiri:b55fec17-ef77-11f1-8d42-00d49e6f40c7 .
+
+niiri:b56b8422-ef77-11f1-8183-00d49e6f40c7 a nidm:Session,
+        prov:Activity ;
+    dct:isPartOf niiri:ac8c5e27-ef77-11f1-8455-00d49e6f40c7 .
+
+niiri:b56e2d54-ef77-11f1-ab01-00d49e6f40c7 a nidm:Acquisition,
+        prov:Activity ;
+    dct:isPartOf niiri:b56b8422-ef77-11f1-8183-00d49e6f40c7 ;
+    prov:qualifiedAssociation [ a prov:Association ;
+            prov:agent niiri:b22530de-ef77-11f1-ad4b-00d49e6f40c7 ;
+            prov:hadRole sio:Subject ] .
+
+niiri:b56e545a-ef77-11f1-ab80-00d49e6f40c7 a nidm:AcquisitionObject,
+        prov:Entity ;
+    bids:EchoTime 3.108e-03 ;
+    bids:FlipAngle 12 ;
+    crypto:sha512 "46adae9a2bd340e9b9be123fbf0df7c596607454094b1b59a7a5badd36b5088d63d1113aa1bcf0604408d6faa0ad7c8411826855b94b3c908ab55dd81b9d23ab" ;
+    dicom:DeviceSerialNumber "000000030130MR01" ;
+    dicom:ImageType "ORIGINAL,PRIMARY,OTHER" ;
+    dicom:InversionTime 4.5e-01 ;
+    dicom:MRAcquisitionType "3D" ;
+    dicom:MagneticFieldStrength 3 ;
+    dicom:Manufacturer "GE" ;
+    dicom:PatientPosition "HFS" ;
+    dicom:PixelBandwidth 2.44141e+02 ;
+    dicom:ProtocolName "Ax_3D_T1_BRAVO_ISO_1mm" ;
+    dicom:RepetitionTime 8.384e-03 ;
+    dicom:ScanOptions "FAST_GEMS_EDR_GEMS_FILTERED_GEMS_IR_GEMS" ;
+    dicom:ScanningSequence "GR" ;
+    dicom:SequenceVariant "SS_SK" ;
+    dicom:SoftwareVersions "27_LX_MR_Software_release:MP26.0_R01_1824.b" ;
+    nidm:hadAcquisitionModality nidm:MagneticResonanceImaging ;
+    nidm:hadImageContrastType nidm:T1Weighted ;
+    nidm:hadImageUsageType nidm:Anatomical ;
+    nfo:filename "bids::sub-025/anat/sub-025_T1w.nii.gz" ;
+    prov:wasGeneratedBy niiri:b56e2d54-ef77-11f1-ab01-00d49e6f40c7 .
+
+niiri:b58a4ff4-ef77-11f1-b333-00d49e6f40c7 a nidm:Session,
+        prov:Activity ;
+    dct:isPartOf niiri:ac8c5e27-ef77-11f1-8455-00d49e6f40c7 .
+
+niiri:b58b8887-ef77-11f1-b808-00d49e6f40c7 a nidm:Acquisition,
+        prov:Activity ;
+    dct:isPartOf niiri:b58a4ff4-ef77-11f1-b333-00d49e6f40c7 ;
+    prov:qualifiedAssociation [ a prov:Association ;
+            prov:agent niiri:b227977b-ef77-11f1-aefa-00d49e6f40c7 ;
+            prov:hadRole sio:Subject ] .
+
+niiri:b58b8888-ef77-11f1-834d-00d49e6f40c7 a nidm:AcquisitionObject,
+        prov:Entity ;
+    bids:EchoTime 3.104e-03 ;
+    bids:FlipAngle 12 ;
+    crypto:sha512 "2d2b57bf037b0ce5750726f872328eedc9483270e426dceb38466e260fc89de45f5657b2c33ebbbfcea716efbe7a0da5d47465c186a6ef1f0a3a6a903960dcc4" ;
+    dicom:DeviceSerialNumber "000000030130MR01" ;
+    dicom:ImageType "ORIGINAL,PRIMARY,OTHER" ;
+    dicom:InversionTime 4.5e-01 ;
+    dicom:MRAcquisitionType "3D" ;
+    dicom:MagneticFieldStrength 3 ;
+    dicom:Manufacturer "GE" ;
+    dicom:PatientPosition "HFS" ;
+    dicom:PixelBandwidth 2.44141e+02 ;
+    dicom:ProtocolName "Ax_3D_T1_BRAVO_ISO_1mm" ;
+    dicom:RepetitionTime 8.336e-03 ;
+    dicom:ScanOptions "FAST_GEMS_EDR_GEMS_FILTERED_GEMS_IR_GEMS" ;
+    dicom:ScanningSequence "GR" ;
+    dicom:SequenceVariant "SS_SK" ;
+    dicom:SoftwareVersions "27_LX_MR_Software_release:MP26.0_R01_1824.b" ;
+    nidm:hadAcquisitionModality nidm:MagneticResonanceImaging ;
+    nidm:hadImageContrastType nidm:T1Weighted ;
+    nidm:hadImageUsageType nidm:Anatomical ;
+    nfo:filename "bids::sub-026/anat/sub-026_T1w.nii.gz" ;
+    prov:wasGeneratedBy niiri:b58b8887-ef77-11f1-b808-00d49e6f40c7 .
+
+niiri:b599cbc2-ef77-11f1-b1f5-00d49e6f40c7 a nidm:Session,
+        prov:Activity ;
+    dct:isPartOf niiri:ac8c5e27-ef77-11f1-8455-00d49e6f40c7 .
+
+niiri:b59c16b5-ef77-11f1-bd30-00d49e6f40c7 a nidm:Acquisition,
+        prov:Activity ;
+    dct:isPartOf niiri:b599cbc2-ef77-11f1-b1f5-00d49e6f40c7 ;
+    prov:qualifiedAssociation [ a prov:Association ;
+            prov:agent niiri:b2279780-ef77-11f1-ae63-00d49e6f40c7 ;
+            prov:hadRole sio:Subject ] .
+
+niiri:b59c3dcc-ef77-11f1-87a4-00d49e6f40c7 a nidm:AcquisitionObject,
+        prov:Entity ;
+    bids:EchoTime 3.112e-03 ;
+    bids:FlipAngle 12 ;
+    crypto:sha512 "24e64c7bebaca5210cd28b3c3f9ab877c3fc34c3064ac086caee3087d6e72b8a92c8f155ff1859c5400a0ae3259668b1626a8174bcb93a6f507b4cba9bf1da33" ;
+    dicom:DeviceSerialNumber "000000030130MR01" ;
+    dicom:ImageType "ORIGINAL,PRIMARY,OTHER" ;
+    dicom:InversionTime 4.5e-01 ;
+    dicom:MRAcquisitionType "3D" ;
+    dicom:MagneticFieldStrength 3 ;
+    dicom:Manufacturer "GE" ;
+    dicom:PatientPosition "HFS" ;
+    dicom:PixelBandwidth 2.44141e+02 ;
+    dicom:ProtocolName "Ax_3D_T1_BRAVO_ISO_1mm" ;
+    dicom:RepetitionTime 8.384e-03 ;
+    dicom:ScanOptions "FAST_GEMS_EDR_GEMS_FILTERED_GEMS_IR_GEMS" ;
+    dicom:ScanningSequence "GR" ;
+    dicom:SequenceVariant "SS_SK" ;
+    dicom:SoftwareVersions "27_LX_MR_Software_release:MP26.0_R01_1824.b" ;
+    nidm:hadAcquisitionModality nidm:MagneticResonanceImaging ;
+    nidm:hadImageContrastType nidm:T1Weighted ;
+    nidm:hadImageUsageType nidm:Anatomical ;
+    nfo:filename "bids::sub-027/anat/sub-027_T1w.nii.gz" ;
+    prov:wasGeneratedBy niiri:b59c16b5-ef77-11f1-bd30-00d49e6f40c7 .
+
+niiri:b5ad9f54-ef77-11f1-b3e4-00d49e6f40c7 a nidm:Session,
+        prov:Activity ;
+    dct:isPartOf niiri:ac8c5e27-ef77-11f1-8455-00d49e6f40c7 .
+
+niiri:b5aeff0f-ef77-11f1-881d-00d49e6f40c7 a nidm:Acquisition,
+        prov:Activity ;
+    dct:isPartOf niiri:b5ad9f54-ef77-11f1-b3e4-00d49e6f40c7 ;
+    prov:qualifiedAssociation [ a prov:Association ;
+            prov:agent niiri:b22811a8-ef77-11f1-b92c-00d49e6f40c7 ;
+            prov:hadRole sio:Subject ] .
+
+niiri:b5aeff10-ef77-11f1-9de6-00d49e6f40c7 a nidm:AcquisitionObject,
+        prov:Entity ;
+    bids:EchoTime 3.08e-03 ;
+    bids:FlipAngle 12 ;
+    crypto:sha512 "41449026a0af1aa4e39914dd7ccd5393d63013d35881040e95df3105a767013df3b8abba7e090edc1e504254174329cccf7604533a61ef422c2c4440baf901b0" ;
+    dicom:DeviceSerialNumber "000000030130MR01" ;
+    dicom:ImageType "ORIGINAL,PRIMARY,OTHER" ;
+    dicom:InversionTime 4.5e-01 ;
+    dicom:MRAcquisitionType "3D" ;
+    dicom:MagneticFieldStrength 3 ;
+    dicom:Manufacturer "GE" ;
+    dicom:PatientPosition "HFS" ;
+    dicom:PixelBandwidth 2.44141e+02 ;
+    dicom:ProtocolName "Ax_3D_T1_BRAVO_ISO_1mm" ;
+    dicom:RepetitionTime 8.42e-03 ;
+    dicom:ScanOptions "FAST_GEMS_EDR_GEMS_FILTERED_GEMS_IR_GEMS" ;
+    dicom:ScanningSequence "GR" ;
+    dicom:SequenceVariant "SS_SK" ;
+    dicom:SoftwareVersions "27_LX_MR_Software_release:MP26.0_R01_1824.b" ;
+    nidm:hadAcquisitionModality nidm:MagneticResonanceImaging ;
+    nidm:hadImageContrastType nidm:T1Weighted ;
+    nidm:hadImageUsageType nidm:Anatomical ;
+    nfo:filename "bids::sub-028/anat/sub-028_T1w.nii.gz" ;
+    prov:wasGeneratedBy niiri:b5aeff0f-ef77-11f1-881d-00d49e6f40c7 .
+
+niiri:b5bb097f-ef77-11f1-877e-00d49e6f40c7 a nidm:Session,
+        prov:Activity ;
+    dct:isPartOf niiri:ac8c5e27-ef77-11f1-8455-00d49e6f40c7 .
+
+niiri:b5bce2ec-ef77-11f1-92d6-00d49e6f40c7 a nidm:Acquisition,
+        prov:Activity ;
+    dct:isPartOf niiri:b5bb097f-ef77-11f1-877e-00d49e6f40c7 ;
+    prov:qualifiedAssociation [ a prov:Association ;
+            prov:agent niiri:b22811ad-ef77-11f1-9e75-00d49e6f40c7 ;
+            prov:hadRole sio:Subject ] .
+
+niiri:b5bce2ed-ef77-11f1-b3c1-00d49e6f40c7 a nidm:AcquisitionObject,
+        prov:Entity ;
+    bids:EchoTime 3.096e-03 ;
+    bids:FlipAngle 12 ;
+    crypto:sha512 "286c8d48f9093d0e66d1a0f5c0db481ac2a08780f9ab1251064bc990cefa8ac610a600a9a2e3763d11af55d2f95403a1716af0bef8ff1b50300f24b0e048dc3f" ;
+    dicom:DeviceSerialNumber "000000030130MR01" ;
+    dicom:ImageType "ORIGINAL,PRIMARY,OTHER" ;
+    dicom:InversionTime 4.5e-01 ;
+    dicom:MRAcquisitionType "3D" ;
+    dicom:MagneticFieldStrength 3 ;
+    dicom:Manufacturer "GE" ;
+    dicom:PatientPosition "HFS" ;
+    dicom:PixelBandwidth 2.44141e+02 ;
+    dicom:ProtocolName "Ax_3D_T1_BRAVO_ISO_1mm" ;
+    dicom:RepetitionTime 8.332e-03 ;
+    dicom:ScanOptions "FAST_GEMS_EDR_GEMS_FILTERED_GEMS_IR_GEMS" ;
+    dicom:ScanningSequence "GR" ;
+    dicom:SequenceVariant "SS_SK" ;
+    dicom:SoftwareVersions "27_LX_MR_Software_release:MP26.0_R01_1824.b" ;
+    nidm:hadAcquisitionModality nidm:MagneticResonanceImaging ;
+    nidm:hadImageContrastType nidm:T1Weighted ;
+    nidm:hadImageUsageType nidm:Anatomical ;
+    nfo:filename "bids::sub-029/anat/sub-029_T1w.nii.gz" ;
+    prov:wasGeneratedBy niiri:b5bce2ec-ef77-11f1-92d6-00d49e6f40c7 .
+
+niiri:b5c6c0d2-ef77-11f1-a644-00d49e6f40c7 a nidm:Session,
+        prov:Activity ;
+    dct:isPartOf niiri:ac8c5e27-ef77-11f1-8455-00d49e6f40c7 .
+
+niiri:b5cab71b-ef77-11f1-80eb-00d49e6f40c7 a nidm:Acquisition,
+        prov:Activity ;
+    dct:isPartOf niiri:b5c6c0d2-ef77-11f1-a644-00d49e6f40c7 ;
+    prov:qualifiedAssociation [ a prov:Association ;
+            prov:agent niiri:b22811b2-ef77-11f1-9422-00d49e6f40c7 ;
+            prov:hadRole sio:Subject ] .
+
+niiri:b5cab71c-ef77-11f1-99b8-00d49e6f40c7 a nidm:AcquisitionObject,
+        prov:Entity ;
+    bids:EchoTime 3.108e-03 ;
+    bids:FlipAngle 12 ;
+    crypto:sha512 "de14a10aadaf75a3c771d645fd4839a29a70f63ca9dbc46acd30b38b19561e39fdc6c25d2baece8de184242b5d04d302547fca5a6a22552c324774a0e427e7cc" ;
+    dicom:DeviceSerialNumber "000000030130MR01" ;
+    dicom:ImageType "ORIGINAL,PRIMARY,OTHER" ;
+    dicom:InversionTime 4.5e-01 ;
+    dicom:MRAcquisitionType "3D" ;
+    dicom:MagneticFieldStrength 3 ;
+    dicom:Manufacturer "GE" ;
+    dicom:PatientPosition "HFS" ;
+    dicom:PixelBandwidth 2.44141e+02 ;
+    dicom:ProtocolName "Ax_3D_T1_BRAVO_ISO_1mm" ;
+    dicom:RepetitionTime 8.392e-03 ;
+    dicom:ScanOptions "FAST_GEMS_EDR_GEMS_FILTERED_GEMS_IR_GEMS" ;
+    dicom:ScanningSequence "GR" ;
+    dicom:SequenceVariant "SS_SK" ;
+    dicom:SoftwareVersions "27_LX_MR_Software_release:MP26.0_R01_1824.b" ;
+    nidm:hadAcquisitionModality nidm:MagneticResonanceImaging ;
+    nidm:hadImageContrastType nidm:T1Weighted ;
+    nidm:hadImageUsageType nidm:Anatomical ;
+    nfo:filename "bids::sub-030/anat/sub-030_T1w.nii.gz" ;
+    prov:wasGeneratedBy niiri:b5cab71b-ef77-11f1-80eb-00d49e6f40c7 .
+
+niiri:b5d836e4-ef77-11f1-9ee5-00d49e6f40c7 a nidm:Session,
+        prov:Activity ;
+    dct:isPartOf niiri:ac8c5e27-ef77-11f1-8455-00d49e6f40c7 .
+
+niiri:b5d966b5-ef77-11f1-a78d-00d49e6f40c7 a nidm:Acquisition,
+        prov:Activity ;
+    dct:isPartOf niiri:b5d836e4-ef77-11f1-9ee5-00d49e6f40c7 ;
+    prov:qualifiedAssociation [ a prov:Association ;
+            prov:agent niiri:b22811b7-ef77-11f1-84ea-00d49e6f40c7 ;
+            prov:hadRole sio:Subject ] .
+
+niiri:b5d9b548-ef77-11f1-b757-00d49e6f40c7 a nidm:AcquisitionObject,
+        prov:Entity ;
+    bids:EchoTime 3.112e-03 ;
+    bids:FlipAngle 12 ;
+    crypto:sha512 "0ea76c19ec014df460371516f9e48d37f0aefee1e51844dc108a3546d612e6096b613df1299b1425236b5ceb681741542580d693c9db34c34efe5ddbc061c95b" ;
+    dicom:DeviceSerialNumber "000000030130MR01" ;
+    dicom:ImageType "ORIGINAL,PRIMARY,OTHER" ;
+    dicom:InversionTime 4.5e-01 ;
+    dicom:MRAcquisitionType "3D" ;
+    dicom:MagneticFieldStrength 3 ;
+    dicom:Manufacturer "GE" ;
+    dicom:PatientPosition "HFS" ;
+    dicom:PixelBandwidth 2.44141e+02 ;
+    dicom:ProtocolName "Ax_3D_T1_BRAVO_ISO_1mm" ;
+    dicom:RepetitionTime 8.344e-03 ;
+    dicom:ScanOptions "FAST_GEMS_EDR_GEMS_FILTERED_GEMS_IR_GEMS" ;
+    dicom:ScanningSequence "GR" ;
+    dicom:SequenceVariant "SS_SK" ;
+    dicom:SoftwareVersions "27_LX_MR_Software_release:MP26.0_R01_1824.b" ;
+    nidm:hadAcquisitionModality nidm:MagneticResonanceImaging ;
+    nidm:hadImageContrastType nidm:T1Weighted ;
+    nidm:hadImageUsageType nidm:Anatomical ;
+    nfo:filename "bids::sub-031/anat/sub-031_T1w.nii.gz" ;
+    prov:wasGeneratedBy niiri:b5d966b5-ef77-11f1-a78d-00d49e6f40c7 .
+
+niiri:b5e7fd4f-ef77-11f1-87f4-00d49e6f40c7 a nidm:Session,
+        prov:Activity ;
+    dct:isPartOf niiri:ac8c5e27-ef77-11f1-8455-00d49e6f40c7 .
+
+niiri:b5e92d6a-ef77-11f1-8299-00d49e6f40c7 a nidm:Acquisition,
+        prov:Activity ;
+    dct:isPartOf niiri:b5e7fd4f-ef77-11f1-87f4-00d49e6f40c7 ;
+    prov:qualifiedAssociation [ a prov:Association ;
+            prov:agent niiri:b22811bc-ef77-11f1-bf44-00d49e6f40c7 ;
+            prov:hadRole sio:Subject ] .
+
+niiri:b5e97c0d-ef77-11f1-b9f4-00d49e6f40c7 a nidm:AcquisitionObject,
+        prov:Entity ;
+    bids:EchoTime 3.112e-03 ;
+    bids:FlipAngle 12 ;
+    crypto:sha512 "717bc5e32bc5d3b9df5c744c3c8a7a410f4e1611fb1c705e7eb6d539aaa29272488d3a93573f5d7912fd174f8ca4c875fbd0bff58971e87d757bc258eda3990e" ;
+    dicom:DeviceSerialNumber "000000030130MR01" ;
+    dicom:ImageType "ORIGINAL,PRIMARY,OTHER" ;
+    dicom:InversionTime 4.5e-01 ;
+    dicom:MRAcquisitionType "3D" ;
+    dicom:MagneticFieldStrength 3 ;
+    dicom:Manufacturer "GE" ;
+    dicom:PatientPosition "HFS" ;
+    dicom:PixelBandwidth 2.44141e+02 ;
+    dicom:ProtocolName "Ax_3D_T1_BRAVO_ISO_1mm" ;
+    dicom:RepetitionTime 8.372e-03 ;
+    dicom:ScanOptions "FAST_GEMS_EDR_GEMS_FILTERED_GEMS_IR_GEMS" ;
+    dicom:ScanningSequence "GR" ;
+    dicom:SequenceVariant "SS_SK" ;
+    dicom:SoftwareVersions "27_LX_MR_Software_release:MP26.0_R01_1824.b" ;
+    nidm:hadAcquisitionModality nidm:MagneticResonanceImaging ;
+    nidm:hadImageContrastType nidm:T1Weighted ;
+    nidm:hadImageUsageType nidm:Anatomical ;
+    nfo:filename "bids::sub-032/anat/sub-032_T1w.nii.gz" ;
+    prov:wasGeneratedBy niiri:b5e92d6a-ef77-11f1-8299-00d49e6f40c7 .
+
+niiri:b5f76263-ef77-11f1-b44a-00d49e6f40c7 a nidm:Session,
+        prov:Activity ;
+    dct:isPartOf niiri:ac8c5e27-ef77-11f1-8455-00d49e6f40c7 .
+
+niiri:b5f84d08-ef77-11f1-b2b3-00d49e6f40c7 a nidm:Acquisition,
+        prov:Activity ;
+    dct:isPartOf niiri:b5f76263-ef77-11f1-b44a-00d49e6f40c7 ;
+    prov:qualifiedAssociation [ a prov:Association ;
+            prov:agent niiri:b22811c1-ef77-11f1-a108-00d49e6f40c7 ;
+            prov:hadRole sio:Subject ] .
+
+niiri:b5f84d09-ef77-11f1-9ca8-00d49e6f40c7 a nidm:AcquisitionObject,
+        prov:Entity ;
+    bids:EchoTime 3.08e-03 ;
+    bids:FlipAngle 12 ;
+    crypto:sha512 "6e8c5ba6f2d65f645817c94e7de362ba62e422170873b1866f3810a42b0999c0b1aae5b8b1309738ce26dcc8d2107b360bbc29bbdd03ff33af91818afca31c20" ;
+    dicom:DeviceSerialNumber "000000030130MR01" ;
+    dicom:ImageType "ORIGINAL,PRIMARY,OTHER" ;
+    dicom:InversionTime 4.5e-01 ;
+    dicom:MRAcquisitionType "3D" ;
+    dicom:MagneticFieldStrength 3 ;
+    dicom:Manufacturer "GE" ;
+    dicom:PatientPosition "HFS" ;
+    dicom:PixelBandwidth 2.44141e+02 ;
+    dicom:ProtocolName "Ax_3D_T1_BRAVO_ISO_1mm" ;
+    dicom:RepetitionTime 8.42e-03 ;
+    dicom:ScanOptions "FAST_GEMS_EDR_GEMS_FILTERED_GEMS_IR_GEMS" ;
+    dicom:ScanningSequence "GR" ;
+    dicom:SequenceVariant "SS_SK" ;
+    dicom:SoftwareVersions "27_LX_MR_Software_release:MP26.0_R01_1824.b" ;
+    nidm:hadAcquisitionModality nidm:MagneticResonanceImaging ;
+    nidm:hadImageContrastType nidm:T1Weighted ;
+    nidm:hadImageUsageType nidm:Anatomical ;
+    nfo:filename "bids::sub-033/anat/sub-033_T1w.nii.gz" ;
+    prov:wasGeneratedBy niiri:b5f84d08-ef77-11f1-b2b3-00d49e6f40c7 .
+
+niiri:b603b17b-ef77-11f1-8bff-00d49e6f40c7 a nidm:Session,
+        prov:Activity ;
+    dct:isPartOf niiri:ac8c5e27-ef77-11f1-8455-00d49e6f40c7 .
+
+niiri:b60609ab-ef77-11f1-80eb-00d49e6f40c7 a nidm:Acquisition,
+        prov:Activity ;
+    dct:isPartOf niiri:b603b17b-ef77-11f1-8bff-00d49e6f40c7 ;
+    prov:qualifiedAssociation [ a prov:Association ;
+            prov:agent niiri:b22811c6-ef77-11f1-a3de-00d49e6f40c7 ;
+            prov:hadRole sio:Subject ] .
+
+niiri:b60609ac-ef77-11f1-9716-00d49e6f40c7 a nidm:AcquisitionObject,
+        prov:Entity ;
+    bids:EchoTime 3.104e-03 ;
+    bids:FlipAngle 12 ;
+    crypto:sha512 "a3c3c72418d98297b141d2d3f1d5e1550bfa5d1cca2efc6229f820fbff0fb846251e41d1199c86712fb933b2bac6c8d7e62b1c5a7dea8bb3c0b0466a6105159d" ;
+    dicom:DeviceSerialNumber "000000030130MR01" ;
+    dicom:ImageType "ORIGINAL,PRIMARY,OTHER" ;
+    dicom:InversionTime 4.5e-01 ;
+    dicom:MRAcquisitionType "3D" ;
+    dicom:MagneticFieldStrength 3 ;
+    dicom:Manufacturer "GE" ;
+    dicom:PatientPosition "HFS" ;
+    dicom:PixelBandwidth 2.44141e+02 ;
+    dicom:ProtocolName "Ax_3D_T1_BRAVO_ISO_1mm" ;
+    dicom:RepetitionTime 8.34e-03 ;
+    dicom:ScanOptions "FAST_GEMS_EDR_GEMS_FILTERED_GEMS_IR_GEMS" ;
+    dicom:ScanningSequence "GR" ;
+    dicom:SequenceVariant "SS_SK" ;
+    dicom:SoftwareVersions "27_LX_MR_Software_release:MP26.0_R01_1824.b" ;
+    nidm:hadAcquisitionModality nidm:MagneticResonanceImaging ;
+    nidm:hadImageContrastType nidm:T1Weighted ;
+    nidm:hadImageUsageType nidm:Anatomical ;
+    nfo:filename "bids::sub-034/anat/sub-034_T1w.nii.gz" ;
+    prov:wasGeneratedBy niiri:b60609ab-ef77-11f1-80eb-00d49e6f40c7 .
+
+niiri:b6153072-ef77-11f1-b95d-00d49e6f40c7 a nidm:Session,
+        prov:Activity ;
+    dct:isPartOf niiri:ac8c5e27-ef77-11f1-8455-00d49e6f40c7 .
+
+niiri:b616ea6b-ef77-11f1-8f4f-00d49e6f40c7 a nidm:Acquisition,
+        prov:Activity ;
+    dct:isPartOf niiri:b6153072-ef77-11f1-b95d-00d49e6f40c7 ;
+    prov:qualifiedAssociation [ a prov:Association ;
+            prov:agent niiri:b22811cb-ef77-11f1-a9a3-00d49e6f40c7 ;
+            prov:hadRole sio:Subject ] .
+
+niiri:b616ea6c-ef77-11f1-bf8e-00d49e6f40c7 a nidm:AcquisitionObject,
+        prov:Entity ;
+    bids:EchoTime 3.108e-03 ;
+    bids:FlipAngle 12 ;
+    crypto:sha512 "838f8213aa97255ee0b289e87db0b7e708fea0feb172deb989829f43b98ae980c03cbf9c0043c34280e7a351c4e3fa8ec90afa75d937a2c56fe072845c22fb4b" ;
+    dicom:DeviceSerialNumber "000000030130MR01" ;
+    dicom:ImageType "ORIGINAL,PRIMARY,OTHER" ;
+    dicom:InversionTime 4.5e-01 ;
+    dicom:MRAcquisitionType "3D" ;
+    dicom:MagneticFieldStrength 3 ;
+    dicom:Manufacturer "GE" ;
+    dicom:PatientPosition "HFS" ;
+    dicom:PixelBandwidth 2.44141e+02 ;
+    dicom:ProtocolName "Ax_3D_T1_BRAVO_ISO_1mm" ;
+    dicom:RepetitionTime 8.376e-03 ;
+    dicom:ScanOptions "FAST_GEMS_EDR_GEMS_FILTERED_GEMS_IR_GEMS" ;
+    dicom:ScanningSequence "GR" ;
+    dicom:SequenceVariant "SS_SK" ;
+    dicom:SoftwareVersions "27_LX_MR_Software_release:MP26.0_R01_1824.b" ;
+    nidm:hadAcquisitionModality nidm:MagneticResonanceImaging ;
+    nidm:hadImageContrastType nidm:T1Weighted ;
+    nidm:hadImageUsageType nidm:Anatomical ;
+    nfo:filename "bids::sub-035/anat/sub-035_T1w.nii.gz" ;
+    prov:wasGeneratedBy niiri:b616ea6b-ef77-11f1-8f4f-00d49e6f40c7 .
+
+niiri:b6231cc0-ef77-11f1-bfaf-00d49e6f40c7 a nidm:Session,
+        prov:Activity ;
+    dct:isPartOf niiri:ac8c5e27-ef77-11f1-8455-00d49e6f40c7 .
+
+niiri:b62456da-ef77-11f1-999a-00d49e6f40c7 a nidm:Acquisition,
+        prov:Activity ;
+    dct:isPartOf niiri:b6231cc0-ef77-11f1-bfaf-00d49e6f40c7 ;
+    prov:qualifiedAssociation [ a prov:Association ;
+            prov:agent niiri:b22811d0-ef77-11f1-9d37-00d49e6f40c7 ;
+            prov:hadRole sio:Subject ] .
+
+niiri:b62456db-ef77-11f1-8692-00d49e6f40c7 a nidm:AcquisitionObject,
+        prov:Entity ;
+    bids:EchoTime 3.108e-03 ;
+    bids:FlipAngle 12 ;
+    crypto:sha512 "a7d815a5f3b854cbac789ddb534f8620195859f57847057161add73fb352c52b53a8071d41c0c0c1ef80032b40146695311aef59b3bb34aa1cc5a4040d7269f8" ;
+    dicom:DeviceSerialNumber "000000030130MR01" ;
+    dicom:ImageType "ORIGINAL,PRIMARY,OTHER" ;
+    dicom:InversionTime 4.5e-01 ;
+    dicom:MRAcquisitionType "3D" ;
+    dicom:MagneticFieldStrength 3 ;
+    dicom:Manufacturer "GE" ;
+    dicom:PatientPosition "HFS" ;
+    dicom:PixelBandwidth 2.44141e+02 ;
+    dicom:ProtocolName "Ax_3D_T1_BRAVO_ISO_1mm" ;
+    dicom:RepetitionTime 8.316e-03 ;
+    dicom:ScanOptions "FAST_GEMS_EDR_GEMS_FILTERED_GEMS_IR_GEMS" ;
+    dicom:ScanningSequence "GR" ;
+    dicom:SequenceVariant "SS_SK" ;
+    dicom:SoftwareVersions "27_LX_MR_Software_release:MP26.0_R01_1824.b" ;
+    nidm:hadAcquisitionModality nidm:MagneticResonanceImaging ;
+    nidm:hadImageContrastType nidm:T1Weighted ;
+    nidm:hadImageUsageType nidm:Anatomical ;
+    nfo:filename "bids::sub-036/anat/sub-036_T1w.nii.gz" ;
+    prov:wasGeneratedBy niiri:b62456da-ef77-11f1-999a-00d49e6f40c7 .
+
+niiri:b66328a7-ef77-11f1-8fcb-00d49e6f40c7 a nidm:Session,
+        prov:Activity ;
+    dct:isPartOf niiri:ac8c5e27-ef77-11f1-8455-00d49e6f40c7 .
+
+niiri:b664f516-ef77-11f1-982f-00d49e6f40c7 a nidm:Acquisition,
+        prov:Activity ;
+    dct:isPartOf niiri:b66328a7-ef77-11f1-8fcb-00d49e6f40c7 ;
+    prov:qualifiedAssociation [ a prov:Association ;
+            prov:agent niiri:b22a4c65-ef77-11f1-a49f-00d49e6f40c7 ;
+            prov:hadRole sio:Subject ] .
+
+niiri:b664f517-ef77-11f1-b4f4-00d49e6f40c7 a nidm:AcquisitionObject,
+        prov:Entity ;
+    bids:EchoTime 3.088e-03 ;
+    bids:FlipAngle 12 ;
+    crypto:sha512 "14e6edf98e0fcdf40d8b91fb8877cbe089aa4336f13b022dcd93f94ab35d6317f3efc261c26060697657f5d676eeaf7d7d7809cf91fe6d452d33f4185496abd9" ;
+    dicom:DeviceSerialNumber "000000030130MR01" ;
+    dicom:ImageType "ORIGINAL,PRIMARY,OTHER" ;
+    dicom:InversionTime 4.5e-01 ;
+    dicom:MRAcquisitionType "3D" ;
+    dicom:MagneticFieldStrength 3 ;
+    dicom:Manufacturer "GE" ;
+    dicom:PatientPosition "HFS" ;
+    dicom:PixelBandwidth 2.44141e+02 ;
+    dicom:ProtocolName "Ax_3D_T1_BRAVO_ISO_1mm" ;
+    dicom:RepetitionTime 8.412e-03 ;
+    dicom:ScanOptions "FAST_GEMS_EDR_GEMS_FILTERED_GEMS_IR_GEMS" ;
+    dicom:ScanningSequence "GR" ;
+    dicom:SequenceVariant "SS_SK" ;
+    dicom:SoftwareVersions "27_LX_MR_Software_release:MP26.0_R01_1824.b" ;
+    nidm:hadAcquisitionModality nidm:MagneticResonanceImaging ;
+    nidm:hadImageContrastType nidm:T1Weighted ;
+    nidm:hadImageUsageType nidm:Anatomical ;
+    nfo:filename "bids::sub-037/anat/sub-037_T1w.nii.gz" ;
+    prov:wasGeneratedBy niiri:b664f516-ef77-11f1-982f-00d49e6f40c7 .
+
+niiri:b704b075-ef77-11f1-9758-00d49e6f40c7 a nidm:Session,
+        prov:Activity ;
+    dct:isPartOf niiri:ac8c5e27-ef77-11f1-8455-00d49e6f40c7 .
+
+niiri:b70779de-ef77-11f1-8b86-00d49e6f40c7 a nidm:Acquisition,
+        prov:Activity ;
+    dct:isPartOf niiri:b704b075-ef77-11f1-9758-00d49e6f40c7 ;
+    prov:qualifiedAssociation [ a prov:Association ;
+            prov:agent niiri:b22a76cf-ef77-11f1-8182-00d49e6f40c7 ;
+            prov:hadRole sio:Subject ] .
+
+niiri:b707a0c1-ef77-11f1-bd35-00d49e6f40c7 a nidm:AcquisitionObject,
+        prov:Entity ;
+    bids:EchoTime 3.116e-03 ;
+    bids:FlipAngle 12 ;
+    crypto:sha512 "c7fba09caa3ec6189df99383d93dfd69fda0728feace2789b6adceae84cff57f42b0a21259164272cb00355bc07e3e910d5b6777ce950f848cb3e73643e6058d" ;
+    dicom:DeviceSerialNumber "000000030130MR01" ;
+    dicom:ImageType "ORIGINAL,PRIMARY,OTHER" ;
+    dicom:InversionTime 4.5e-01 ;
+    dicom:MRAcquisitionType "3D" ;
+    dicom:MagneticFieldStrength 3 ;
+    dicom:Manufacturer "GE" ;
+    dicom:PatientPosition "HFS" ;
+    dicom:PixelBandwidth 2.44141e+02 ;
+    dicom:ProtocolName "Ax_3D_T1_BRAVO_ISO_1mm" ;
+    dicom:RepetitionTime 8.304e-03 ;
+    dicom:ScanOptions "FAST_GEMS_EDR_GEMS_FILTERED_GEMS_IR_GEMS" ;
+    dicom:ScanningSequence "GR" ;
+    dicom:SequenceVariant "SS_SK" ;
+    dicom:SoftwareVersions "27_LX_MR_Software_release:MP26.0_R01_1824.b" ;
+    nidm:hadAcquisitionModality nidm:MagneticResonanceImaging ;
+    nidm:hadImageContrastType nidm:T1Weighted ;
+    nidm:hadImageUsageType nidm:Anatomical ;
+    nfo:filename "bids::sub-038/anat/sub-038_T1w.nii.gz" ;
+    prov:wasGeneratedBy niiri:b70779de-ef77-11f1-8b86-00d49e6f40c7 .
+
+niiri:b744fbdd-ef77-11f1-b886-00d49e6f40c7 a nidm:Session,
+        prov:Activity ;
+    dct:isPartOf niiri:ac8c5e27-ef77-11f1-8455-00d49e6f40c7 .
+
+niiri:b7460d58-ef77-11f1-9daa-00d49e6f40c7 a nidm:Acquisition,
+        prov:Activity ;
+    dct:isPartOf niiri:b744fbdd-ef77-11f1-b886-00d49e6f40c7 ;
+    prov:qualifiedAssociation [ a prov:Association ;
+            prov:agent niiri:b22aaee7-ef77-11f1-9c5f-00d49e6f40c7 ;
+            prov:hadRole sio:Subject ] .
+
+niiri:b7460d59-ef77-11f1-b479-00d49e6f40c7 a nidm:AcquisitionObject,
+        prov:Entity ;
+    bids:EchoTime 3.06e-03 ;
+    bids:FlipAngle 12 ;
+    crypto:sha512 "5e24347533a31a67442508175da72583c4b18dbf295aa576486156cb99fdb94e7c9ff2818017b574450fa3807292d6364688ad5aa0860ef47025743a6ec1e405" ;
+    dicom:DeviceSerialNumber "000000030130MR01" ;
+    dicom:ImageType "ORIGINAL,PRIMARY,OTHER" ;
+    dicom:InversionTime 4.5e-01 ;
+    dicom:MRAcquisitionType "3D" ;
+    dicom:MagneticFieldStrength 3 ;
+    dicom:Manufacturer "GE" ;
+    dicom:PatientPosition "HFS" ;
+    dicom:PixelBandwidth 2.44141e+02 ;
+    dicom:ProtocolName "Ax_3D_T1_BRAVO_ISO_1mm" ;
+    dicom:RepetitionTime 8.212e-03 ;
+    dicom:ScanOptions "FAST_GEMS_EDR_GEMS_FILTERED_GEMS_IR_GEMS" ;
+    dicom:ScanningSequence "GR" ;
+    dicom:SequenceVariant "SS_SK" ;
+    dicom:SoftwareVersions "27_LX_MR_Software_release:MP26.0_R01_1824.b" ;
+    nidm:hadAcquisitionModality nidm:MagneticResonanceImaging ;
+    nidm:hadImageContrastType nidm:T1Weighted ;
+    nidm:hadImageUsageType nidm:Anatomical ;
+    nfo:filename "bids::sub-039/anat/sub-039_T1w.nii.gz" ;
+    prov:wasGeneratedBy niiri:b7460d58-ef77-11f1-9daa-00d49e6f40c7 .
+
+niiri:b75011da-ef77-11f1-b2e4-00d49e6f40c7 a nidm:Session,
+        prov:Activity ;
+    dct:isPartOf niiri:ac8c5e27-ef77-11f1-8455-00d49e6f40c7 .
+
+niiri:b7513268-ef77-11f1-9f6e-00d49e6f40c7 a nidm:Acquisition,
+        prov:Activity ;
+    dct:isPartOf niiri:b75011da-ef77-11f1-b2e4-00d49e6f40c7 ;
+    prov:qualifiedAssociation [ a prov:Association ;
+            prov:agent niiri:b22ad95f-ef77-11f1-90e4-00d49e6f40c7 ;
+            prov:hadRole sio:Subject ] .
+
+niiri:b7515b5c-ef77-11f1-bd7d-00d49e6f40c7 a nidm:AcquisitionObject,
+        prov:Entity ;
+    bids:EchoTime 3.108e-03 ;
+    bids:FlipAngle 12 ;
+    crypto:sha512 "d8f572d6febf1dadfb68406fc76ceebe2481a9879dd55c7e7bb2e6879a5aa0e68e1ff4aa36751a9187afa4c0314b6e5cff790797a92ad52f101aac2a927c64d4" ;
+    dicom:DeviceSerialNumber "000000030130MR01" ;
+    dicom:ImageType "ORIGINAL,PRIMARY,OTHER" ;
+    dicom:InversionTime 4.5e-01 ;
+    dicom:MRAcquisitionType "3D" ;
+    dicom:MagneticFieldStrength 3 ;
+    dicom:Manufacturer "GE" ;
+    dicom:PatientPosition "HFS" ;
+    dicom:PixelBandwidth 2.44141e+02 ;
+    dicom:ProtocolName "Ax_3D_T1_BRAVO_ISO_1mm" ;
+    dicom:RepetitionTime 8.26e-03 ;
+    dicom:ScanOptions "FAST_GEMS_EDR_GEMS_FILTERED_GEMS_IR_GEMS" ;
+    dicom:ScanningSequence "GR" ;
+    dicom:SequenceVariant "SS_SK" ;
+    dicom:SoftwareVersions "27_LX_MR_Software_release:MP26.0_R01_1824.b" ;
+    nidm:hadAcquisitionModality nidm:MagneticResonanceImaging ;
+    nidm:hadImageContrastType nidm:T1Weighted ;
+    nidm:hadImageUsageType nidm:Anatomical ;
+    nfo:filename "bids::sub-040/anat/sub-040_T1w.nii.gz" ;
+    prov:wasGeneratedBy niiri:b7513268-ef77-11f1-9f6e-00d49e6f40c7 .
+
+niiri:b75c04ee-ef77-11f1-8706-00d49e6f40c7 a nidm:Session,
+        prov:Activity ;
+    dct:isPartOf niiri:ac8c5e27-ef77-11f1-8455-00d49e6f40c7 .
+
+niiri:b75d3d60-ef77-11f1-bf07-00d49e6f40c7 a nidm:Acquisition,
+        prov:Activity ;
+    dct:isPartOf niiri:b75c04ee-ef77-11f1-8706-00d49e6f40c7 ;
+    prov:qualifiedAssociation [ a prov:Association ;
+            prov:agent niiri:b22ad964-ef77-11f1-84a0-00d49e6f40c7 ;
+            prov:hadRole sio:Subject ] .
+
+niiri:b75d6460-ef77-11f1-bf91-00d49e6f40c7 a nidm:AcquisitionObject,
+        prov:Entity ;
+    bids:EchoTime 3.112e-03 ;
+    bids:FlipAngle 12 ;
+    crypto:sha512 "b51035b19ded627e59b5c8ee1a76c94d6d0381656e0996d5503da1378527b4696027de53cb6c685fa9e4dc8dba5db30543e93f2b85a42fdde85df073675329b8" ;
+    dicom:DeviceSerialNumber "000000030130MR01" ;
+    dicom:ImageType "ORIGINAL,PRIMARY,OTHER" ;
+    dicom:InversionTime 4.5e-01 ;
+    dicom:MRAcquisitionType "3D" ;
+    dicom:MagneticFieldStrength 3 ;
+    dicom:Manufacturer "GE" ;
+    dicom:PatientPosition "HFS" ;
+    dicom:PixelBandwidth 2.44141e+02 ;
+    dicom:ProtocolName "Ax_3D_T1_BRAVO_ISO_1mm" ;
+    dicom:RepetitionTime 8.388e-03 ;
+    dicom:ScanOptions "FAST_GEMS_EDR_GEMS_FILTERED_GEMS_IR_GEMS" ;
+    dicom:ScanningSequence "GR" ;
+    dicom:SequenceVariant "SS_SK" ;
+    dicom:SoftwareVersions "27_LX_MR_Software_release:MP26.0_R01_1824.b" ;
+    nidm:hadAcquisitionModality nidm:MagneticResonanceImaging ;
+    nidm:hadImageContrastType nidm:T1Weighted ;
+    nidm:hadImageUsageType nidm:Anatomical ;
+    nfo:filename "bids::sub-041/anat/sub-041_T1w.nii.gz" ;
+    prov:wasGeneratedBy niiri:b75d3d60-ef77-11f1-bf07-00d49e6f40c7 .
+
+niiri:b765bd2b-ef77-11f1-9b36-00d49e6f40c7 a nidm:Session,
+        prov:Activity ;
+    dct:isPartOf niiri:ac8c5e27-ef77-11f1-8455-00d49e6f40c7 .
+
+niiri:b7678dbb-ef77-11f1-985f-00d49e6f40c7 a nidm:Acquisition,
+        prov:Activity ;
+    dct:isPartOf niiri:b765bd2b-ef77-11f1-9b36-00d49e6f40c7 ;
+    prov:qualifiedAssociation [ a prov:Association ;
+            prov:agent niiri:b22ad969-ef77-11f1-8d14-00d49e6f40c7 ;
+            prov:hadRole sio:Subject ] .
+
+niiri:b767dcc4-ef77-11f1-8978-00d49e6f40c7 a nidm:AcquisitionObject,
+        prov:Entity ;
+    bids:EchoTime 3.26e-03 ;
+    bids:FlipAngle 12 ;
+    crypto:sha512 "4468f10c70ce2b43709de4f3e741406ef169f6150fd62f7cfa2188ce04d0592ffcbe020fedb4ce87cfb9d93f012cf0fcf0521450d287115fae09370ac4eb8359" ;
+    dicom:DeviceSerialNumber "000000030130MR01" ;
+    dicom:ImageType "ORIGINAL,PRIMARY,OTHER" ;
+    dicom:InversionTime 4.5e-01 ;
+    dicom:MRAcquisitionType "3D" ;
+    dicom:MagneticFieldStrength 3 ;
+    dicom:Manufacturer "GE" ;
+    dicom:PatientPosition "HFS" ;
+    dicom:PixelBandwidth 1.2207e+02 ;
+    dicom:ProtocolName "Ax_3D_T1_BRAVO_ISO_1mm" ;
+    dicom:RepetitionTime 8.624e-03 ;
+    dicom:ScanOptions "FAST_GEMS_EDR_GEMS_FILTERED_GEMS_IR_GEMS" ;
+    dicom:ScanningSequence "GR" ;
+    dicom:SequenceVariant "SS_SK" ;
+    dicom:SoftwareVersions "27_LX_MR_Software_release:MP26.0_R01_1824.b" ;
+    nidm:hadAcquisitionModality nidm:MagneticResonanceImaging ;
+    nidm:hadImageContrastType nidm:T1Weighted ;
+    nidm:hadImageUsageType nidm:Anatomical ;
+    nfo:filename "bids::sub-042/anat/sub-042_T1w.nii.gz" ;
+    prov:wasGeneratedBy niiri:b7678dbb-ef77-11f1-985f-00d49e6f40c7 .
+
+niiri:b789daf4-ef77-11f1-babd-00d49e6f40c7 a nidm:Session,
+        prov:Activity ;
+    dct:isPartOf niiri:ac8c5e27-ef77-11f1-8455-00d49e6f40c7 .
+
+niiri:b78bb225-ef77-11f1-8ee1-00d49e6f40c7 a nidm:Acquisition,
+        prov:Activity ;
+    dct:isPartOf niiri:b789daf4-ef77-11f1-babd-00d49e6f40c7 ;
+    prov:qualifiedAssociation [ a prov:Association ;
+            prov:agent niiri:b22ad96e-ef77-11f1-b536-00d49e6f40c7 ;
+            prov:hadRole sio:Subject ] .
+
+niiri:b78be344-ef77-11f1-8b6a-00d49e6f40c7 a nidm:AcquisitionObject,
+        prov:Entity ;
+    bids:EchoTime 3.116e-03 ;
+    bids:FlipAngle 12 ;
+    crypto:sha512 "6c42532ca05ae019fbc46f46fa575dbc9b742716ff3e15d35eba57da730c461fae7c44feac8b0068cc15b71a89468c182438b520b472b7142801323a70047233" ;
+    dicom:DeviceSerialNumber "000000030130MR01" ;
+    dicom:ImageType "ORIGINAL,PRIMARY,OTHER" ;
+    dicom:InversionTime 4.5e-01 ;
+    dicom:MRAcquisitionType "3D" ;
+    dicom:MagneticFieldStrength 3 ;
+    dicom:Manufacturer "GE" ;
+    dicom:PatientPosition "HFS" ;
+    dicom:PixelBandwidth 2.44141e+02 ;
+    dicom:ProtocolName "Ax_3D_T1_BRAVO_ISO_1mm" ;
+    dicom:RepetitionTime 8.372e-03 ;
+    dicom:ScanOptions "FAST_GEMS_EDR_GEMS_FILTERED_GEMS_IR_GEMS" ;
+    dicom:ScanningSequence "GR" ;
+    dicom:SequenceVariant "SS_SK" ;
+    dicom:SoftwareVersions "27_LX_MR_Software_release:MP26.0_R01_1824.b" ;
+    nidm:hadAcquisitionModality nidm:MagneticResonanceImaging ;
+    nidm:hadImageContrastType nidm:T1Weighted ;
+    nidm:hadImageUsageType nidm:Anatomical ;
+    nfo:filename "bids::sub-043/anat/sub-043_T1w.nii.gz" ;
+    prov:wasGeneratedBy niiri:b78bb225-ef77-11f1-8ee1-00d49e6f40c7 .
+
+niiri:b79606d3-ef77-11f1-9e3e-00d49e6f40c7 a nidm:Session,
+        prov:Activity ;
+    dct:isPartOf niiri:ac8c5e27-ef77-11f1-8455-00d49e6f40c7 .
+
+niiri:b7977af5-ef77-11f1-9161-00d49e6f40c7 a nidm:Acquisition,
+        prov:Activity ;
+    dct:isPartOf niiri:b79606d3-ef77-11f1-9e3e-00d49e6f40c7 ;
+    prov:qualifiedAssociation [ a prov:Association ;
+            prov:agent niiri:b22ad973-ef77-11f1-a5fd-00d49e6f40c7 ;
+            prov:hadRole sio:Subject ] .
+
+niiri:b7977af6-ef77-11f1-8935-00d49e6f40c7 a nidm:AcquisitionObject,
+        prov:Entity ;
+    bids:EchoTime 3.108e-03 ;
+    bids:FlipAngle 12 ;
+    crypto:sha512 "f961faf01a63644495cdcbcfc7a44a3c0ec77939feeee61120a792d41c4421d37fa6c073b2ee57774c2b2b37523d4e51e475e96af06deb25d684c2958dfa5017" ;
+    dicom:DeviceSerialNumber "000000030130MR01" ;
+    dicom:ImageType "ORIGINAL,PRIMARY,OTHER" ;
+    dicom:InversionTime 4.5e-01 ;
+    dicom:MRAcquisitionType "3D" ;
+    dicom:MagneticFieldStrength 3 ;
+    dicom:Manufacturer "GE" ;
+    dicom:PatientPosition "HFS" ;
+    dicom:PixelBandwidth 2.44141e+02 ;
+    dicom:ProtocolName "Ax_3D_T1_BRAVO_ISO_1mm" ;
+    dicom:RepetitionTime 8.264e-03 ;
+    dicom:ScanOptions "FAST_GEMS_EDR_GEMS_FILTERED_GEMS_IR_GEMS" ;
+    dicom:ScanningSequence "GR" ;
+    dicom:SequenceVariant "SS_SK" ;
+    dicom:SoftwareVersions "27_LX_MR_Software_release:MP26.0_R01_1824.b" ;
+    nidm:hadAcquisitionModality nidm:MagneticResonanceImaging ;
+    nidm:hadImageContrastType nidm:T1Weighted ;
+    nidm:hadImageUsageType nidm:Anatomical ;
+    nfo:filename "bids::sub-044/anat/sub-044_T1w.nii.gz" ;
+    prov:wasGeneratedBy niiri:b7977af5-ef77-11f1-9161-00d49e6f40c7 .
+
+niiri:b7a2cfe5-ef77-11f1-8342-00d49e6f40c7 a nidm:Session,
+        prov:Activity ;
+    dct:isPartOf niiri:ac8c5e27-ef77-11f1-8455-00d49e6f40c7 .
+
+niiri:b7a45889-ef77-11f1-831b-00d49e6f40c7 a nidm:Acquisition,
+        prov:Activity ;
+    dct:isPartOf niiri:b7a2cfe5-ef77-11f1-8342-00d49e6f40c7 ;
+    prov:qualifiedAssociation [ a prov:Association ;
+            prov:agent niiri:b22ad978-ef77-11f1-9370-00d49e6f40c7 ;
+            prov:hadRole sio:Subject ] .
+
+niiri:b7a4588a-ef77-11f1-8204-00d49e6f40c7 a nidm:AcquisitionObject,
+        prov:Entity ;
+    bids:EchoTime 3.108e-03 ;
+    bids:FlipAngle 12 ;
+    crypto:sha512 "06bd621fb5eb328738d76cb3c34266c9ae0ee9d421d3a3d611027eea16f6a9ff7d3f69266593e4b7b2b93426ff33de7fc03b8fda39c738970691e4fbe7caf734" ;
+    dicom:DeviceSerialNumber "000000030130MR01" ;
+    dicom:ImageType "ORIGINAL,PRIMARY,OTHER" ;
+    dicom:InversionTime 4.5e-01 ;
+    dicom:MRAcquisitionType "3D" ;
+    dicom:MagneticFieldStrength 3 ;
+    dicom:Manufacturer "GE" ;
+    dicom:PatientPosition "HFS" ;
+    dicom:PixelBandwidth 2.44141e+02 ;
+    dicom:ProtocolName "Ax_3D_T1_BRAVO_ISO_1mm" ;
+    dicom:RepetitionTime 8.236e-03 ;
+    dicom:ScanOptions "FAST_GEMS_EDR_GEMS_FILTERED_GEMS_IR_GEMS" ;
+    dicom:ScanningSequence "GR" ;
+    dicom:SequenceVariant "SS_SK" ;
+    dicom:SoftwareVersions "27_LX_MR_Software_release:MP26.0_R01_1824.b" ;
+    nidm:hadAcquisitionModality nidm:MagneticResonanceImaging ;
+    nidm:hadImageContrastType nidm:T1Weighted ;
+    nidm:hadImageUsageType nidm:Anatomical ;
+    nfo:filename "bids::sub-045/anat/sub-045_T1w.nii.gz" ;
+    prov:wasGeneratedBy niiri:b7a45889-ef77-11f1-831b-00d49e6f40c7 .
+
+niiri:b7acb189-ef77-11f1-b457-00d49e6f40c7 a nidm:Session,
+        prov:Activity ;
+    dct:isPartOf niiri:ac8c5e27-ef77-11f1-8455-00d49e6f40c7 .
+
+niiri:b7adf23c-ef77-11f1-afa9-00d49e6f40c7 a nidm:Acquisition,
+        prov:Activity ;
+    dct:isPartOf niiri:b7acb189-ef77-11f1-b457-00d49e6f40c7 ;
+    prov:qualifiedAssociation [ a prov:Association ;
+            prov:agent niiri:b22ad97d-ef77-11f1-b53a-00d49e6f40c7 ;
+            prov:hadRole sio:Subject ] .
+
+niiri:b7aeec47-ef77-11f1-bd0e-00d49e6f40c7 a nidm:AcquisitionObject,
+        prov:Entity ;
+    bids:EchoTime 3.108e-03 ;
+    bids:FlipAngle 12 ;
+    crypto:sha512 "36289a42e6a36b6b6d4050dd4613ecb10256d8642f1ef1211e97737c59fbfc7cf41eb03147258899c76b8cd430d5e39e40c3e981d326b015dce8c2672f1365d4" ;
+    dicom:DeviceSerialNumber "000000030130MR01" ;
+    dicom:ImageType "ORIGINAL,PRIMARY,OTHER" ;
+    dicom:InversionTime 4.5e-01 ;
+    dicom:MRAcquisitionType "3D" ;
+    dicom:MagneticFieldStrength 3 ;
+    dicom:Manufacturer "GE" ;
+    dicom:PatientPosition "HFS" ;
+    dicom:PixelBandwidth 2.44141e+02 ;
+    dicom:ProtocolName "Ax_3D_T1_BRAVO_ISO_1mm" ;
+    dicom:RepetitionTime 8.384e-03 ;
+    dicom:ScanOptions "FAST_GEMS_EDR_GEMS_FILTERED_GEMS_IR_GEMS" ;
+    dicom:ScanningSequence "GR" ;
+    dicom:SequenceVariant "SS_SK" ;
+    dicom:SoftwareVersions "27_LX_MR_Software_release:MP26.0_R01_1824.b" ;
+    nidm:hadAcquisitionModality nidm:MagneticResonanceImaging ;
+    nidm:hadImageContrastType nidm:T1Weighted ;
+    nidm:hadImageUsageType nidm:Anatomical ;
+    nfo:filename "bids::sub-046/anat/sub-046_T1w.nii.gz" ;
+    prov:wasGeneratedBy niiri:b7adf23c-ef77-11f1-afa9-00d49e6f40c7 .
+
+niiri:b7b7dd1d-ef77-11f1-b37a-00d49e6f40c7 a nidm:Session,
+        prov:Activity ;
+    dct:isPartOf niiri:ac8c5e27-ef77-11f1-8455-00d49e6f40c7 .
+
+niiri:b7b95618-ef77-11f1-ab9c-00d49e6f40c7 a nidm:Acquisition,
+        prov:Activity ;
+    dct:isPartOf niiri:b7b7dd1d-ef77-11f1-b37a-00d49e6f40c7 ;
+    prov:qualifiedAssociation [ a prov:Association ;
+            prov:agent niiri:b22c66af-ef77-11f1-951b-00d49e6f40c7 ;
+            prov:hadRole sio:Subject ] .
+
+niiri:b7b95619-ef77-11f1-8c84-00d49e6f40c7 a nidm:AcquisitionObject,
+        prov:Entity ;
+    bids:EchoTime 3.096e-03 ;
+    bids:FlipAngle 12 ;
+    crypto:sha512 "af3a87280e41603db2bd0f324bdf2d89e636e825e0d6276b2391ce632c5f00507bb1bff07ad93d25d35d57227e103b26598e97e69bc1f5469fca46e3f9d34d79" ;
+    dicom:DeviceSerialNumber "000000030130MR01" ;
+    dicom:ImageType "ORIGINAL,PRIMARY,OTHER" ;
+    dicom:InversionTime 4.5e-01 ;
+    dicom:MRAcquisitionType "3D" ;
+    dicom:MagneticFieldStrength 3 ;
+    dicom:Manufacturer "GE" ;
+    dicom:PatientPosition "HFS" ;
+    dicom:PixelBandwidth 2.44141e+02 ;
+    dicom:ProtocolName "Ax_3D_T1_BRAVO_ISO_1mm" ;
+    dicom:RepetitionTime 8.252e-03 ;
+    dicom:ScanOptions "FAST_GEMS_EDR_GEMS_FILTERED_GEMS_IR_GEMS" ;
+    dicom:ScanningSequence "GR" ;
+    dicom:SequenceVariant "SS_SK" ;
+    dicom:SoftwareVersions "27_LX_MR_Software_release:MP26.0_R01_1824.b" ;
+    nidm:hadAcquisitionModality nidm:MagneticResonanceImaging ;
+    nidm:hadImageContrastType nidm:T1Weighted ;
+    nidm:hadImageUsageType nidm:Anatomical ;
+    nfo:filename "bids::sub-047/anat/sub-047_T1w.nii.gz" ;
+    prov:wasGeneratedBy niiri:b7b95618-ef77-11f1-ab9c-00d49e6f40c7 .
+
+niiri:b7c31ddb-ef77-11f1-92d8-00d49e6f40c7 a nidm:Session,
+        prov:Activity ;
+    dct:isPartOf niiri:ac8c5e27-ef77-11f1-8455-00d49e6f40c7 .
+
+niiri:b7c4dcd7-ef77-11f1-ad57-00d49e6f40c7 a nidm:Acquisition,
+        prov:Activity ;
+    dct:isPartOf niiri:b7c31ddb-ef77-11f1-92d8-00d49e6f40c7 ;
+    prov:qualifiedAssociation [ a prov:Association ;
+            prov:agent niiri:b22ca01f-ef77-11f1-b24e-00d49e6f40c7 ;
+            prov:hadRole sio:Subject ] .
+
+niiri:b7c4dcd8-ef77-11f1-b624-00d49e6f40c7 a nidm:AcquisitionObject,
+        prov:Entity ;
+    bids:EchoTime 3.256e-03 ;
+    bids:FlipAngle 12 ;
+    crypto:sha512 "4bfdcb6a1fdefa00f60e1c421ccbfccfe70ccb356fe7f354199da4dccfb1045f01f8e8d67de2c3eda02ca0c4ce83e1b9a7b2855a4b5eb227d6c20532605f1fb4" ;
+    dicom:DeviceSerialNumber "000000030130MR01" ;
+    dicom:ImageType "ORIGINAL,PRIMARY,OTHER" ;
+    dicom:InversionTime 4.5e-01 ;
+    dicom:MRAcquisitionType "3D" ;
+    dicom:MagneticFieldStrength 3 ;
+    dicom:Manufacturer "GE" ;
+    dicom:PatientPosition "HFS" ;
+    dicom:PixelBandwidth 1.2207e+02 ;
+    dicom:ProtocolName "Ax_3D_T1_BRAVO_ISO_1mm" ;
+    dicom:RepetitionTime 8.7e-03 ;
+    dicom:ScanOptions "FAST_GEMS_EDR_GEMS_FILTERED_GEMS_IR_GEMS" ;
+    dicom:ScanningSequence "GR" ;
+    dicom:SequenceVariant "SS_SK" ;
+    dicom:SoftwareVersions "27_LX_MR_Software_release:MP26.0_R01_1824.b" ;
+    nidm:hadAcquisitionModality nidm:MagneticResonanceImaging ;
+    nidm:hadImageContrastType nidm:T1Weighted ;
+    nidm:hadImageUsageType nidm:Anatomical ;
+    nfo:filename "bids::sub-048/anat/sub-048_T1w.nii.gz" ;
+    prov:wasGeneratedBy niiri:b7c4dcd7-ef77-11f1-ad57-00d49e6f40c7 .
+
+niiri:b7e4a4c9-ef77-11f1-a2d9-00d49e6f40c7 a nidm:Session,
+        prov:Activity ;
+    dct:isPartOf niiri:ac8c5e27-ef77-11f1-8455-00d49e6f40c7 .
+
+niiri:b7e4a4ca-ef77-11f1-997a-00d49e6f40c7 a nidm:Acquisition,
+        prov:Activity ;
+    dct:isPartOf niiri:b7e4a4c9-ef77-11f1-a2d9-00d49e6f40c7 ;
+    prov:qualifiedAssociation [ a prov:Association ;
+            prov:agent niiri:b22ccab1-ef77-11f1-a64e-00d49e6f40c7 ;
+            prov:hadRole sio:Subject ] .
+
+niiri:b7e4a4cb-ef77-11f1-84c6-00d49e6f40c7 a nidm:AcquisitionObject,
+        prov:Entity ;
+    bids:EchoTime 3.116e-03 ;
+    bids:FlipAngle 12 ;
+    crypto:sha512 "10d3ae2040a3db86c6d8dd30ba90eb81279728a2834ccf0dd72734eaa5378de483956d7d6b24be7fbeff800cc80cad3285c458134c0721df99fb374acc5918d2" ;
+    dicom:DeviceSerialNumber "000000030130MR01" ;
+    dicom:ImageType "ORIGINAL,PRIMARY,OTHER" ;
+    dicom:InversionTime 4.5e-01 ;
+    dicom:MRAcquisitionType "3D" ;
+    dicom:MagneticFieldStrength 3 ;
+    dicom:Manufacturer "GE" ;
+    dicom:PatientPosition "HFS" ;
+    dicom:PixelBandwidth 2.44141e+02 ;
+    dicom:ProtocolName "Ax_3D_T1_BRAVO_ISO_1mm" ;
+    dicom:RepetitionTime 8.284e-03 ;
+    dicom:ScanOptions "FAST_GEMS_EDR_GEMS_FILTERED_GEMS_IR_GEMS" ;
+    dicom:ScanningSequence "GR" ;
+    dicom:SequenceVariant "SS_SK" ;
+    dicom:SoftwareVersions "27_LX_MR_Software_release:MP26.0_R01_1824.b" ;
+    nidm:hadAcquisitionModality nidm:MagneticResonanceImaging ;
+    nidm:hadImageContrastType nidm:T1Weighted ;
+    nidm:hadImageUsageType nidm:Anatomical ;
+    nfo:filename "bids::sub-049/anat/sub-049_T1w.nii.gz" ;
+    prov:wasGeneratedBy niiri:b7e4a4ca-ef77-11f1-997a-00d49e6f40c7 .
+
+niiri:b8112c3d-ef77-11f1-8e33-00d49e6f40c7 a nidm:Session,
+        prov:Activity ;
+    dct:isPartOf niiri:ac8c5e27-ef77-11f1-8455-00d49e6f40c7 .
+
+niiri:b8126740-ef77-11f1-95d7-00d49e6f40c7 a nidm:Acquisition,
+        prov:Activity ;
+    dct:isPartOf niiri:b8112c3d-ef77-11f1-8e33-00d49e6f40c7 ;
+    prov:qualifiedAssociation [ a prov:Association ;
+            prov:agent niiri:b22ccab6-ef77-11f1-b339-00d49e6f40c7 ;
+            prov:hadRole sio:Subject ] .
+
+niiri:b8126741-ef77-11f1-8557-00d49e6f40c7 a nidm:AcquisitionObject,
+        prov:Entity ;
+    bids:EchoTime 3.184e-03 ;
+    bids:FlipAngle 12 ;
+    crypto:sha512 "ca1f0d2748d950eb184daa4348b44e03b665060866fd36822d971aebf3490b62bc382ee9ef20a7597ee626cab8f80f18acbb9d49921a44ff51e43abfea3f32e3" ;
+    dicom:DeviceSerialNumber "000000030130MR01" ;
+    dicom:ImageType "ORIGINAL,PRIMARY,OTHER" ;
+    dicom:InversionTime 4.5e-01 ;
+    dicom:MRAcquisitionType "3D" ;
+    dicom:MagneticFieldStrength 3 ;
+    dicom:Manufacturer "GE" ;
+    dicom:PatientPosition "HFS" ;
+    dicom:PixelBandwidth 2.44141e+02 ;
+    dicom:ProtocolName "Ax_3D_T1_BRAVO_ISO_1mm" ;
+    dicom:RepetitionTime 8.448e-03 ;
+    dicom:ScanOptions "FAST_GEMS_EDR_GEMS_FILTERED_GEMS_IR_GEMS" ;
+    dicom:ScanningSequence "GR" ;
+    dicom:SequenceVariant "SS_SK" ;
+    dicom:SoftwareVersions "27_LX_MR_Software_release:MP26.0_R01_1824.b" ;
+    nidm:hadAcquisitionModality nidm:MagneticResonanceImaging ;
+    nidm:hadImageContrastType nidm:T1Weighted ;
+    nidm:hadImageUsageType nidm:Anatomical ;
+    nfo:filename "bids::sub-050/anat/sub-050_T1w.nii.gz" ;
+    prov:wasGeneratedBy niiri:b8126740-ef77-11f1-95d7-00d49e6f40c7 .
+
+niiri:b8494a7c-ef77-11f1-9ac0-00d49e6f40c7 a prov:Activity ;
+    rdfs:label "Create NIDM RDF from BIDS dataset" ;
+    nidm:outputFormat "turtle" ;
+    prov:endedAtTime "2026-12-04T00:14:49.715366+00:00" ;
+    prov:startedAtTime "2026-12-04T00:14:49.715366+00:00" ;
+    prov:used niiri:ac8c5e28-ef77-11f1-adbf-00d49e6f40c7 ;
+    prov:wasAssociatedWith niiri:b8494a7d-ef77-11f1-be8b-00d49e6f40c7 .
+
+niiri:b8494a7d-ef77-11f1-be8b-00d49e6f40c7 a prov:SoftwareAgent ;
+    rdfs:label "bidsmri2nidm" ;
+    nidm:command "bidsmri2nidm.py" ;
+    schema:isPartOf niiri:b8494a7e-ef77-11f1-a181-00d49e6f40c7 ;
+    schema:runtimePlatform "Python 3.12.13" ;
+    schema:softwareVersion "1.0.0" .
+
+niiri:b8494a7e-ef77-11f1-a181-00d49e6f40c7 a prov:SoftwareAgent ;
+    rdfs:label "PyNIDM" ;
+    schema:softwareVersion "5.0.0" .
+
+term_ilx_0101292: a prov:Entity ;
+    rdfs:label "Biological sex" .
+
+term_ilx_0100400: a prov:Entity ;
+    rdfs:label "Age" .
+
+niiri:b22051d0-ef77-11f1-8639-00d49e6f40c7 a onli:instrument-based-assessment,
+        nidm:Acquisition,
+        prov:Activity ;
+    dct:isPartOf niiri:b22051cf-ef77-11f1-9924-00d49e6f40c7 ;
+    prov:qualifiedAssociation [ a prov:Association ;
+            prov:agent niiri:b22051d2-ef77-11f1-9a90-00d49e6f40c7 ;
+            prov:hadRole sio:Subject ] .
+
+niiri:b22051d2-ef77-11f1-9a90-00d49e6f40c7 a prov:Agent,
+        prov:Person ;
+    ndar:src_subject_id "sub-001" .
+
+niiri:b22051d3-ef77-11f1-b6cb-00d49e6f40c7 a bids:sidecar_file,
+        nidm:AcquisitionObject,
+        prov:Entity ;
+    nfo:filename "bids::participants.json" ;
+    prov:wasGeneratedBy niiri:b22051d0-ef77-11f1-8639-00d49e6f40c7 .
+
+niiri:b22051d5-ef77-11f1-bb7c-00d49e6f40c7 a onli:instrument-based-assessment,
+        nidm:Acquisition,
+        prov:Activity ;
+    dct:isPartOf niiri:b22051d4-ef77-11f1-a5af-00d49e6f40c7 ;
+    prov:qualifiedAssociation [ a prov:Association ;
+            prov:agent niiri:b22051d7-ef77-11f1-8e5e-00d49e6f40c7 ;
+            prov:hadRole sio:Subject ] .
+
+niiri:b22051d7-ef77-11f1-8e5e-00d49e6f40c7 a prov:Agent,
+        prov:Person ;
+    ndar:src_subject_id "sub-002" .
+
+niiri:b22051d8-ef77-11f1-81ae-00d49e6f40c7 a bids:sidecar_file,
+        nidm:AcquisitionObject,
+        prov:Entity ;
+    nfo:filename "bids::participants.json" ;
+    prov:wasGeneratedBy niiri:b22051d5-ef77-11f1-bb7c-00d49e6f40c7 .
+
+niiri:b22051da-ef77-11f1-b632-00d49e6f40c7 a onli:instrument-based-assessment,
+        nidm:Acquisition,
+        prov:Activity ;
+    dct:isPartOf niiri:b22051d9-ef77-11f1-9131-00d49e6f40c7 ;
+    prov:qualifiedAssociation [ a prov:Association ;
+            prov:agent niiri:b22051dc-ef77-11f1-8e25-00d49e6f40c7 ;
+            prov:hadRole sio:Subject ] .
+
+niiri:b22051dc-ef77-11f1-8e25-00d49e6f40c7 a prov:Agent,
+        prov:Person ;
+    ndar:src_subject_id "sub-003" .
+
+niiri:b22051dd-ef77-11f1-a57b-00d49e6f40c7 a bids:sidecar_file,
+        nidm:AcquisitionObject,
+        prov:Entity ;
+    nfo:filename "bids::participants.json" ;
+    prov:wasGeneratedBy niiri:b22051da-ef77-11f1-b632-00d49e6f40c7 .
+
+niiri:b22051df-ef77-11f1-b2ff-00d49e6f40c7 a onli:instrument-based-assessment,
+        nidm:Acquisition,
+        prov:Activity ;
+    dct:isPartOf niiri:b22051de-ef77-11f1-ae61-00d49e6f40c7 ;
+    prov:qualifiedAssociation [ a prov:Association ;
+            prov:agent niiri:b22051e1-ef77-11f1-87bd-00d49e6f40c7 ;
+            prov:hadRole sio:Subject ] .
+
+niiri:b22051e1-ef77-11f1-87bd-00d49e6f40c7 a prov:Agent,
+        prov:Person ;
+    ndar:src_subject_id "sub-004" .
+
+niiri:b22051e2-ef77-11f1-a082-00d49e6f40c7 a bids:sidecar_file,
+        nidm:AcquisitionObject,
+        prov:Entity ;
+    nfo:filename "bids::participants.json" ;
+    prov:wasGeneratedBy niiri:b22051df-ef77-11f1-b2ff-00d49e6f40c7 .
+
+niiri:b22051e4-ef77-11f1-a26d-00d49e6f40c7 a onli:instrument-based-assessment,
+        nidm:Acquisition,
+        prov:Activity ;
+    dct:isPartOf niiri:b22051e3-ef77-11f1-b671-00d49e6f40c7 ;
+    prov:qualifiedAssociation [ a prov:Association ;
+            prov:agent niiri:b22051e6-ef77-11f1-9950-00d49e6f40c7 ;
+            prov:hadRole sio:Subject ] .
+
+niiri:b22051e6-ef77-11f1-9950-00d49e6f40c7 a prov:Agent,
+        prov:Person ;
+    ndar:src_subject_id "sub-005" .
+
+niiri:b22051e7-ef77-11f1-8352-00d49e6f40c7 a bids:sidecar_file,
+        nidm:AcquisitionObject,
+        prov:Entity ;
+    nfo:filename "bids::participants.json" ;
+    prov:wasGeneratedBy niiri:b22051e4-ef77-11f1-a26d-00d49e6f40c7 .
+
+niiri:b22051e9-ef77-11f1-9dde-00d49e6f40c7 a onli:instrument-based-assessment,
+        nidm:Acquisition,
+        prov:Activity ;
+    dct:isPartOf niiri:b22051e8-ef77-11f1-914d-00d49e6f40c7 ;
+    prov:qualifiedAssociation [ a prov:Association ;
+            prov:agent niiri:b22051eb-ef77-11f1-bca3-00d49e6f40c7 ;
+            prov:hadRole sio:Subject ] .
+
+niiri:b22051eb-ef77-11f1-bca3-00d49e6f40c7 a prov:Agent,
+        prov:Person ;
+    ndar:src_subject_id "sub-006" .
+
+niiri:b22051ec-ef77-11f1-a462-00d49e6f40c7 a bids:sidecar_file,
+        nidm:AcquisitionObject,
+        prov:Entity ;
+    nfo:filename "bids::participants.json" ;
+    prov:wasGeneratedBy niiri:b22051e9-ef77-11f1-9dde-00d49e6f40c7 .
+
+niiri:b222b908-ef77-11f1-bac4-00d49e6f40c7 a onli:instrument-based-assessment,
+        nidm:Acquisition,
+        prov:Activity ;
+    dct:isPartOf niiri:b222b907-ef77-11f1-a0bb-00d49e6f40c7 ;
+    prov:qualifiedAssociation [ a prov:Association ;
+            prov:agent niiri:b222b90a-ef77-11f1-bd4f-00d49e6f40c7 ;
+            prov:hadRole sio:Subject ] .
+
+niiri:b222b90a-ef77-11f1-bd4f-00d49e6f40c7 a prov:Agent,
+        prov:Person ;
+    ndar:src_subject_id "sub-007" .
+
+niiri:b222b90b-ef77-11f1-8123-00d49e6f40c7 a bids:sidecar_file,
+        nidm:AcquisitionObject,
+        prov:Entity ;
+    nfo:filename "bids::participants.json" ;
+    prov:wasGeneratedBy niiri:b222b908-ef77-11f1-bac4-00d49e6f40c7 .
+
+niiri:b222b90d-ef77-11f1-b891-00d49e6f40c7 a onli:instrument-based-assessment,
+        nidm:Acquisition,
+        prov:Activity ;
+    dct:isPartOf niiri:b222b90c-ef77-11f1-9013-00d49e6f40c7 ;
+    prov:qualifiedAssociation [ a prov:Association ;
+            prov:agent niiri:b222b90f-ef77-11f1-a303-00d49e6f40c7 ;
+            prov:hadRole sio:Subject ] .
+
+niiri:b222b90f-ef77-11f1-a303-00d49e6f40c7 a prov:Agent,
+        prov:Person ;
+    ndar:src_subject_id "sub-008" .
+
+niiri:b222b910-ef77-11f1-a155-00d49e6f40c7 a bids:sidecar_file,
+        nidm:AcquisitionObject,
+        prov:Entity ;
+    nfo:filename "bids::participants.json" ;
+    prov:wasGeneratedBy niiri:b222b90d-ef77-11f1-b891-00d49e6f40c7 .
+
+niiri:b222b912-ef77-11f1-940d-00d49e6f40c7 a onli:instrument-based-assessment,
+        nidm:Acquisition,
+        prov:Activity ;
+    dct:isPartOf niiri:b222b911-ef77-11f1-b818-00d49e6f40c7 ;
+    prov:qualifiedAssociation [ a prov:Association ;
+            prov:agent niiri:b222b914-ef77-11f1-9dc3-00d49e6f40c7 ;
+            prov:hadRole sio:Subject ] .
+
+niiri:b222b914-ef77-11f1-9dc3-00d49e6f40c7 a prov:Agent,
+        prov:Person ;
+    ndar:src_subject_id "sub-009" .
+
+niiri:b222b915-ef77-11f1-8075-00d49e6f40c7 a bids:sidecar_file,
+        nidm:AcquisitionObject,
+        prov:Entity ;
+    nfo:filename "bids::participants.json" ;
+    prov:wasGeneratedBy niiri:b222b912-ef77-11f1-940d-00d49e6f40c7 .
+
+niiri:b222b917-ef77-11f1-815a-00d49e6f40c7 a onli:instrument-based-assessment,
+        nidm:Acquisition,
+        prov:Activity ;
+    dct:isPartOf niiri:b222b916-ef77-11f1-a07b-00d49e6f40c7 ;
+    prov:qualifiedAssociation [ a prov:Association ;
+            prov:agent niiri:b222b919-ef77-11f1-9f47-00d49e6f40c7 ;
+            prov:hadRole sio:Subject ] .
+
+niiri:b222b919-ef77-11f1-9f47-00d49e6f40c7 a prov:Agent,
+        prov:Person ;
+    ndar:src_subject_id "sub-010" .
+
+niiri:b222b91a-ef77-11f1-843d-00d49e6f40c7 a bids:sidecar_file,
+        nidm:AcquisitionObject,
+        prov:Entity ;
+    nfo:filename "bids::participants.json" ;
+    prov:wasGeneratedBy niiri:b222b917-ef77-11f1-815a-00d49e6f40c7 .
+
+niiri:b222b91c-ef77-11f1-a300-00d49e6f40c7 a onli:instrument-based-assessment,
+        nidm:Acquisition,
+        prov:Activity ;
+    dct:isPartOf niiri:b222b91b-ef77-11f1-9e66-00d49e6f40c7 ;
+    prov:qualifiedAssociation [ a prov:Association ;
+            prov:agent niiri:b222b91e-ef77-11f1-90e4-00d49e6f40c7 ;
+            prov:hadRole sio:Subject ] .
+
+niiri:b222b91e-ef77-11f1-90e4-00d49e6f40c7 a prov:Agent,
+        prov:Person ;
+    ndar:src_subject_id "sub-011" .
+
+niiri:b222b91f-ef77-11f1-aff5-00d49e6f40c7 a bids:sidecar_file,
+        nidm:AcquisitionObject,
+        prov:Entity ;
+    nfo:filename "bids::participants.json" ;
+    prov:wasGeneratedBy niiri:b222b91c-ef77-11f1-a300-00d49e6f40c7 .
+
+niiri:b222b921-ef77-11f1-aaa9-00d49e6f40c7 a onli:instrument-based-assessment,
+        nidm:Acquisition,
+        prov:Activity ;
+    dct:isPartOf niiri:b222b920-ef77-11f1-8762-00d49e6f40c7 ;
+    prov:qualifiedAssociation [ a prov:Association ;
+            prov:agent niiri:b222b923-ef77-11f1-96f6-00d49e6f40c7 ;
+            prov:hadRole sio:Subject ] .
+
+niiri:b222b923-ef77-11f1-96f6-00d49e6f40c7 a prov:Agent,
+        prov:Person ;
+    ndar:src_subject_id "sub-012" .
+
+niiri:b222b924-ef77-11f1-b752-00d49e6f40c7 a bids:sidecar_file,
+        nidm:AcquisitionObject,
+        prov:Entity ;
+    nfo:filename "bids::participants.json" ;
+    prov:wasGeneratedBy niiri:b222b921-ef77-11f1-aaa9-00d49e6f40c7 .
+
+niiri:b222b926-ef77-11f1-8e70-00d49e6f40c7 a onli:instrument-based-assessment,
+        nidm:Acquisition,
+        prov:Activity ;
+    dct:isPartOf niiri:b222b925-ef77-11f1-b82c-00d49e6f40c7 ;
+    prov:qualifiedAssociation [ a prov:Association ;
+            prov:agent niiri:b222b928-ef77-11f1-a974-00d49e6f40c7 ;
+            prov:hadRole sio:Subject ] .
+
+niiri:b222b928-ef77-11f1-a974-00d49e6f40c7 a prov:Agent,
+        prov:Person ;
+    ndar:src_subject_id "sub-013" .
+
+niiri:b222b929-ef77-11f1-add1-00d49e6f40c7 a bids:sidecar_file,
+        nidm:AcquisitionObject,
+        prov:Entity ;
+    nfo:filename "bids::participants.json" ;
+    prov:wasGeneratedBy niiri:b222b926-ef77-11f1-8e70-00d49e6f40c7 .
+
+niiri:b222b92b-ef77-11f1-adc5-00d49e6f40c7 a onli:instrument-based-assessment,
+        nidm:Acquisition,
+        prov:Activity ;
+    dct:isPartOf niiri:b222b92a-ef77-11f1-bd91-00d49e6f40c7 ;
+    prov:qualifiedAssociation [ a prov:Association ;
+            prov:agent niiri:b222b92d-ef77-11f1-93d6-00d49e6f40c7 ;
+            prov:hadRole sio:Subject ] .
+
+niiri:b222b92d-ef77-11f1-93d6-00d49e6f40c7 a prov:Agent,
+        prov:Person ;
+    ndar:src_subject_id "sub-014" .
+
+niiri:b22530a8-ef77-11f1-a3b9-00d49e6f40c7 a bids:sidecar_file,
+        nidm:AcquisitionObject,
+        prov:Entity ;
+    nfo:filename "bids::participants.json" ;
+    prov:wasGeneratedBy niiri:b222b92b-ef77-11f1-adc5-00d49e6f40c7 .
+
+niiri:b22530aa-ef77-11f1-b586-00d49e6f40c7 a onli:instrument-based-assessment,
+        nidm:Acquisition,
+        prov:Activity ;
+    dct:isPartOf niiri:b22530a9-ef77-11f1-98fe-00d49e6f40c7 ;
+    prov:qualifiedAssociation [ a prov:Association ;
+            prov:agent niiri:b22530ac-ef77-11f1-aea3-00d49e6f40c7 ;
+            prov:hadRole sio:Subject ] .
+
+niiri:b22530ac-ef77-11f1-aea3-00d49e6f40c7 a prov:Agent,
+        prov:Person ;
+    ndar:src_subject_id "sub-015" .
+
+niiri:b22530ad-ef77-11f1-9e7f-00d49e6f40c7 a bids:sidecar_file,
+        nidm:AcquisitionObject,
+        prov:Entity ;
+    nfo:filename "bids::participants.json" ;
+    prov:wasGeneratedBy niiri:b22530aa-ef77-11f1-b586-00d49e6f40c7 .
+
+niiri:b22530af-ef77-11f1-b81c-00d49e6f40c7 a onli:instrument-based-assessment,
+        nidm:Acquisition,
+        prov:Activity ;
+    dct:isPartOf niiri:b22530ae-ef77-11f1-b91e-00d49e6f40c7 ;
+    prov:qualifiedAssociation [ a prov:Association ;
+            prov:agent niiri:b22530b1-ef77-11f1-9d5e-00d49e6f40c7 ;
+            prov:hadRole sio:Subject ] .
+
+niiri:b22530b1-ef77-11f1-9d5e-00d49e6f40c7 a prov:Agent,
+        prov:Person ;
+    ndar:src_subject_id "sub-016" .
+
+niiri:b22530b2-ef77-11f1-94aa-00d49e6f40c7 a bids:sidecar_file,
+        nidm:AcquisitionObject,
+        prov:Entity ;
+    nfo:filename "bids::participants.json" ;
+    prov:wasGeneratedBy niiri:b22530af-ef77-11f1-b81c-00d49e6f40c7 .
+
+niiri:b22530b4-ef77-11f1-b5c2-00d49e6f40c7 a onli:instrument-based-assessment,
+        nidm:Acquisition,
+        prov:Activity ;
+    dct:isPartOf niiri:b22530b3-ef77-11f1-9a5c-00d49e6f40c7 ;
+    prov:qualifiedAssociation [ a prov:Association ;
+            prov:agent niiri:b22530b6-ef77-11f1-acb6-00d49e6f40c7 ;
+            prov:hadRole sio:Subject ] .
+
+niiri:b22530b6-ef77-11f1-acb6-00d49e6f40c7 a prov:Agent,
+        prov:Person ;
+    ndar:src_subject_id "sub-017" .
+
+niiri:b22530b7-ef77-11f1-ba0f-00d49e6f40c7 a bids:sidecar_file,
+        nidm:AcquisitionObject,
+        prov:Entity ;
+    nfo:filename "bids::participants.json" ;
+    prov:wasGeneratedBy niiri:b22530b4-ef77-11f1-b5c2-00d49e6f40c7 .
+
+niiri:b22530b9-ef77-11f1-b695-00d49e6f40c7 a onli:instrument-based-assessment,
+        nidm:Acquisition,
+        prov:Activity ;
+    dct:isPartOf niiri:b22530b8-ef77-11f1-b27e-00d49e6f40c7 ;
+    prov:qualifiedAssociation [ a prov:Association ;
+            prov:agent niiri:b22530bb-ef77-11f1-9709-00d49e6f40c7 ;
+            prov:hadRole sio:Subject ] .
+
+niiri:b22530bb-ef77-11f1-9709-00d49e6f40c7 a prov:Agent,
+        prov:Person ;
+    ndar:src_subject_id "sub-018" .
+
+niiri:b22530bc-ef77-11f1-8c77-00d49e6f40c7 a bids:sidecar_file,
+        nidm:AcquisitionObject,
+        prov:Entity ;
+    nfo:filename "bids::participants.json" ;
+    prov:wasGeneratedBy niiri:b22530b9-ef77-11f1-b695-00d49e6f40c7 .
+
+niiri:b22530be-ef77-11f1-92d2-00d49e6f40c7 a onli:instrument-based-assessment,
+        nidm:Acquisition,
+        prov:Activity ;
+    dct:isPartOf niiri:b22530bd-ef77-11f1-95ba-00d49e6f40c7 ;
+    prov:qualifiedAssociation [ a prov:Association ;
+            prov:agent niiri:b22530c0-ef77-11f1-8e8c-00d49e6f40c7 ;
+            prov:hadRole sio:Subject ] .
+
+niiri:b22530c0-ef77-11f1-8e8c-00d49e6f40c7 a prov:Agent,
+        prov:Person ;
+    ndar:src_subject_id "sub-019" .
+
+niiri:b22530c1-ef77-11f1-9174-00d49e6f40c7 a bids:sidecar_file,
+        nidm:AcquisitionObject,
+        prov:Entity ;
+    nfo:filename "bids::participants.json" ;
+    prov:wasGeneratedBy niiri:b22530be-ef77-11f1-92d2-00d49e6f40c7 .
+
+niiri:b22530c3-ef77-11f1-8679-00d49e6f40c7 a onli:instrument-based-assessment,
+        nidm:Acquisition,
+        prov:Activity ;
+    dct:isPartOf niiri:b22530c2-ef77-11f1-8ad6-00d49e6f40c7 ;
+    prov:qualifiedAssociation [ a prov:Association ;
+            prov:agent niiri:b22530c5-ef77-11f1-8cef-00d49e6f40c7 ;
+            prov:hadRole sio:Subject ] .
+
+niiri:b22530c5-ef77-11f1-8cef-00d49e6f40c7 a prov:Agent,
+        prov:Person ;
+    ndar:src_subject_id "sub-020" .
+
+niiri:b22530c6-ef77-11f1-82b0-00d49e6f40c7 a bids:sidecar_file,
+        nidm:AcquisitionObject,
+        prov:Entity ;
+    nfo:filename "bids::participants.json" ;
+    prov:wasGeneratedBy niiri:b22530c3-ef77-11f1-8679-00d49e6f40c7 .
+
+niiri:b22530c8-ef77-11f1-ac19-00d49e6f40c7 a onli:instrument-based-assessment,
+        nidm:Acquisition,
+        prov:Activity ;
+    dct:isPartOf niiri:b22530c7-ef77-11f1-8d12-00d49e6f40c7 ;
+    prov:qualifiedAssociation [ a prov:Association ;
+            prov:agent niiri:b22530ca-ef77-11f1-8059-00d49e6f40c7 ;
+            prov:hadRole sio:Subject ] .
+
+niiri:b22530ca-ef77-11f1-8059-00d49e6f40c7 a prov:Agent,
+        prov:Person ;
+    ndar:src_subject_id "sub-021" .
+
+niiri:b22530cb-ef77-11f1-9576-00d49e6f40c7 a bids:sidecar_file,
+        nidm:AcquisitionObject,
+        prov:Entity ;
+    nfo:filename "bids::participants.json" ;
+    prov:wasGeneratedBy niiri:b22530c8-ef77-11f1-ac19-00d49e6f40c7 .
+
+niiri:b22530cd-ef77-11f1-8ac5-00d49e6f40c7 a onli:instrument-based-assessment,
+        nidm:Acquisition,
+        prov:Activity ;
+    dct:isPartOf niiri:b22530cc-ef77-11f1-8e3a-00d49e6f40c7 ;
+    prov:qualifiedAssociation [ a prov:Association ;
+            prov:agent niiri:b22530cf-ef77-11f1-88d9-00d49e6f40c7 ;
+            prov:hadRole sio:Subject ] .
+
+niiri:b22530cf-ef77-11f1-88d9-00d49e6f40c7 a prov:Agent,
+        prov:Person ;
+    ndar:src_subject_id "sub-022" .
+
+niiri:b22530d0-ef77-11f1-991c-00d49e6f40c7 a bids:sidecar_file,
+        nidm:AcquisitionObject,
+        prov:Entity ;
+    nfo:filename "bids::participants.json" ;
+    prov:wasGeneratedBy niiri:b22530cd-ef77-11f1-8ac5-00d49e6f40c7 .
+
+niiri:b22530d2-ef77-11f1-af45-00d49e6f40c7 a onli:instrument-based-assessment,
+        nidm:Acquisition,
+        prov:Activity ;
+    dct:isPartOf niiri:b22530d1-ef77-11f1-9024-00d49e6f40c7 ;
+    prov:qualifiedAssociation [ a prov:Association ;
+            prov:agent niiri:b22530d4-ef77-11f1-9bf0-00d49e6f40c7 ;
+            prov:hadRole sio:Subject ] .
+
+niiri:b22530d4-ef77-11f1-9bf0-00d49e6f40c7 a prov:Agent,
+        prov:Person ;
+    ndar:src_subject_id "sub-023" .
+
+niiri:b22530d5-ef77-11f1-bc85-00d49e6f40c7 a bids:sidecar_file,
+        nidm:AcquisitionObject,
+        prov:Entity ;
+    nfo:filename "bids::participants.json" ;
+    prov:wasGeneratedBy niiri:b22530d2-ef77-11f1-af45-00d49e6f40c7 .
+
+niiri:b22530d7-ef77-11f1-82f1-00d49e6f40c7 a onli:instrument-based-assessment,
+        nidm:Acquisition,
+        prov:Activity ;
+    dct:isPartOf niiri:b22530d6-ef77-11f1-91f2-00d49e6f40c7 ;
+    prov:qualifiedAssociation [ a prov:Association ;
+            prov:agent niiri:b22530d9-ef77-11f1-b8ce-00d49e6f40c7 ;
+            prov:hadRole sio:Subject ] .
+
+niiri:b22530d9-ef77-11f1-b8ce-00d49e6f40c7 a prov:Agent,
+        prov:Person ;
+    ndar:src_subject_id "sub-024" .
+
+niiri:b22530da-ef77-11f1-b5d6-00d49e6f40c7 a bids:sidecar_file,
+        nidm:AcquisitionObject,
+        prov:Entity ;
+    nfo:filename "bids::participants.json" ;
+    prov:wasGeneratedBy niiri:b22530d7-ef77-11f1-82f1-00d49e6f40c7 .
+
+niiri:b22530dc-ef77-11f1-8252-00d49e6f40c7 a onli:instrument-based-assessment,
+        nidm:Acquisition,
+        prov:Activity ;
+    dct:isPartOf niiri:b22530db-ef77-11f1-a5b6-00d49e6f40c7 ;
+    prov:qualifiedAssociation [ a prov:Association ;
+            prov:agent niiri:b22530de-ef77-11f1-ad4b-00d49e6f40c7 ;
+            prov:hadRole sio:Subject ] .
+
+niiri:b22530de-ef77-11f1-ad4b-00d49e6f40c7 a prov:Agent,
+        prov:Person ;
+    ndar:src_subject_id "sub-025" .
+
+niiri:b22530df-ef77-11f1-a9c2-00d49e6f40c7 a bids:sidecar_file,
+        nidm:AcquisitionObject,
+        prov:Entity ;
+    nfo:filename "bids::participants.json" ;
+    prov:wasGeneratedBy niiri:b22530dc-ef77-11f1-8252-00d49e6f40c7 .
+
+niiri:b22530e1-ef77-11f1-a88b-00d49e6f40c7 a onli:instrument-based-assessment,
+        nidm:Acquisition,
+        prov:Activity ;
+    dct:isPartOf niiri:b22530e0-ef77-11f1-9210-00d49e6f40c7 ;
+    prov:qualifiedAssociation [ a prov:Association ;
+            prov:agent niiri:b227977b-ef77-11f1-aefa-00d49e6f40c7 ;
+            prov:hadRole sio:Subject ] .
+
+niiri:b227977b-ef77-11f1-aefa-00d49e6f40c7 a prov:Agent,
+        prov:Person ;
+    ndar:src_subject_id "sub-026" .
+
+niiri:b227977c-ef77-11f1-9f3c-00d49e6f40c7 a bids:sidecar_file,
+        nidm:AcquisitionObject,
+        prov:Entity ;
+    nfo:filename "bids::participants.json" ;
+    prov:wasGeneratedBy niiri:b22530e1-ef77-11f1-a88b-00d49e6f40c7 .
+
+niiri:b227977e-ef77-11f1-8640-00d49e6f40c7 a onli:instrument-based-assessment,
+        nidm:Acquisition,
+        prov:Activity ;
+    dct:isPartOf niiri:b227977d-ef77-11f1-aa40-00d49e6f40c7 ;
+    prov:qualifiedAssociation [ a prov:Association ;
+            prov:agent niiri:b2279780-ef77-11f1-ae63-00d49e6f40c7 ;
+            prov:hadRole sio:Subject ] .
+
+niiri:b2279780-ef77-11f1-ae63-00d49e6f40c7 a prov:Agent,
+        prov:Person ;
+    ndar:src_subject_id "sub-027" .
+
+niiri:b2279781-ef77-11f1-b5ce-00d49e6f40c7 a bids:sidecar_file,
+        nidm:AcquisitionObject,
+        prov:Entity ;
+    nfo:filename "bids::participants.json" ;
+    prov:wasGeneratedBy niiri:b227977e-ef77-11f1-8640-00d49e6f40c7 .
+
+niiri:b2279783-ef77-11f1-b26c-00d49e6f40c7 a onli:instrument-based-assessment,
+        nidm:Acquisition,
+        prov:Activity ;
+    dct:isPartOf niiri:b2279782-ef77-11f1-ad03-00d49e6f40c7 ;
+    prov:qualifiedAssociation [ a prov:Association ;
+            prov:agent niiri:b22811a8-ef77-11f1-b92c-00d49e6f40c7 ;
+            prov:hadRole sio:Subject ] .
+
+niiri:b22811a8-ef77-11f1-b92c-00d49e6f40c7 a prov:Agent,
+        prov:Person ;
+    ndar:src_subject_id "sub-028" .
+
+niiri:b22811a9-ef77-11f1-9ca5-00d49e6f40c7 a bids:sidecar_file,
+        nidm:AcquisitionObject,
+        prov:Entity ;
+    nfo:filename "bids::participants.json" ;
+    prov:wasGeneratedBy niiri:b2279783-ef77-11f1-b26c-00d49e6f40c7 .
+
+niiri:b22811ab-ef77-11f1-b988-00d49e6f40c7 a onli:instrument-based-assessment,
+        nidm:Acquisition,
+        prov:Activity ;
+    dct:isPartOf niiri:b22811aa-ef77-11f1-a1f5-00d49e6f40c7 ;
+    prov:qualifiedAssociation [ a prov:Association ;
+            prov:agent niiri:b22811ad-ef77-11f1-9e75-00d49e6f40c7 ;
+            prov:hadRole sio:Subject ] .
+
+niiri:b22811ad-ef77-11f1-9e75-00d49e6f40c7 a prov:Agent,
+        prov:Person ;
+    ndar:src_subject_id "sub-029" .
+
+niiri:b22811ae-ef77-11f1-8e1c-00d49e6f40c7 a bids:sidecar_file,
+        nidm:AcquisitionObject,
+        prov:Entity ;
+    nfo:filename "bids::participants.json" ;
+    prov:wasGeneratedBy niiri:b22811ab-ef77-11f1-b988-00d49e6f40c7 .
+
+niiri:b22811b0-ef77-11f1-9090-00d49e6f40c7 a onli:instrument-based-assessment,
+        nidm:Acquisition,
+        prov:Activity ;
+    dct:isPartOf niiri:b22811af-ef77-11f1-b87c-00d49e6f40c7 ;
+    prov:qualifiedAssociation [ a prov:Association ;
+            prov:agent niiri:b22811b2-ef77-11f1-9422-00d49e6f40c7 ;
+            prov:hadRole sio:Subject ] .
+
+niiri:b22811b2-ef77-11f1-9422-00d49e6f40c7 a prov:Agent,
+        prov:Person ;
+    ndar:src_subject_id "sub-030" .
+
+niiri:b22811b3-ef77-11f1-b9b3-00d49e6f40c7 a bids:sidecar_file,
+        nidm:AcquisitionObject,
+        prov:Entity ;
+    nfo:filename "bids::participants.json" ;
+    prov:wasGeneratedBy niiri:b22811b0-ef77-11f1-9090-00d49e6f40c7 .
+
+niiri:b22811b5-ef77-11f1-b909-00d49e6f40c7 a onli:instrument-based-assessment,
+        nidm:Acquisition,
+        prov:Activity ;
+    dct:isPartOf niiri:b22811b4-ef77-11f1-b336-00d49e6f40c7 ;
+    prov:qualifiedAssociation [ a prov:Association ;
+            prov:agent niiri:b22811b7-ef77-11f1-84ea-00d49e6f40c7 ;
+            prov:hadRole sio:Subject ] .
+
+niiri:b22811b7-ef77-11f1-84ea-00d49e6f40c7 a prov:Agent,
+        prov:Person ;
+    ndar:src_subject_id "sub-031" .
+
+niiri:b22811b8-ef77-11f1-b593-00d49e6f40c7 a bids:sidecar_file,
+        nidm:AcquisitionObject,
+        prov:Entity ;
+    nfo:filename "bids::participants.json" ;
+    prov:wasGeneratedBy niiri:b22811b5-ef77-11f1-b909-00d49e6f40c7 .
+
+niiri:b22811ba-ef77-11f1-a948-00d49e6f40c7 a onli:instrument-based-assessment,
+        nidm:Acquisition,
+        prov:Activity ;
+    dct:isPartOf niiri:b22811b9-ef77-11f1-849c-00d49e6f40c7 ;
+    prov:qualifiedAssociation [ a prov:Association ;
+            prov:agent niiri:b22811bc-ef77-11f1-bf44-00d49e6f40c7 ;
+            prov:hadRole sio:Subject ] .
+
+niiri:b22811bc-ef77-11f1-bf44-00d49e6f40c7 a prov:Agent,
+        prov:Person ;
+    ndar:src_subject_id "sub-032" .
+
+niiri:b22811bd-ef77-11f1-a03c-00d49e6f40c7 a bids:sidecar_file,
+        nidm:AcquisitionObject,
+        prov:Entity ;
+    nfo:filename "bids::participants.json" ;
+    prov:wasGeneratedBy niiri:b22811ba-ef77-11f1-a948-00d49e6f40c7 .
+
+niiri:b22811bf-ef77-11f1-b81e-00d49e6f40c7 a onli:instrument-based-assessment,
+        nidm:Acquisition,
+        prov:Activity ;
+    dct:isPartOf niiri:b22811be-ef77-11f1-9095-00d49e6f40c7 ;
+    prov:qualifiedAssociation [ a prov:Association ;
+            prov:agent niiri:b22811c1-ef77-11f1-a108-00d49e6f40c7 ;
+            prov:hadRole sio:Subject ] .
+
+niiri:b22811c1-ef77-11f1-a108-00d49e6f40c7 a prov:Agent,
+        prov:Person ;
+    ndar:src_subject_id "sub-033" .
+
+niiri:b22811c2-ef77-11f1-869d-00d49e6f40c7 a bids:sidecar_file,
+        nidm:AcquisitionObject,
+        prov:Entity ;
+    nfo:filename "bids::participants.json" ;
+    prov:wasGeneratedBy niiri:b22811bf-ef77-11f1-b81e-00d49e6f40c7 .
+
+niiri:b22811c4-ef77-11f1-a8a3-00d49e6f40c7 a onli:instrument-based-assessment,
+        nidm:Acquisition,
+        prov:Activity ;
+    dct:isPartOf niiri:b22811c3-ef77-11f1-9027-00d49e6f40c7 ;
+    prov:qualifiedAssociation [ a prov:Association ;
+            prov:agent niiri:b22811c6-ef77-11f1-a3de-00d49e6f40c7 ;
+            prov:hadRole sio:Subject ] .
+
+niiri:b22811c6-ef77-11f1-a3de-00d49e6f40c7 a prov:Agent,
+        prov:Person ;
+    ndar:src_subject_id "sub-034" .
+
+niiri:b22811c7-ef77-11f1-a535-00d49e6f40c7 a bids:sidecar_file,
+        nidm:AcquisitionObject,
+        prov:Entity ;
+    nfo:filename "bids::participants.json" ;
+    prov:wasGeneratedBy niiri:b22811c4-ef77-11f1-a8a3-00d49e6f40c7 .
+
+niiri:b22811c9-ef77-11f1-bab8-00d49e6f40c7 a onli:instrument-based-assessment,
+        nidm:Acquisition,
+        prov:Activity ;
+    dct:isPartOf niiri:b22811c8-ef77-11f1-a5e9-00d49e6f40c7 ;
+    prov:qualifiedAssociation [ a prov:Association ;
+            prov:agent niiri:b22811cb-ef77-11f1-a9a3-00d49e6f40c7 ;
+            prov:hadRole sio:Subject ] .
+
+niiri:b22811cb-ef77-11f1-a9a3-00d49e6f40c7 a prov:Agent,
+        prov:Person ;
+    ndar:src_subject_id "sub-035" .
+
+niiri:b22811cc-ef77-11f1-9ac0-00d49e6f40c7 a bids:sidecar_file,
+        nidm:AcquisitionObject,
+        prov:Entity ;
+    nfo:filename "bids::participants.json" ;
+    prov:wasGeneratedBy niiri:b22811c9-ef77-11f1-bab8-00d49e6f40c7 .
+
+niiri:b22811ce-ef77-11f1-b2f4-00d49e6f40c7 a onli:instrument-based-assessment,
+        nidm:Acquisition,
+        prov:Activity ;
+    dct:isPartOf niiri:b22811cd-ef77-11f1-9226-00d49e6f40c7 ;
+    prov:qualifiedAssociation [ a prov:Association ;
+            prov:agent niiri:b22811d0-ef77-11f1-9d37-00d49e6f40c7 ;
+            prov:hadRole sio:Subject ] .
+
+niiri:b22811d0-ef77-11f1-9d37-00d49e6f40c7 a prov:Agent,
+        prov:Person ;
+    ndar:src_subject_id "sub-036" .
+
+niiri:b229fe63-ef77-11f1-813b-00d49e6f40c7 a bids:sidecar_file,
+        nidm:AcquisitionObject,
+        prov:Entity ;
+    nfo:filename "bids::participants.json" ;
+    prov:wasGeneratedBy niiri:b22811ce-ef77-11f1-b2f4-00d49e6f40c7 .
+
+niiri:b229fe65-ef77-11f1-96c0-00d49e6f40c7 a onli:instrument-based-assessment,
+        nidm:Acquisition,
+        prov:Activity ;
+    dct:isPartOf niiri:b229fe64-ef77-11f1-b9af-00d49e6f40c7 ;
+    prov:qualifiedAssociation [ a prov:Association ;
+            prov:agent niiri:b22a4c65-ef77-11f1-a49f-00d49e6f40c7 ;
+            prov:hadRole sio:Subject ] .
+
+niiri:b22a4c65-ef77-11f1-a49f-00d49e6f40c7 a prov:Agent,
+        prov:Person ;
+    ndar:src_subject_id "sub-037" .
+
+niiri:b22a4c66-ef77-11f1-ab76-00d49e6f40c7 a bids:sidecar_file,
+        nidm:AcquisitionObject,
+        prov:Entity ;
+    nfo:filename "bids::participants.json" ;
+    prov:wasGeneratedBy niiri:b229fe65-ef77-11f1-96c0-00d49e6f40c7 .
+
+niiri:b22a76cd-ef77-11f1-bcd2-00d49e6f40c7 a onli:instrument-based-assessment,
+        nidm:Acquisition,
+        prov:Activity ;
+    dct:isPartOf niiri:b22a4c67-ef77-11f1-a93c-00d49e6f40c7 ;
+    prov:qualifiedAssociation [ a prov:Association ;
+            prov:agent niiri:b22a76cf-ef77-11f1-8182-00d49e6f40c7 ;
+            prov:hadRole sio:Subject ] .
+
+niiri:b22a76cf-ef77-11f1-8182-00d49e6f40c7 a prov:Agent,
+        prov:Person ;
+    ndar:src_subject_id "sub-038" .
+
+niiri:b22a76d0-ef77-11f1-8250-00d49e6f40c7 a bids:sidecar_file,
+        nidm:AcquisitionObject,
+        prov:Entity ;
+    nfo:filename "bids::participants.json" ;
+    prov:wasGeneratedBy niiri:b22a76cd-ef77-11f1-bcd2-00d49e6f40c7 .
+
+niiri:b22aaee5-ef77-11f1-9756-00d49e6f40c7 a onli:instrument-based-assessment,
+        nidm:Acquisition,
+        prov:Activity ;
+    dct:isPartOf niiri:b22aaee4-ef77-11f1-95d1-00d49e6f40c7 ;
+    prov:qualifiedAssociation [ a prov:Association ;
+            prov:agent niiri:b22aaee7-ef77-11f1-9c5f-00d49e6f40c7 ;
+            prov:hadRole sio:Subject ] .
+
+niiri:b22aaee7-ef77-11f1-9c5f-00d49e6f40c7 a prov:Agent,
+        prov:Person ;
+    ndar:src_subject_id "sub-039" .
+
+niiri:b22ad95b-ef77-11f1-83a4-00d49e6f40c7 a bids:sidecar_file,
+        nidm:AcquisitionObject,
+        prov:Entity ;
+    nfo:filename "bids::participants.json" ;
+    prov:wasGeneratedBy niiri:b22aaee5-ef77-11f1-9756-00d49e6f40c7 .
+
+niiri:b22ad95d-ef77-11f1-9d0b-00d49e6f40c7 a onli:instrument-based-assessment,
+        nidm:Acquisition,
+        prov:Activity ;
+    dct:isPartOf niiri:b22ad95c-ef77-11f1-a2e4-00d49e6f40c7 ;
+    prov:qualifiedAssociation [ a prov:Association ;
+            prov:agent niiri:b22ad95f-ef77-11f1-90e4-00d49e6f40c7 ;
+            prov:hadRole sio:Subject ] .
+
+niiri:b22ad95f-ef77-11f1-90e4-00d49e6f40c7 a prov:Agent,
+        prov:Person ;
+    ndar:src_subject_id "sub-040" .
+
+niiri:b22ad960-ef77-11f1-bafb-00d49e6f40c7 a bids:sidecar_file,
+        nidm:AcquisitionObject,
+        prov:Entity ;
+    nfo:filename "bids::participants.json" ;
+    prov:wasGeneratedBy niiri:b22ad95d-ef77-11f1-9d0b-00d49e6f40c7 .
+
+niiri:b22ad962-ef77-11f1-9e3a-00d49e6f40c7 a onli:instrument-based-assessment,
+        nidm:Acquisition,
+        prov:Activity ;
+    dct:isPartOf niiri:b22ad961-ef77-11f1-815d-00d49e6f40c7 ;
+    prov:qualifiedAssociation [ a prov:Association ;
+            prov:agent niiri:b22ad964-ef77-11f1-84a0-00d49e6f40c7 ;
+            prov:hadRole sio:Subject ] .
+
+niiri:b22ad964-ef77-11f1-84a0-00d49e6f40c7 a prov:Agent,
+        prov:Person ;
+    ndar:src_subject_id "sub-041" .
+
+niiri:b22ad965-ef77-11f1-abdc-00d49e6f40c7 a bids:sidecar_file,
+        nidm:AcquisitionObject,
+        prov:Entity ;
+    nfo:filename "bids::participants.json" ;
+    prov:wasGeneratedBy niiri:b22ad962-ef77-11f1-9e3a-00d49e6f40c7 .
+
+niiri:b22ad967-ef77-11f1-858a-00d49e6f40c7 a onli:instrument-based-assessment,
+        nidm:Acquisition,
+        prov:Activity ;
+    dct:isPartOf niiri:b22ad966-ef77-11f1-addd-00d49e6f40c7 ;
+    prov:qualifiedAssociation [ a prov:Association ;
+            prov:agent niiri:b22ad969-ef77-11f1-8d14-00d49e6f40c7 ;
+            prov:hadRole sio:Subject ] .
+
+niiri:b22ad969-ef77-11f1-8d14-00d49e6f40c7 a prov:Agent,
+        prov:Person ;
+    ndar:src_subject_id "sub-042" .
+
+niiri:b22ad96a-ef77-11f1-9c1d-00d49e6f40c7 a bids:sidecar_file,
+        nidm:AcquisitionObject,
+        prov:Entity ;
+    nfo:filename "bids::participants.json" ;
+    prov:wasGeneratedBy niiri:b22ad967-ef77-11f1-858a-00d49e6f40c7 .
+
+niiri:b22ad96c-ef77-11f1-8629-00d49e6f40c7 a onli:instrument-based-assessment,
+        nidm:Acquisition,
+        prov:Activity ;
+    dct:isPartOf niiri:b22ad96b-ef77-11f1-b8e3-00d49e6f40c7 ;
+    prov:qualifiedAssociation [ a prov:Association ;
+            prov:agent niiri:b22ad96e-ef77-11f1-b536-00d49e6f40c7 ;
+            prov:hadRole sio:Subject ] .
+
+niiri:b22ad96e-ef77-11f1-b536-00d49e6f40c7 a prov:Agent,
+        prov:Person ;
+    ndar:src_subject_id "sub-043" .
+
+niiri:b22ad96f-ef77-11f1-9987-00d49e6f40c7 a bids:sidecar_file,
+        nidm:AcquisitionObject,
+        prov:Entity ;
+    nfo:filename "bids::participants.json" ;
+    prov:wasGeneratedBy niiri:b22ad96c-ef77-11f1-8629-00d49e6f40c7 .
+
+niiri:b22ad971-ef77-11f1-b2b9-00d49e6f40c7 a onli:instrument-based-assessment,
+        nidm:Acquisition,
+        prov:Activity ;
+    dct:isPartOf niiri:b22ad970-ef77-11f1-b2e1-00d49e6f40c7 ;
+    prov:qualifiedAssociation [ a prov:Association ;
+            prov:agent niiri:b22ad973-ef77-11f1-a5fd-00d49e6f40c7 ;
+            prov:hadRole sio:Subject ] .
+
+niiri:b22ad973-ef77-11f1-a5fd-00d49e6f40c7 a prov:Agent,
+        prov:Person ;
+    ndar:src_subject_id "sub-044" .
+
+niiri:b22ad974-ef77-11f1-932c-00d49e6f40c7 a bids:sidecar_file,
+        nidm:AcquisitionObject,
+        prov:Entity ;
+    nfo:filename "bids::participants.json" ;
+    prov:wasGeneratedBy niiri:b22ad971-ef77-11f1-b2b9-00d49e6f40c7 .
+
+niiri:b22ad976-ef77-11f1-ad4a-00d49e6f40c7 a onli:instrument-based-assessment,
+        nidm:Acquisition,
+        prov:Activity ;
+    dct:isPartOf niiri:b22ad975-ef77-11f1-82fa-00d49e6f40c7 ;
+    prov:qualifiedAssociation [ a prov:Association ;
+            prov:agent niiri:b22ad978-ef77-11f1-9370-00d49e6f40c7 ;
+            prov:hadRole sio:Subject ] .
+
+niiri:b22ad978-ef77-11f1-9370-00d49e6f40c7 a prov:Agent,
+        prov:Person ;
+    ndar:src_subject_id "sub-045" .
+
+niiri:b22ad979-ef77-11f1-91c6-00d49e6f40c7 a bids:sidecar_file,
+        nidm:AcquisitionObject,
+        prov:Entity ;
+    nfo:filename "bids::participants.json" ;
+    prov:wasGeneratedBy niiri:b22ad976-ef77-11f1-ad4a-00d49e6f40c7 .
+
+niiri:b22ad97b-ef77-11f1-9731-00d49e6f40c7 a onli:instrument-based-assessment,
+        nidm:Acquisition,
+        prov:Activity ;
+    dct:isPartOf niiri:b22ad97a-ef77-11f1-9ea4-00d49e6f40c7 ;
+    prov:qualifiedAssociation [ a prov:Association ;
+            prov:agent niiri:b22ad97d-ef77-11f1-b53a-00d49e6f40c7 ;
+            prov:hadRole sio:Subject ] .
+
+niiri:b22ad97d-ef77-11f1-b53a-00d49e6f40c7 a prov:Agent,
+        prov:Person ;
+    ndar:src_subject_id "sub-046" .
+
+niiri:b22ad97e-ef77-11f1-883a-00d49e6f40c7 a bids:sidecar_file,
+        nidm:AcquisitionObject,
+        prov:Entity ;
+    nfo:filename "bids::participants.json" ;
+    prov:wasGeneratedBy niiri:b22ad97b-ef77-11f1-9731-00d49e6f40c7 .
+
+niiri:b22ad980-ef77-11f1-9e38-00d49e6f40c7 a onli:instrument-based-assessment,
+        nidm:Acquisition,
+        prov:Activity ;
+    dct:isPartOf niiri:b22ad97f-ef77-11f1-a0d7-00d49e6f40c7 ;
+    prov:qualifiedAssociation [ a prov:Association ;
+            prov:agent niiri:b22c66af-ef77-11f1-951b-00d49e6f40c7 ;
+            prov:hadRole sio:Subject ] .
+
+niiri:b22c66af-ef77-11f1-951b-00d49e6f40c7 a prov:Agent,
+        prov:Person ;
+    ndar:src_subject_id "sub-047" .
+
+niiri:b22c66b0-ef77-11f1-a82e-00d49e6f40c7 a bids:sidecar_file,
+        nidm:AcquisitionObject,
+        prov:Entity ;
+    nfo:filename "bids::participants.json" ;
+    prov:wasGeneratedBy niiri:b22ad980-ef77-11f1-9e38-00d49e6f40c7 .
+
+niiri:b22c66b2-ef77-11f1-bb7b-00d49e6f40c7 a onli:instrument-based-assessment,
+        nidm:Acquisition,
+        prov:Activity ;
+    dct:isPartOf niiri:b22c66b1-ef77-11f1-b714-00d49e6f40c7 ;
+    prov:qualifiedAssociation [ a prov:Association ;
+            prov:agent niiri:b22ca01f-ef77-11f1-b24e-00d49e6f40c7 ;
+            prov:hadRole sio:Subject ] .
+
+niiri:b22ca01f-ef77-11f1-b24e-00d49e6f40c7 a prov:Agent,
+        prov:Person ;
+    ndar:src_subject_id "sub-048" .
+
+niiri:b22ca020-ef77-11f1-941d-00d49e6f40c7 a bids:sidecar_file,
+        nidm:AcquisitionObject,
+        prov:Entity ;
+    nfo:filename "bids::participants.json" ;
+    prov:wasGeneratedBy niiri:b22c66b2-ef77-11f1-bb7b-00d49e6f40c7 .
+
+niiri:b22ca022-ef77-11f1-9dee-00d49e6f40c7 a onli:instrument-based-assessment,
+        nidm:Acquisition,
+        prov:Activity ;
+    dct:isPartOf niiri:b22ca021-ef77-11f1-91b9-00d49e6f40c7 ;
+    prov:qualifiedAssociation [ a prov:Association ;
+            prov:agent niiri:b22ccab1-ef77-11f1-a64e-00d49e6f40c7 ;
+            prov:hadRole sio:Subject ] .
+
+niiri:b22ccab1-ef77-11f1-a64e-00d49e6f40c7 a prov:Agent,
+        prov:Person ;
+    ndar:src_subject_id "sub-049" .
+
+niiri:b22ccab2-ef77-11f1-bbd5-00d49e6f40c7 a bids:sidecar_file,
+        nidm:AcquisitionObject,
+        prov:Entity ;
+    nfo:filename "bids::participants.json" ;
+    prov:wasGeneratedBy niiri:b22ca022-ef77-11f1-9dee-00d49e6f40c7 .
+
+niiri:b22ccab4-ef77-11f1-b2cd-00d49e6f40c7 a onli:instrument-based-assessment,
+        nidm:Acquisition,
+        prov:Activity ;
+    dct:isPartOf niiri:b22ccab3-ef77-11f1-a872-00d49e6f40c7 ;
+    prov:qualifiedAssociation [ a prov:Association ;
+            prov:agent niiri:b22ccab6-ef77-11f1-b339-00d49e6f40c7 ;
+            prov:hadRole sio:Subject ] .
+
+niiri:b22ccab6-ef77-11f1-b339-00d49e6f40c7 a prov:Agent,
+        prov:Person ;
+    ndar:src_subject_id "sub-050" .
+
+niiri:b22ccab7-ef77-11f1-868d-00d49e6f40c7 a bids:sidecar_file,
+        nidm:AcquisitionObject,
+        prov:Entity ;
+    nfo:filename "bids::participants.json" ;
+    prov:wasGeneratedBy niiri:b22ccab4-ef77-11f1-b2cd-00d49e6f40c7 .
+
+nidm:PersonalDataElement rdfs:subClassOf nidm:DataElement .
+
+niiri:ac8c5e27-ef77-11f1-8455-00d49e6f40c7 a nidm:Project,
+        prov:Activity ;
+    dctypes:title "Cerebrovascular Reactivity Normative Dataset" .
+
